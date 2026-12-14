@@ -50,5 +50,27 @@
     "after": "utf-8"
    }
   }
+ },
+ {
+  "id": "a120c77fddd2811c",
+  "kind": "declared",
+  "schema_kind": "datastore",
+  "dataset": "indicadores-coletivos-de-continuidade-dec-e-fec",
+  "resource_id": "4493985c-baea-429c-9df5-3030422c71d7",
+  "resource_name": null,
+  "changes": {
+   "fields_removed": [
+    "DatGeracaoConjuntoDados",
+    "SigAgente",
+    "NumCNPJ",
+    "IdeConjUndConsumidoras",
+    "DscConjUndConsumidoras",
+    "SigIndicador",
+    "AnoIndice",
+    "NumPeriodoIndice",
+    "VlrIndiceEnviado"
+   ],
+   "schema_removed": true
+  }
  }
 ]

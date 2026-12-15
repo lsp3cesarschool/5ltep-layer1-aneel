@@ -7198,7 +7198,7 @@
  },
  "73e519ed-dbfa-4533-8dc0-fc4b8448b3c1": {
   "dataset": "beneficiarios-da-cde",
-  "checked_at": "2026-11-09T13:24:31+00:00",
+  "checked_at": "2026-12-15T00:37:36+00:00",
   "schema_kind": "extracted",
   "schema_fingerprint": "88c62cc15e95a4a2",
   "ckan": {
@@ -7208,9 +7208,9 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 1.31,
-   "download_s": 99.36,
-   "network_s": 94.35
+   "first_byte_s": 0.66,
+   "download_s": 34.31,
+   "network_s": 30.06
   },
   "first_seen": "2026-10-03T07:36:24+00:00",
   "pass_history": [
@@ -7221,11 +7221,15 @@
    [
     "2026-11-09",
     false
+   ],
+   [
+    "2026-12-15",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-09T13:24:31+00:00",
-  "seconds": 236.3,
+  "validated_at": "2026-12-15T00:37:36+00:00",
+  "seconds": 166.3,
   "sha256": "130a0a7e3d37d498f65581a0f9d5070b25b74cda5d7e758cec4db59b7130a777",
   "bytes": 338425622,
   "kind": "zip",
@@ -7314,7 +7318,7 @@
    "DscTipoSubsidio",
    "VlrSubsidio"
   ],
-  "reason": "error"
+  "reason": "rotation"
  },
  "9730a17d-f721-4521-b200-9346d0dfa8a3": {
   "dataset": "beneficiarios-da-cde",
@@ -7650,7 +7654,7 @@
  },
  "fb8580e8-61a1-43ed-8ed8-59335187d9ff": {
   "dataset": "beneficiarios-da-cde",
-  "checked_at": "2026-11-09T13:25:53+00:00",
+  "checked_at": "2026-12-15T00:38:14+00:00",
   "schema_kind": "extracted",
   "schema_fingerprint": "88c62cc15e95a4a2",
   "ckan": {
@@ -7660,9 +7664,9 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 8.43,
-   "download_s": 81.47,
-   "network_s": 68.71
+   "first_byte_s": 0.5,
+   "download_s": 38.1,
+   "network_s": 33.45
   },
   "first_seen": "2026-10-03T07:56:16+00:00",
   "pass_history": [
@@ -7673,11 +7677,15 @@
    [
     "2026-11-09",
     false
+   ],
+   [
+    "2026-12-15",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-09T13:25:53+00:00",
-  "seconds": 239.8,
+  "validated_at": "2026-12-15T00:38:14+00:00",
+  "seconds": 186.2,
   "sha256": "3171dc77480ecb338dd104a70c982b3c524ce92a08f39c12704a42ccfbb11e37",
   "bytes": 383017370,
   "kind": "zip",
@@ -7755,7 +7763,7 @@
    "DscTipoSubsidio",
    "VlrSubsidio"
   ],
-  "reason": "error"
+  "reason": "rotation"
  },
  "736586f3-9ccc-49de-a3b5-ff1e6e26b780": {
   "dataset": "beneficiarios-da-cde",
@@ -11922,7 +11930,7 @@
  },
  "d31f2c92-eac1-42bf-93b5-738f539863db": {
   "dataset": "beneficiarios-da-cde",
-  "checked_at": "2026-11-02T17:13:46+00:00",
+  "checked_at": "2026-12-15T00:08:12+00:00",
   "schema_kind": "extracted",
   "schema_fingerprint": "88c62cc15e95a4a2",
   "ckan": {
@@ -11932,9 +11940,9 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.88,
-   "download_s": 62.08,
-   "network_s": 53.91
+   "first_byte_s": 2.36,
+   "download_s": 122.89,
+   "network_s": 116.63
   },
   "first_seen": "2026-10-03T10:39:54+00:00",
   "pass_history": [
@@ -11945,11 +11953,15 @@
    [
     "2026-11-02",
     false
+   ],
+   [
+    "2026-12-15",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-02T17:13:46+00:00",
-  "seconds": 487.0,
+  "validated_at": "2026-12-15T00:08:12+00:00",
+  "seconds": 291.4,
   "sha256": "1e514feee3137244db7a6f39372b1e4c9f8f7e9c4e7178bbe2b12636b9575941",
   "bytes": 358959204,
   "kind": "zip",
@@ -12031,7 +12043,7 @@
  },
  "f65391d7-1ed8-4dcd-9981-b72bf93825c9": {
   "dataset": "beneficiarios-da-cde",
-  "checked_at": "2026-11-02T17:14:29+00:00",
+  "checked_at": "2026-12-15T00:09:29+00:00",
   "schema_kind": "extracted",
   "schema_fingerprint": "88c62cc15e95a4a2",
   "ckan": {
@@ -12041,9 +12053,9 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 1.68,
-   "download_s": 42.56,
-   "network_s": 33.47
+   "first_byte_s": 0.45,
+   "download_s": 77.55,
+   "network_s": 73.28
   },
   "first_seen": "2026-10-03T10:43:56+00:00",
   "pass_history": [
@@ -12054,11 +12066,15 @@
    [
     "2026-11-02",
     false
+   ],
+   [
+    "2026-12-15",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-02T17:14:29+00:00",
-  "seconds": 608.5,
+  "validated_at": "2026-12-15T00:09:29+00:00",
+  "seconds": 237.7,
   "sha256": "32dd90189bde037497565427509dfb1b7f03c656b82c2c0debbf795190c20508",
   "bytes": 354697351,
   "kind": "zip",
@@ -12140,7 +12156,7 @@
  },
  "ffa4d920-8243-4ff3-a46f-57496748322b": {
   "dataset": "beneficiarios-da-cde",
-  "checked_at": "2026-11-02T17:17:12+00:00",
+  "checked_at": "2026-12-15T00:10:20+00:00",
   "schema_kind": "extracted",
   "schema_fingerprint": "88c62cc15e95a4a2",
   "ckan": {
@@ -12150,9 +12166,9 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.54,
-   "download_s": 40.48,
-   "network_s": 32.66
+   "first_byte_s": 0.55,
+   "download_s": 50.63,
+   "network_s": 45.1
   },
   "first_seen": "2026-10-03T10:47:55+00:00",
   "pass_history": [
@@ -12163,11 +12179,15 @@
    [
     "2026-11-02",
     false
+   ],
+   [
+    "2026-12-15",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-02T17:17:12+00:00",
-  "seconds": 438.3,
+  "validated_at": "2026-12-15T00:10:20+00:00",
+  "seconds": 294.1,
   "sha256": "3d3363d21b48aacf08740e1d984be5751f1a78d929f8195bf417901fa5886100",
   "bytes": 350003176,
   "kind": "zip",
@@ -12249,7 +12269,7 @@
  },
  "7fc31e48-0e3c-444a-a26e-869f8ba7bdbe": {
   "dataset": "beneficiarios-da-cde",
-  "checked_at": "2026-11-02T17:20:51+00:00",
+  "checked_at": "2026-12-15T00:11:15+00:00",
   "schema_kind": "extracted",
   "schema_fingerprint": "88c62cc15e95a4a2",
   "ckan": {
@@ -12259,9 +12279,9 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 1.32,
-   "download_s": 47.91,
-   "network_s": 38.98
+   "first_byte_s": 0.45,
+   "download_s": 55.62,
+   "network_s": 49.75
   },
   "first_seen": "2026-10-03T10:51:51+00:00",
   "pass_history": [
@@ -12272,11 +12292,15 @@
    [
     "2026-11-02",
     false
+   ],
+   [
+    "2026-12-15",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-02T17:20:51+00:00",
-  "seconds": 523.0,
+  "validated_at": "2026-12-15T00:11:15+00:00",
+  "seconds": 308.8,
   "sha256": "d4946cbc2b12047805219cebdb438a2362c32afddb5261f601dcd22ec7beff26",
   "bytes": 364078011,
   "kind": "zip",
@@ -12358,7 +12382,7 @@
  },
  "6e0153b1-e938-4c67-8c01-e7742c7228e8": {
   "dataset": "beneficiarios-da-cde",
-  "checked_at": "2026-11-02T17:23:50+00:00",
+  "checked_at": "2026-12-15T00:12:30+00:00",
   "schema_kind": "extracted",
   "schema_fingerprint": "88c62cc15e95a4a2",
   "ckan": {
@@ -12368,9 +12392,9 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 2.37,
-   "download_s": 60.65,
-   "network_s": 50.67
+   "first_byte_s": 0.46,
+   "download_s": 74.55,
+   "network_s": 68.49
   },
   "first_seen": "2026-10-03T10:56:00+00:00",
   "pass_history": [
@@ -12381,11 +12405,15 @@
    [
     "2026-11-02",
     false
+   ],
+   [
+    "2026-12-15",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-02T17:23:50+00:00",
-  "seconds": 526.6,
+  "validated_at": "2026-12-15T00:12:30+00:00",
+  "seconds": 237.0,
   "sha256": "2cb4975e032211e1b09f9e49b2d1e7287774075424bce08c3e237361bfd5c784",
   "bytes": 372550538,
   "kind": "zip",
@@ -12467,7 +12495,7 @@
  },
  "f99097fa-6abd-4ce0-96a1-7c231343be43": {
   "dataset": "beneficiarios-da-cde",
-  "checked_at": "2026-11-02T17:24:36+00:00",
+  "checked_at": "2026-12-15T00:14:23+00:00",
   "schema_kind": "extracted",
   "schema_fingerprint": "88c62cc15e95a4a2",
   "ckan": {
@@ -12477,9 +12505,9 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 1.57,
-   "download_s": 46.15,
-   "network_s": 37.28
+   "first_byte_s": 0.57,
+   "download_s": 73.73,
+   "network_s": 67.79
   },
   "first_seen": "2026-10-03T11:00:15+00:00",
   "pass_history": [
@@ -12490,11 +12518,15 @@
    [
     "2026-11-02",
     false
+   ],
+   [
+    "2026-12-15",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-02T17:24:36+00:00",
-  "seconds": 524.9,
+  "validated_at": "2026-12-15T00:14:23+00:00",
+  "seconds": 244.7,
   "sha256": "0eba50d7912a0d8baddb2f88f017a2747cd641152674aeb639ca9946d4d52f35",
   "bytes": 362259892,
   "kind": "zip",
@@ -12576,7 +12608,7 @@
  },
  "d4d13b7f-16a4-4f42-836c-ae717e4c546a": {
   "dataset": "beneficiarios-da-cde",
-  "checked_at": "2026-11-02T17:28:46+00:00",
+  "checked_at": "2026-12-15T00:15:43+00:00",
   "schema_kind": "extracted",
   "schema_fingerprint": "88c62cc15e95a4a2",
   "ckan": {
@@ -12586,9 +12618,9 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.73,
-   "download_s": 45.19,
-   "network_s": 37.37
+   "first_byte_s": 0.82,
+   "download_s": 79.54,
+   "network_s": 74.05
   },
   "first_seen": "2026-10-03T11:07:51+00:00",
   "pass_history": [
@@ -12599,11 +12631,15 @@
    [
     "2026-11-02",
     false
+   ],
+   [
+    "2026-12-15",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-02T17:28:46+00:00",
-  "seconds": 357.0,
+  "validated_at": "2026-12-15T00:15:43+00:00",
+  "seconds": 256.3,
   "sha256": "02f1e9735028ecf1bd1a6f28561e239b33d9246cce76a87b553f1fbe96b14aa5",
   "bytes": 331703913,
   "kind": "zip",
@@ -12685,7 +12721,7 @@
  },
  "00202b52-3c74-4e87-89ab-d4af87e29530": {
   "dataset": "beneficiarios-da-cde",
-  "checked_at": "2026-11-02T17:31:36+00:00",
+  "checked_at": "2026-12-15T00:16:51+00:00",
   "schema_kind": "extracted",
   "schema_fingerprint": "88c62cc15e95a4a2",
   "ckan": {
@@ -12695,9 +12731,9 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 1.16,
-   "download_s": 35.56,
-   "network_s": 27.29
+   "first_byte_s": 0.51,
+   "download_s": 68.37,
+   "network_s": 62.95
   },
   "first_seen": "2026-10-03T11:11:56+00:00",
   "pass_history": [
@@ -12708,11 +12744,15 @@
    [
     "2026-11-02",
     false
+   ],
+   [
+    "2026-12-15",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-02T17:31:36+00:00",
-  "seconds": 673.8,
+  "validated_at": "2026-12-15T00:16:51+00:00",
+  "seconds": 228.4,
   "sha256": "45b7ce895dd6cb0810cc79f84610413332e0da7e64983b0a98c3df9004fae1d6",
   "bytes": 337885717,
   "kind": "zip",
@@ -12794,7 +12834,7 @@
  },
  "cf43fb13-a8e7-46b9-92ce-bb19e3c15189": {
   "dataset": "beneficiarios-da-cde",
-  "checked_at": "2026-11-02T17:32:35+00:00",
+  "checked_at": "2026-12-15T00:18:11+00:00",
   "schema_kind": "extracted",
   "schema_fingerprint": "88c62cc15e95a4a2",
   "ckan": {
@@ -12804,9 +12844,9 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 2.16,
-   "download_s": 40.68,
-   "network_s": 31.25
+   "first_byte_s": 0.62,
+   "download_s": 79.54,
+   "network_s": 73.98
   },
   "first_seen": "2026-10-03T11:15:52+00:00",
   "pass_history": [
@@ -12817,11 +12857,15 @@
    [
     "2026-11-02",
     false
+   ],
+   [
+    "2026-12-15",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-02T17:32:35+00:00",
-  "seconds": 631.6,
+  "validated_at": "2026-12-15T00:18:11+00:00",
+  "seconds": 325.9,
   "sha256": "22eb8badb07587f7a71284e92983f59b93c2fee895f228ad45ba909a34810dde",
   "bytes": 337056897,
   "kind": "zip",
@@ -12914,7 +12958,7 @@
  },
  "55b448fd-d402-47c3-9d86-c7b68b09bec4": {
   "dataset": "beneficiarios-da-cde",
-  "checked_at": "2026-11-02T17:33:58+00:00",
+  "checked_at": "2026-12-15T00:18:53+00:00",
   "schema_kind": "extracted",
   "schema_fingerprint": "88c62cc15e95a4a2",
   "ckan": {
@@ -12924,9 +12968,9 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.7,
-   "download_s": 37.76,
-   "network_s": 29.71
+   "first_byte_s": 0.47,
+   "download_s": 41.86,
+   "network_s": 36.35
   },
   "first_seen": "2026-10-03T11:19:52+00:00",
   "pass_history": [
@@ -12937,11 +12981,15 @@
    [
     "2026-11-02",
     false
+   ],
+   [
+    "2026-12-15",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-02T17:33:58+00:00",
-  "seconds": 326.7,
+  "validated_at": "2026-12-15T00:18:53+00:00",
+  "seconds": 209.3,
   "sha256": "4f2a66393330751006b5c5b9ad019e3bb4592367aa811815106258f6e402e3d7",
   "bytes": 335787583,
   "kind": "zip",
@@ -13023,7 +13071,7 @@
  },
  "3ca864da-a2e4-4028-a609-0adf74208f53": {
   "dataset": "beneficiarios-da-cde",
-  "checked_at": "2026-11-02T17:38:47+00:00",
+  "checked_at": "2026-12-15T00:20:02+00:00",
   "schema_kind": "extracted",
   "schema_fingerprint": "88c62cc15e95a4a2",
   "ckan": {
@@ -13033,9 +13081,9 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 1.85,
-   "download_s": 35.88,
-   "network_s": 27.22
+   "first_byte_s": 0.51,
+   "download_s": 68.96,
+   "network_s": 63.56
   },
   "first_seen": "2026-10-03T11:23:50+00:00",
   "pass_history": [
@@ -13046,11 +13094,15 @@
    [
     "2026-11-02",
     false
+   ],
+   [
+    "2026-12-15",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-02T17:38:47+00:00",
-  "seconds": 419.9,
+  "validated_at": "2026-12-15T00:20:02+00:00",
+  "seconds": 320.6,
   "sha256": "fd39c0fddd83d6c977810c841519e042a6f1e6c097c64f70d6898cf36a19347e",
   "bytes": 325578247,
   "kind": "zip",
@@ -13132,7 +13184,7 @@
  },
  "f7c68322-44de-4bec-97d6-73307508d21f": {
   "dataset": "beneficiarios-da-cde",
-  "checked_at": "2026-11-02T17:42:14+00:00",
+  "checked_at": "2026-12-15T00:21:40+00:00",
   "schema_kind": "extracted",
   "schema_fingerprint": "88c62cc15e95a4a2",
   "ckan": {
@@ -13142,9 +13194,9 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 1.23,
-   "download_s": 34.14,
-   "network_s": 25.79
+   "first_byte_s": 0.42,
+   "download_s": 40.52,
+   "network_s": 35.17
   },
   "first_seen": "2026-10-03T11:27:44+00:00",
   "pass_history": [
@@ -13155,11 +13207,15 @@
    [
     "2026-11-02",
     false
+   ],
+   [
+    "2026-12-15",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-02T17:42:14+00:00",
-  "seconds": 518.4,
+  "validated_at": "2026-12-15T00:21:40+00:00",
+  "seconds": 184.6,
   "sha256": "32ed0c4075537f6732ea3505bc282ea45d4fb4e9afc464a958a8a905c2f40f90",
   "bytes": 321081376,
   "kind": "zip",
@@ -13241,7 +13297,7 @@
  },
  "d9852c6d-6678-44fe-9f1d-a6f94bb5eb6a": {
   "dataset": "beneficiarios-da-cde",
-  "checked_at": "2026-11-02T17:43:03+00:00",
+  "checked_at": "2026-12-15T00:22:22+00:00",
   "schema_kind": "extracted",
   "schema_fingerprint": "88c62cc15e95a4a2",
   "ckan": {
@@ -13251,9 +13307,9 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 2.34,
-   "download_s": 48.7,
-   "network_s": 40.45
+   "first_byte_s": 0.85,
+   "download_s": 41.45,
+   "network_s": 36.27
   },
   "first_seen": "2026-10-03T11:31:31+00:00",
   "pass_history": [
@@ -13264,11 +13320,15 @@
    [
     "2026-11-02",
     false
+   ],
+   [
+    "2026-12-15",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-02T17:43:03+00:00",
-  "seconds": 455.2,
+  "validated_at": "2026-12-15T00:22:22+00:00",
+  "seconds": 247.4,
   "sha256": "b48d2c171e2f5dc5b41c3fb043a510dc5b0047b97e99541ab498b4e6d8a09d1e",
   "bytes": 291271096,
   "kind": "zip",
@@ -13350,7 +13410,7 @@
  },
  "0c67ed8d-db5e-4db6-b503-a0691acb1763": {
   "dataset": "beneficiarios-da-cde",
-  "checked_at": "2026-11-02T17:45:11+00:00",
+  "checked_at": "2026-12-15T00:24:05+00:00",
   "schema_kind": "extracted",
   "schema_fingerprint": "88c62cc15e95a4a2",
   "ckan": {
@@ -13360,9 +13420,9 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 4.69,
-   "download_s": 48.36,
-   "network_s": 38.0
+   "first_byte_s": 0.41,
+   "download_s": 36.24,
+   "network_s": 31.63
   },
   "first_seen": "2026-10-03T11:34:56+00:00",
   "pass_history": [
@@ -13373,11 +13433,15 @@
    [
     "2026-11-02",
     false
+   ],
+   [
+    "2026-12-15",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-02T17:45:11+00:00",
-  "seconds": 310.1,
+  "validated_at": "2026-12-15T00:24:05+00:00",
+  "seconds": 167.3,
   "sha256": "2c8be55c959dbb42eafbf591b81f4dbe9d7beea568ce13fd82af038d0f6a9226",
   "bytes": 273993779,
   "kind": "zip",
@@ -13459,7 +13523,7 @@
  },
  "879116ac-6de8-43ae-bc9d-baf41d265983": {
   "dataset": "beneficiarios-da-cde",
-  "checked_at": "2026-11-02T17:49:33+00:00",
+  "checked_at": "2026-12-15T00:24:37+00:00",
   "schema_kind": "extracted",
   "schema_fingerprint": "88c62cc15e95a4a2",
   "ckan": {
@@ -13469,9 +13533,9 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 2.86,
-   "download_s": 43.28,
-   "network_s": 33.47
+   "first_byte_s": 1.09,
+   "download_s": 32.71,
+   "network_s": 26.74
   },
   "first_seen": "2026-10-03T11:38:15+00:00",
   "pass_history": [
@@ -13482,11 +13546,15 @@
    [
     "2026-11-02",
     false
+   ],
+   [
+    "2026-12-15",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-02T17:49:33+00:00",
-  "seconds": 427.7,
+  "validated_at": "2026-12-15T00:24:37+00:00",
+  "seconds": 269.2,
   "sha256": "436dfb6088a49829aaa2da198a16a6a2345d5c7983ace502b4ebeaaa7bae0daf",
   "bytes": 326418102,
   "kind": "zip",
@@ -13568,7 +13636,7 @@
  },
  "6439f884-4b99-4026-82b8-c41eceeaa2cf": {
   "dataset": "beneficiarios-da-cde",
-  "checked_at": "2026-11-02T17:50:13+00:00",
+  "checked_at": "2026-12-15T00:25:48+00:00",
   "schema_kind": "extracted",
   "schema_fingerprint": "88c62cc15e95a4a2",
   "ckan": {
@@ -13578,9 +13646,9 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 1.19,
-   "download_s": 40.21,
-   "network_s": 32.5
+   "first_byte_s": 0.51,
+   "download_s": 34.29,
+   "network_s": 28.91
   },
   "first_seen": "2026-10-03T11:42:27+00:00",
   "pass_history": [
@@ -13591,11 +13659,15 @@
    [
     "2026-11-02",
     false
+   ],
+   [
+    "2026-12-15",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-02T17:50:13+00:00",
-  "seconds": 389.4,
+  "validated_at": "2026-12-15T00:25:48+00:00",
+  "seconds": 182.2,
   "sha256": "9fb50e497490d6432c502bffd174bd3023322469a4406ae5b321852eb381e5f7",
   "bytes": 320135167,
   "kind": "zip",
@@ -13677,7 +13749,7 @@
  },
  "ff5c84d0-227d-4340-8b15-4e583dd94120": {
   "dataset": "beneficiarios-da-cde",
-  "checked_at": "2026-11-02T17:50:51+00:00",
+  "checked_at": "2026-12-15T00:26:22+00:00",
   "schema_kind": "extracted",
   "schema_fingerprint": "88c62cc15e95a4a2",
   "ckan": {
@@ -13687,9 +13759,9 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 5.55,
-   "download_s": 37.98,
-   "network_s": 26.25
+   "first_byte_s": 0.51,
+   "download_s": 34.5,
+   "network_s": 29.44
   },
   "first_seen": "2026-10-03T11:46:20+00:00",
   "pass_history": [
@@ -13700,11 +13772,15 @@
    [
     "2026-11-02",
     false
+   ],
+   [
+    "2026-12-15",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-02T17:50:51+00:00",
-  "seconds": 455.7,
+  "validated_at": "2026-12-15T00:26:22+00:00",
+  "seconds": 210.7,
   "sha256": "045c5fda342a0d71430df774e326b80b141b4c3f0dacc4720a466c066f115b36",
   "bytes": 305345583,
   "kind": "zip",
@@ -15668,7 +15744,7 @@
  },
  "6fbee0f8-2617-4879-a69a-6b7892f12dad": {
   "dataset": "capacidade-instalada-por-unidade-da-federacao",
-  "checked_at": "2026-11-02T17:55:57+00:00",
+  "checked_at": "2026-12-15T00:28:16+00:00",
   "schema_kind": "extracted",
   "schema_fingerprint": "ad2aa92789a1d292",
   "ckan": {
@@ -15678,8 +15754,8 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.53,
-   "download_s": 0.53,
+   "first_byte_s": 0.27,
+   "download_s": 0.27,
    "network_s": 0.0
   },
   "first_seen": "2026-10-03T11:50:10+00:00",
@@ -15691,11 +15767,15 @@
    [
     "2026-11-02",
     true
+   ],
+   [
+    "2026-12-15",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-02T17:55:57+00:00",
-  "seconds": 0.8,
+  "validated_at": "2026-12-15T00:28:16+00:00",
+  "seconds": 0.4,
   "sha256": "86cb7ae600a8fb85cec819f6e410c479bcddcaf1231790689c083f91b03f46ac",
   "bytes": 78920,
   "kind": "csv",
@@ -20175,7 +20255,7 @@
  },
  "17fc99b7-e707-4ec4-9553-a43d7a41f7a6": {
   "dataset": "indicadores-coletivos-de-continuidade-dec-e-fec",
-  "checked_at": "2026-11-09T12:25:18+00:00",
+  "checked_at": "2026-12-15T00:37:01+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
@@ -20185,15 +20265,15 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.36,
-   "download_s": 0.36,
+   "first_byte_s": 0.26,
+   "download_s": 0.26,
    "network_s": 0.0
   },
   "first_seen": "2026-10-03T12:23:15+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-11-09T12:25:18+00:00",
-  "seconds": 0.4,
+  "validated_at": "2026-12-15T00:37:01+00:00",
+  "seconds": 0.3,
   "sha256": "28c6a5f9a475227c9ab2ae5f177444590fa01fe6adf209db1126a5b9de08ad68",
   "bytes": 46276,
   "kind": "csv",
@@ -20226,7 +20306,7 @@
    "SigIndicador",
    "DscIndicador"
   ],
-  "reason": "changed"
+  "reason": "rotation"
  },
  "b6755d51-f537-4e0f-8fd8-d2cead66178a": {
   "dataset": "indicadores-de-conformidade-do-nivel-de-tensao-em-regime-permanente",
@@ -20472,7 +20552,7 @@
  },
  "33e71481-7f94-493e-8a35-8c23a928c842": {
   "dataset": "indicadores-de-conformidade-do-nivel-de-tensao-em-regime-permanente",
-  "checked_at": "2026-11-02T17:57:51+00:00",
+  "checked_at": "2026-12-15T00:28:18+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
@@ -20482,15 +20562,15 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.25,
-   "download_s": 0.25,
-   "network_s": 0.0
+   "first_byte_s": 1.32,
+   "download_s": 1.61,
+   "network_s": 0.29
   },
   "first_seen": "2026-10-03T12:24:31+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-11-02T17:57:51+00:00",
-  "seconds": 0.4,
+  "validated_at": "2026-12-15T00:28:18+00:00",
+  "seconds": 1.7,
   "sha256": "c974bc7e29b7693cc489c3345e5ababe69a75eace5696128d8589d9d811ae0ec",
   "bytes": 42196,
   "kind": "csv",
@@ -20625,7 +20705,7 @@
  },
  "7abd3a47-1e1a-4a33-933b-48d658a6f912": {
   "dataset": "indice-aneel-de-satisfacao-do-consumidor-iasc",
-  "checked_at": "2026-11-02T17:57:52+00:00",
+  "checked_at": "2026-12-15T00:28:29+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
@@ -20635,15 +20715,15 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.29,
-   "download_s": 0.48,
-   "network_s": 0.19
+   "first_byte_s": 0.21,
+   "download_s": 11.91,
+   "network_s": 11.7
   },
   "first_seen": "2026-10-03T12:26:12+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-11-02T17:57:52+00:00",
-  "seconds": 1.4,
+  "validated_at": "2026-12-15T00:28:29+00:00",
+  "seconds": 12.4,
   "sha256": "99f4c617c101bad8a205e3de0b4c184caca5679217b42549a6262bd2584c8162",
   "bytes": 3317215,
   "kind": "csv",
@@ -20948,7 +21028,7 @@
  },
  "11f8d9bd-6d99-4d69-8edb-45c058da746f": {
   "dataset": "indqual-inadimplencia",
-  "checked_at": "2026-11-02T17:57:53+00:00",
+  "checked_at": "2026-12-15T00:28:30+00:00",
   "schema_kind": "extracted",
   "schema_fingerprint": "a7e3e0d743bd1c94",
   "ckan": {
@@ -20958,8 +21038,8 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.22,
-   "download_s": 0.22,
+   "first_byte_s": 0.24,
+   "download_s": 0.24,
    "network_s": 0.0
   },
   "first_seen": "2026-10-03T12:26:40+00:00",
@@ -20971,11 +21051,15 @@
    [
     "2026-11-02",
     false
+   ],
+   [
+    "2026-12-15",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-02T17:57:53+00:00",
-  "seconds": 0.4,
+  "validated_at": "2026-12-15T00:28:30+00:00",
+  "seconds": 0.3,
   "sha256": "d5eff5ec8cd407454c616bbf9384638596fc4d40a3320fb35b8b1c1fd5cf9182",
   "bytes": 46276,
   "kind": "csv",
@@ -24398,7 +24482,7 @@
  },
  "65fdd6a5-2073-4e97-99df-b5f750042add": {
   "dataset": "ouvidoria-setorial-aneel",
-  "checked_at": "2026-11-02T18:17:53+00:00",
+  "checked_at": "2026-12-15T00:28:47+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
@@ -24408,15 +24492,15 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.77,
-   "download_s": 33.56,
-   "network_s": 32.71
+   "first_byte_s": 0.27,
+   "download_s": 16.82,
+   "network_s": 16.48
   },
   "first_seen": "2026-10-03T13:33:35+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-11-02T18:17:53+00:00",
-  "seconds": 34.8,
+  "validated_at": "2026-12-15T00:28:47+00:00",
+  "seconds": 17.6,
   "sha256": "03310281e1fab5f5dd6bf852c79243fa5e416de9ede8172b86a4c8f49c1f47c1",
   "bytes": 82945277,
   "kind": "csv",
@@ -24463,7 +24547,7 @@
  },
  "e5ee09c7-e7fc-43b7-ac1f-0e2d98db9fce": {
   "dataset": "ouvidoria-setorial-aneel",
-  "checked_at": "2026-11-02T18:18:54+00:00",
+  "checked_at": "2026-12-15T00:28:59+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
@@ -24473,9 +24557,9 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.42,
-   "download_s": 60.8,
-   "network_s": 60.25
+   "first_byte_s": 0.24,
+   "download_s": 12.21,
+   "network_s": 11.87
   },
   "distributions": [
    {
@@ -24492,8 +24576,8 @@
   "first_seen": "2026-10-03T13:33:56+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-11-02T18:18:54+00:00",
-  "seconds": 65.1,
+  "validated_at": "2026-12-15T00:28:59+00:00",
+  "seconds": 15.3,
   "sha256": "0e577843281d96afed031811f1705348e7af38e9a5b995c20b6e7c7f7f7990ea",
   "bytes": 119397340,
   "kind": "csv",
@@ -24540,7 +24624,7 @@
  },
  "4632bf42-3ae4-44df-92c8-1b6a18423948": {
   "dataset": "ouvidoria-setorial-aneel",
-  "checked_at": "2026-11-02T18:19:03+00:00",
+  "checked_at": "2026-12-15T00:29:07+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
@@ -24550,15 +24634,15 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.32,
-   "download_s": 9.12,
-   "network_s": 8.71
+   "first_byte_s": 0.23,
+   "download_s": 8.09,
+   "network_s": 7.79
   },
   "first_seen": "2026-10-03T13:34:21+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-11-02T18:19:03+00:00",
-  "seconds": 10.4,
+  "validated_at": "2026-12-15T00:29:07+00:00",
+  "seconds": 8.9,
   "sha256": "44e97bff6f71a496a2311385c8928c11f0e08a5cc9133edb8a883d1da5e97220",
   "bytes": 84130595,
   "kind": "csv",
@@ -24605,7 +24689,7 @@
  },
  "289ed6b6-1650-4261-b8de-ef1f207bd589": {
   "dataset": "ouvidoria-setorial-aneel",
-  "checked_at": "2026-11-02T18:19:16+00:00",
+  "checked_at": "2026-12-15T00:29:16+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
@@ -24615,15 +24699,15 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 3.81,
-   "download_s": 12.59,
-   "network_s": 8.68
+   "first_byte_s": 0.24,
+   "download_s": 8.25,
+   "network_s": 7.92
   },
   "first_seen": "2026-10-03T13:34:32+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-11-02T18:19:16+00:00",
-  "seconds": 14.0,
+  "validated_at": "2026-12-15T00:29:16+00:00",
+  "seconds": 9.1,
   "sha256": "0544ff137c769ff39d37c43012e23f651fffd0d62257c9481ecc0ee21af3b4c2",
   "bytes": 91331932,
   "kind": "csv",
@@ -24670,7 +24754,7 @@
  },
  "561a3eca-8c3b-4c8a-b11e-a31f7d6a1032": {
   "dataset": "ouvidoria-setorial-aneel",
-  "checked_at": "2026-11-02T18:19:26+00:00",
+  "checked_at": "2026-12-15T00:29:26+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
@@ -24680,15 +24764,15 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.36,
+   "first_byte_s": 0.24,
    "download_s": 10.08,
-   "network_s": 9.61
+   "network_s": 9.75
   },
   "first_seen": "2026-10-03T13:34:41+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-11-02T18:19:26+00:00",
-  "seconds": 11.6,
+  "validated_at": "2026-12-15T00:29:26+00:00",
+  "seconds": 11.0,
   "sha256": "aa9ca3e74f31eb0bc0d0dc7ddf532dde05c4caa7d6474b53f741b703861edf19",
   "bytes": 100175480,
   "kind": "csv",
@@ -24735,7 +24819,7 @@
  },
  "a07c92fc-b60b-4589-b579-edefe2bf99ea": {
   "dataset": "ouvidoria-setorial-aneel",
-  "checked_at": "2026-11-02T18:19:37+00:00",
+  "checked_at": "2026-12-15T00:29:36+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
@@ -24745,9 +24829,9 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.26,
-   "download_s": 10.89,
-   "network_s": 10.52
+   "first_byte_s": 0.39,
+   "download_s": 10.53,
+   "network_s": 10.05
   },
   "distributions": [
    {
@@ -24764,8 +24848,8 @@
   "first_seen": "2026-10-03T13:34:54+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-11-02T18:19:37+00:00",
-  "seconds": 22.0,
+  "validated_at": "2026-12-15T00:29:36+00:00",
+  "seconds": 13.6,
   "sha256": "7f87fad3eba70b845bac8992e445b0d7da25c153e130d15dc62527b8dd5133e8",
   "bytes": 111928943,
   "kind": "csv",
@@ -24812,7 +24896,7 @@
  },
  "42419fa2-6720-4349-a91b-3ed65126aed2": {
   "dataset": "ouvidoria-setorial-aneel",
-  "checked_at": "2026-11-02T18:19:49+00:00",
+  "checked_at": "2026-12-15T00:29:47+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
@@ -24822,9 +24906,9 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.26,
-   "download_s": 12.65,
-   "network_s": 12.27
+   "first_byte_s": 0.25,
+   "download_s": 11.25,
+   "network_s": 10.89
   },
   "distributions": [
    {
@@ -24841,8 +24925,8 @@
   "first_seen": "2026-10-03T13:35:15+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-11-02T18:19:49+00:00",
-  "seconds": 16.9,
+  "validated_at": "2026-12-15T00:29:47+00:00",
+  "seconds": 14.2,
   "sha256": "1ff6a21985a660c957f9aebeca6ad8a6d15a245b5cbecfb973c648a1667c0139",
   "bytes": 118240368,
   "kind": "csv",
@@ -24889,7 +24973,7 @@
  },
  "43dbf8bf-5d91-417b-b977-d28cc4107f96": {
   "dataset": "ouvidoria-setorial-aneel",
-  "checked_at": "2026-11-02T18:20:06+00:00",
+  "checked_at": "2026-12-15T00:29:57+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
@@ -24899,9 +24983,9 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.7,
-   "download_s": 16.43,
-   "network_s": 15.62
+   "first_byte_s": 0.24,
+   "download_s": 10.01,
+   "network_s": 9.68
   },
   "distributions": [
    {
@@ -24918,8 +25002,8 @@
   "first_seen": "2026-10-03T13:35:32+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-11-02T18:20:06+00:00",
-  "seconds": 21.6,
+  "validated_at": "2026-12-15T00:29:57+00:00",
+  "seconds": 22.4,
   "sha256": "6c1ed1ff1d07716f8cdce5ee192aa75f1c39cb236118e19f4dbfa066b2ff49c8",
   "bytes": 105673046,
   "kind": "csv",
@@ -24966,7 +25050,7 @@
  },
  "927c458a-760c-470f-9967-f9f5e8809095": {
   "dataset": "ouvidoria-setorial-aneel",
-  "checked_at": "2026-11-02T18:20:18+00:00",
+  "checked_at": "2026-12-15T00:30:09+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
@@ -24976,15 +25060,15 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.94,
-   "download_s": 11.8,
-   "network_s": 10.76
+   "first_byte_s": 0.25,
+   "download_s": 11.58,
+   "network_s": 11.25
   },
   "first_seen": "2026-10-03T13:35:43+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-11-02T18:20:18+00:00",
-  "seconds": 13.2,
+  "validated_at": "2026-12-15T00:30:09+00:00",
+  "seconds": 12.5,
   "sha256": "0c2641ceb87ecd5f43031220a209df46ab178c093732a1619d2380e14a4bd754",
   "bytes": 95840479,
   "kind": "csv",
@@ -25031,7 +25115,7 @@
  },
  "56d51b86-debe-4911-8d56-f2ebd9d444ff": {
   "dataset": "ouvidoria-setorial-aneel",
-  "checked_at": "2026-11-02T18:20:39+00:00",
+  "checked_at": "2026-12-15T00:30:30+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
@@ -25041,9 +25125,9 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 7.61,
-   "download_s": 21.1,
-   "network_s": 13.38
+   "first_byte_s": 0.5,
+   "download_s": 20.99,
+   "network_s": 20.37
   },
   "distributions": [
    {
@@ -25060,8 +25144,8 @@
   "first_seen": "2026-10-03T13:36:02+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-11-02T18:20:39+00:00",
-  "seconds": 25.6,
+  "validated_at": "2026-12-15T00:30:30+00:00",
+  "seconds": 23.3,
   "sha256": "d8a4d2d91cf7ec155d07c42a3a9f40f4890c8564e8faa8f97a9fb4a838301f3a",
   "bytes": 110603134,
   "kind": "csv",
@@ -25108,7 +25192,7 @@
  },
  "0b15d4cf-4d19-49e9-9ad8-8c81670182c7": {
   "dataset": "ouvidoria-setorial-aneel",
-  "checked_at": "2026-11-02T18:20:51+00:00",
+  "checked_at": "2026-12-15T00:30:46+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
@@ -25118,15 +25202,15 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 2.12,
-   "download_s": 12.47,
-   "network_s": 10.26
+   "first_byte_s": 0.23,
+   "download_s": 15.85,
+   "network_s": 15.55
   },
   "first_seen": "2026-10-03T13:36:16+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-11-02T18:20:51+00:00",
-  "seconds": 14.1,
+  "validated_at": "2026-12-15T00:30:46+00:00",
+  "seconds": 16.7,
   "sha256": "63fed67c920fb65a3245488d03182f0cb6c871ef9b1ac5f9edb3f6ec67404e68",
   "bytes": 91410110,
   "kind": "csv",
@@ -25880,7 +25964,7 @@
  },
  "e3724332-7de8-4273-8f0d-b20ebb91bf7c": {
   "dataset": "qualidade-do-atendimento-comercial",
-  "checked_at": "2026-11-09T12:48:37+00:00",
+  "checked_at": "2026-12-15T00:37:02+00:00",
   "schema_kind": "extracted",
   "schema_fingerprint": "a7e3e0d743bd1c94",
   "ckan": {
@@ -25890,8 +25974,8 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.32,
-   "download_s": 0.32,
+   "first_byte_s": 0.37,
+   "download_s": 0.37,
    "network_s": 0.0
   },
   "first_seen": "2026-10-03T13:44:08+00:00",
@@ -25907,10 +25991,14 @@
    [
     "2026-11-09",
     false
+   ],
+   [
+    "2026-12-15",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-09T12:48:37+00:00",
+  "validated_at": "2026-12-15T00:37:02+00:00",
   "seconds": 0.4,
   "sha256": "28c6a5f9a475227c9ab2ae5f177444590fa01fe6adf209db1126a5b9de08ad68",
   "bytes": 46276,
@@ -25982,7 +26070,7 @@
    "SigIndicador",
    "DscIndicador"
   ],
-  "reason": "changed"
+  "reason": "rotation"
  },
  "4a615df8-4c25-48fa-bbea-873a36a79518": {
   "dataset": "ralie-relatorio-de-acompanhamento-da-expansao-da-oferta-de-geracao-de-energia-eletrica",
@@ -27432,7 +27520,7 @@
  },
  "349ca6b0-8e1b-4e1e-991d-b3d9edf6e368": {
   "dataset": "samp",
-  "checked_at": "2026-11-02T18:21:02+00:00",
+  "checked_at": "2026-12-15T00:31:09+00:00",
   "schema_kind": "datastore",
   "schema_fingerprint": "1e89bb5bd9f3b8f3",
   "ckan": {
@@ -27442,9 +27530,9 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.38,
-   "download_s": 9.39,
-   "network_s": 8.92
+   "first_byte_s": 0.37,
+   "download_s": 23.06,
+   "network_s": 22.61
   },
   "distributions": [
    {
@@ -27467,11 +27555,15 @@
    [
     "2026-11-02",
     true
+   ],
+   [
+    "2026-12-15",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-02T18:21:02+00:00",
-  "seconds": 20.3,
+  "validated_at": "2026-12-15T00:31:09+00:00",
+  "seconds": 39.8,
   "sha256": "da9052164df7426723277fb639e6d9ef815a19475658dbde3c80867e9ccf1f7f",
   "bytes": 95913636,
   "kind": "csv",
@@ -27543,7 +27635,7 @@
  },
  "620bd3ee-7ad4-4e23-ae64-251e22a58303": {
   "dataset": "samp",
-  "checked_at": "2026-11-02T18:21:11+00:00",
+  "checked_at": "2026-12-15T00:31:26+00:00",
   "schema_kind": "datastore",
   "schema_fingerprint": "1e89bb5bd9f3b8f3",
   "ckan": {
@@ -27553,9 +27645,9 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.5,
-   "download_s": 9.17,
-   "network_s": 8.56
+   "first_byte_s": 0.34,
+   "download_s": 17.01,
+   "network_s": 16.59
   },
   "distributions": [
    {
@@ -27578,11 +27670,15 @@
    [
     "2026-11-02",
     true
+   ],
+   [
+    "2026-12-15",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-02T18:21:11+00:00",
-  "seconds": 19.0,
+  "validated_at": "2026-12-15T00:31:26+00:00",
+  "seconds": 23.1,
   "sha256": "b42a20e436dc2a26f7830f7736f4fc586c29d3694279bb0f1c2be56ac3a31ae1",
   "bytes": 99558911,
   "kind": "csv",
@@ -27654,7 +27750,7 @@
  },
  "81fb84e5-2305-41b4-bc97-7673bc327796": {
   "dataset": "samp",
-  "checked_at": "2026-11-02T18:21:22+00:00",
+  "checked_at": "2026-12-15T00:31:58+00:00",
   "schema_kind": "datastore",
   "schema_fingerprint": "49110ee4c2a95a10",
   "ckan": {
@@ -27664,9 +27760,9 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.45,
-   "download_s": 10.82,
-   "network_s": 10.25
+   "first_byte_s": 0.35,
+   "download_s": 32.11,
+   "network_s": 31.66
   },
   "distributions": [
    {
@@ -27689,11 +27785,15 @@
    [
     "2026-11-02",
     true
+   ],
+   [
+    "2026-12-15",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-02T18:21:22+00:00",
-  "seconds": 21.6,
+  "validated_at": "2026-12-15T00:31:58+00:00",
+  "seconds": 41.2,
   "sha256": "a935acb23cee84900ef4b423a149a65b53d91441a775a42e160f61ad30ca09e7",
   "bytes": 105861059,
   "kind": "csv",
@@ -27765,7 +27865,7 @@
  },
  "28fa2d25-233d-4a96-9345-fdc13fa76d6c": {
   "dataset": "samp",
-  "checked_at": "2026-11-02T18:21:37+00:00",
+  "checked_at": "2026-12-15T00:32:14+00:00",
   "schema_kind": "datastore",
   "schema_fingerprint": "49110ee4c2a95a10",
   "ckan": {
@@ -27775,9 +27875,9 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.85,
-   "download_s": 14.75,
-   "network_s": 13.78
+   "first_byte_s": 0.33,
+   "download_s": 15.99,
+   "network_s": 15.54
   },
   "distributions": [
    {
@@ -27800,11 +27900,15 @@
    [
     "2026-11-02",
     true
+   ],
+   [
+    "2026-12-15",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-02T18:21:37+00:00",
-  "seconds": 27.1,
+  "validated_at": "2026-12-15T00:32:14+00:00",
+  "seconds": 26.0,
   "sha256": "dcd41cf15d536b468282713f839d663db332406a4390361924ec37f915d77210",
   "bytes": 119260923,
   "kind": "csv",
@@ -27876,7 +27980,7 @@
  },
  "a8ea4590-2202-4b50-a32d-74b1dc1280a7": {
   "dataset": "samp",
-  "checked_at": "2026-11-02T18:21:58+00:00",
+  "checked_at": "2026-12-15T00:32:36+00:00",
   "schema_kind": "datastore",
   "schema_fingerprint": "1e89bb5bd9f3b8f3",
   "ckan": {
@@ -27886,9 +27990,9 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 2.82,
-   "download_s": 21.05,
-   "network_s": 18.1
+   "first_byte_s": 3.28,
+   "download_s": 21.87,
+   "network_s": 18.49
   },
   "distributions": [
    {
@@ -27911,11 +28015,15 @@
    [
     "2026-11-02",
     true
+   ],
+   [
+    "2026-12-15",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-02T18:21:58+00:00",
-  "seconds": 34.8,
+  "validated_at": "2026-12-15T00:32:36+00:00",
+  "seconds": 44.7,
   "sha256": "198fce79bd0b835c34dfcb9483e2243dbd634609591d23cf849b6951ca9e5036",
   "bytes": 118944984,
   "kind": "csv",
@@ -27987,7 +28095,7 @@
  },
  "944c4215-96d1-4646-ac9b-8c8146168eca": {
   "dataset": "samp",
-  "checked_at": "2026-11-02T18:22:23+00:00",
+  "checked_at": "2026-12-15T00:32:57+00:00",
   "schema_kind": "datastore",
   "schema_fingerprint": "1e89bb5bd9f3b8f3",
   "ckan": {
@@ -27997,9 +28105,9 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 7.86,
-   "download_s": 25.53,
-   "network_s": 17.55
+   "first_byte_s": 0.65,
+   "download_s": 21.22,
+   "network_s": 20.47
   },
   "distributions": [
    {
@@ -28022,11 +28130,15 @@
    [
     "2026-11-02",
     true
+   ],
+   [
+    "2026-12-15",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-02T18:22:23+00:00",
-  "seconds": 36.9,
+  "validated_at": "2026-12-15T00:32:57+00:00",
+  "seconds": 29.6,
   "sha256": "433ae04aa0c81af1597887af34903680f1583a7a0a2fa78da7061342950bf074",
   "bytes": 119923767,
   "kind": "csv",
@@ -28098,7 +28210,7 @@
  },
  "0e414659-5840-4db3-8639-2ae678e15600": {
   "dataset": "samp",
-  "checked_at": "2026-11-02T18:22:36+00:00",
+  "checked_at": "2026-12-15T00:33:20+00:00",
   "schema_kind": "datastore",
   "schema_fingerprint": "49110ee4c2a95a10",
   "ckan": {
@@ -28108,9 +28220,9 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.34,
-   "download_s": 12.87,
-   "network_s": 12.4
+   "first_byte_s": 0.45,
+   "download_s": 22.97,
+   "network_s": 22.41
   },
   "distributions": [
    {
@@ -28133,11 +28245,15 @@
    [
     "2026-11-02",
     true
+   ],
+   [
+    "2026-12-15",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-02T18:22:36+00:00",
-  "seconds": 24.7,
+  "validated_at": "2026-12-15T00:33:20+00:00",
+  "seconds": 31.2,
   "sha256": "e431a9937e1d5d350e9a43603de7aca5809ff4277278e0208570886d2d3d423c",
   "bytes": 124836686,
   "kind": "csv",
@@ -28209,7 +28325,7 @@
  },
  "475a41c8-905d-46c6-8fc9-fe9a8a9c6868": {
   "dataset": "samp",
-  "checked_at": "2026-11-02T18:22:50+00:00",
+  "checked_at": "2026-12-15T00:33:36+00:00",
   "schema_kind": "datastore",
   "schema_fingerprint": "1e89bb5bd9f3b8f3",
   "ckan": {
@@ -28219,9 +28335,9 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.57,
-   "download_s": 14.2,
-   "network_s": 13.49
+   "first_byte_s": 0.5,
+   "download_s": 15.93,
+   "network_s": 15.31
   },
   "distributions": [
    {
@@ -28244,11 +28360,15 @@
    [
     "2026-11-02",
     true
+   ],
+   [
+    "2026-12-15",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-02T18:22:50+00:00",
-  "seconds": 27.6,
+  "validated_at": "2026-12-15T00:33:36+00:00",
+  "seconds": 28.6,
   "sha256": "9fdbdbcb99c2cc309d14368317393fc183eb9d78cd0ea5552a113647e8d9e4fb",
   "bytes": 135070633,
   "kind": "csv",
@@ -28320,7 +28440,7 @@
  },
  "9c25ad95-a433-482c-9847-4f7c5c2b3df0": {
   "dataset": "samp",
-  "checked_at": "2026-11-02T18:23:09+00:00",
+  "checked_at": "2026-12-15T00:33:54+00:00",
   "schema_kind": "datastore",
   "schema_fingerprint": "1e89bb5bd9f3b8f3",
   "ckan": {
@@ -28330,9 +28450,9 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.4,
-   "download_s": 18.21,
-   "network_s": 17.66
+   "first_byte_s": 0.53,
+   "download_s": 17.65,
+   "network_s": 16.99
   },
   "distributions": [
    {
@@ -28355,11 +28475,15 @@
    [
     "2026-11-02",
     true
+   ],
+   [
+    "2026-12-15",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-02T18:23:09+00:00",
-  "seconds": 31.3,
+  "validated_at": "2026-12-15T00:33:54+00:00",
+  "seconds": 25.4,
   "sha256": "40f6fad49e99617f7cc6c31151950245b97d10506f600c46048185a2e295c231",
   "bytes": 139596262,
   "kind": "csv",
@@ -28431,7 +28555,7 @@
  },
  "b2f4411d-90db-4455-91c7-ebe399ba93c5": {
   "dataset": "samp",
-  "checked_at": "2026-11-02T18:23:27+00:00",
+  "checked_at": "2026-12-15T00:34:20+00:00",
   "schema_kind": "datastore",
   "schema_fingerprint": "1e89bb5bd9f3b8f3",
   "ckan": {
@@ -28441,9 +28565,9 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.89,
-   "download_s": 18.79,
-   "network_s": 17.74
+   "first_byte_s": 0.28,
+   "download_s": 25.76,
+   "network_s": 25.35
   },
   "distributions": [
    {
@@ -28466,11 +28590,15 @@
    [
     "2026-11-02",
     true
+   ],
+   [
+    "2026-12-15",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-02T18:23:27+00:00",
-  "seconds": 31.6,
+  "validated_at": "2026-12-15T00:34:20+00:00",
+  "seconds": 35.8,
   "sha256": "a2eb096cf1627f2416e13ebfc3abc3d5328f80c5a68020a4413f362858b615b6",
   "bytes": 144535991,
   "kind": "csv",
@@ -28542,7 +28670,7 @@
  },
  "53fa913e-32bc-4765-b7c4-2c0544e33eb3": {
   "dataset": "samp",
-  "checked_at": "2026-11-02T18:23:48+00:00",
+  "checked_at": "2026-12-15T00:34:41+00:00",
   "schema_kind": "datastore",
   "schema_fingerprint": "49110ee4c2a95a10",
   "ckan": {
@@ -28552,9 +28680,9 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.42,
-   "download_s": 20.61,
-   "network_s": 20.03
+   "first_byte_s": 0.35,
+   "download_s": 21.3,
+   "network_s": 20.82
   },
   "distributions": [
    {
@@ -28577,11 +28705,15 @@
    [
     "2026-11-02",
     true
+   ],
+   [
+    "2026-12-15",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-02T18:23:48+00:00",
-  "seconds": 33.8,
+  "validated_at": "2026-12-15T00:34:41+00:00",
+  "seconds": 30.4,
   "sha256": "7497a8b3a0593e6dfb80559f2389c04c9827dd3af2f1ac38f06cfd56830a1e4a",
   "bytes": 149885521,
   "kind": "csv",
@@ -28653,7 +28785,7 @@
  },
  "b53ee5a1-26f0-47f3-8dea-ae6894d714ac": {
   "dataset": "samp",
-  "checked_at": "2026-11-02T18:24:19+00:00",
+  "checked_at": "2026-12-15T00:34:58+00:00",
   "schema_kind": "datastore",
   "schema_fingerprint": "1e89bb5bd9f3b8f3",
   "ckan": {
@@ -28663,9 +28795,9 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.54,
-   "download_s": 31.08,
-   "network_s": 30.37
+   "first_byte_s": 0.35,
+   "download_s": 17.07,
+   "network_s": 16.58
   },
   "distributions": [
    {
@@ -28688,11 +28820,15 @@
    [
     "2026-11-02",
     true
+   ],
+   [
+    "2026-12-15",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-02T18:24:19+00:00",
-  "seconds": 46.2,
+  "validated_at": "2026-12-15T00:34:58+00:00",
+  "seconds": 25.5,
   "sha256": "569d7cadfdeedb721340d04d50376a8b3a036e090021a51b85642b7c2451733d",
   "bytes": 160014866,
   "kind": "csv",
@@ -28764,7 +28900,7 @@
  },
  "1a35925f-8f7d-4074-973e-42dfbaa99636": {
   "dataset": "samp",
-  "checked_at": "2026-11-02T18:24:43+00:00",
+  "checked_at": "2026-12-15T00:35:18+00:00",
   "schema_kind": "datastore",
   "schema_fingerprint": "1e89bb5bd9f3b8f3",
   "ckan": {
@@ -28774,9 +28910,9 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.46,
-   "download_s": 23.74,
-   "network_s": 23.09
+   "first_byte_s": 0.34,
+   "download_s": 19.94,
+   "network_s": 19.45
   },
   "distributions": [
    {
@@ -28799,11 +28935,15 @@
    [
     "2026-11-02",
     true
+   ],
+   [
+    "2026-12-15",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-02T18:24:43+00:00",
-  "seconds": 49.6,
+  "validated_at": "2026-12-15T00:35:18+00:00",
+  "seconds": 30.3,
   "sha256": "944220053488ef690d7d61c0ba175a737724948a6242f59ad3fe78bb91c2c977",
   "bytes": 180990495,
   "kind": "csv",
@@ -28875,7 +29015,7 @@
  },
  "f5421c87-81c5-42e4-bbf0-33af4cc98800": {
   "dataset": "samp",
-  "checked_at": "2026-11-02T18:25:05+00:00",
+  "checked_at": "2026-12-15T00:35:38+00:00",
   "schema_kind": "datastore",
   "schema_fingerprint": "1e89bb5bd9f3b8f3",
   "ckan": {
@@ -28885,9 +29025,9 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 1.06,
-   "download_s": 22.07,
-   "network_s": 20.82
+   "first_byte_s": 0.37,
+   "download_s": 19.46,
+   "network_s": 18.92
   },
   "distributions": [
    {
@@ -28910,11 +29050,15 @@
    [
     "2026-11-02",
     true
+   ],
+   [
+    "2026-12-15",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-02T18:25:05+00:00",
-  "seconds": 41.1,
+  "validated_at": "2026-12-15T00:35:38+00:00",
+  "seconds": 29.2,
   "sha256": "6790689f138e1a7f6eceecac0781c010baf7839b29b5c77c144f84c910d181e4",
   "bytes": 182145776,
   "kind": "csv",
@@ -28986,7 +29130,7 @@
  },
  "4a84f3c8-9dc8-4448-bba8-cc2dfbc26ca2": {
   "dataset": "samp",
-  "checked_at": "2026-11-02T18:25:44+00:00",
+  "checked_at": "2026-12-15T00:35:58+00:00",
   "schema_kind": "datastore",
   "schema_fingerprint": "49110ee4c2a95a10",
   "ckan": {
@@ -28996,9 +29140,9 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 14.09,
-   "download_s": 38.85,
-   "network_s": 24.56
+   "first_byte_s": 0.29,
+   "download_s": 19.99,
+   "network_s": 19.53
   },
   "distributions": [
    {
@@ -29012,9 +29156,6 @@
     "extra": []
    }
   ],
-  "network_failures": {
-   "HTTP 502": 1
-  },
   "first_seen": "2026-10-03T14:00:08+00:00",
   "pass_history": [
    [
@@ -29024,11 +29165,15 @@
    [
     "2026-11-02",
     true
+   ],
+   [
+    "2026-12-15",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-02T18:25:44+00:00",
-  "seconds": 56.2,
+  "validated_at": "2026-12-15T00:35:58+00:00",
+  "seconds": 30.4,
   "sha256": "bde30e777e4d9f8e98432c204f5780f828d9d612e8a31e04d29a5906c1cddf7b",
   "bytes": 196203641,
   "kind": "csv",
@@ -29100,7 +29245,7 @@
  },
  "6ab6596e-170d-42e8-af93-9de024ebe36b": {
   "dataset": "samp",
-  "checked_at": "2026-11-02T18:26:12+00:00",
+  "checked_at": "2026-12-15T00:36:18+00:00",
   "schema_kind": "datastore",
   "schema_fingerprint": "1e89bb5bd9f3b8f3",
   "ckan": {
@@ -29110,9 +29255,9 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.54,
-   "download_s": 27.62,
-   "network_s": 26.88
+   "first_byte_s": 0.34,
+   "download_s": 19.63,
+   "network_s": 19.12
   },
   "distributions": [
    {
@@ -29135,11 +29280,15 @@
    [
     "2026-11-02",
     true
+   ],
+   [
+    "2026-12-15",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-02T18:26:12+00:00",
-  "seconds": 47.7,
+  "validated_at": "2026-12-15T00:36:18+00:00",
+  "seconds": 31.4,
   "sha256": "6b56078cae2438d89506b578de1e4441afea187fea2d6e27763459fd4e66dd98",
   "bytes": 203589347,
   "kind": "csv",
@@ -29211,7 +29360,7 @@
  },
  "641003d6-4e87-4095-9416-ae5fbb5c94d3": {
   "dataset": "samp",
-  "checked_at": "2026-11-02T18:26:53+00:00",
+  "checked_at": "2026-12-15T00:36:39+00:00",
   "schema_kind": "datastore",
   "schema_fingerprint": "49110ee4c2a95a10",
   "ckan": {
@@ -29221,9 +29370,9 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 2.03,
-   "download_s": 41.36,
-   "network_s": 39.09
+   "first_byte_s": 0.41,
+   "download_s": 21.13,
+   "network_s": 20.5
   },
   "distributions": [
    {
@@ -29246,11 +29395,15 @@
    [
     "2026-11-02",
     true
+   ],
+   [
+    "2026-12-15",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-02T18:26:53+00:00",
-  "seconds": 61.4,
+  "validated_at": "2026-12-15T00:36:39+00:00",
+  "seconds": 33.5,
   "sha256": "43d6a5c097b97df70423f604fab14017db18a406a2da539f0584e63900305404",
   "bytes": 223086349,
   "kind": "csv",
@@ -29322,7 +29475,7 @@
  },
  "29f9fec9-34dd-454b-8f3c-6b4ca5b22f2c": {
   "dataset": "samp",
-  "checked_at": "2026-11-02T18:27:26+00:00",
+  "checked_at": "2026-12-15T00:37:01+00:00",
   "schema_kind": "datastore",
   "schema_fingerprint": "1e89bb5bd9f3b8f3",
   "ckan": {
@@ -29332,9 +29485,9 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.37,
-   "download_s": 33.06,
-   "network_s": 32.45
+   "first_byte_s": 0.39,
+   "download_s": 21.89,
+   "network_s": 21.3
   },
   "distributions": [
    {
@@ -29357,11 +29510,15 @@
    [
     "2026-11-02",
     true
+   ],
+   [
+    "2026-12-15",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-02T18:27:26+00:00",
-  "seconds": 76.3,
+  "validated_at": "2026-12-15T00:37:01+00:00",
+  "seconds": 33.0,
   "sha256": "803ef6726c0bdb234c03e5c849028e2a4dca2c2643b030deb873250508072177",
   "bytes": 233225944,
   "kind": "csv",
@@ -33863,7 +34020,7 @@
  },
  "0803a420-10ba-473a-941c-e2b569e3ad2b": {
   "dataset": "usinas-termeletricas-por-tipo",
-  "checked_at": "2026-11-02T18:27:36+00:00",
+  "checked_at": "2026-12-15T00:37:01+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
@@ -33873,15 +34030,15 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 5.85,
-   "download_s": 6.2,
-   "network_s": 0.35
+   "first_byte_s": 0.21,
+   "download_s": 0.21,
+   "network_s": 0.0
   },
   "first_seen": "2026-10-03T14:18:26+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-11-02T18:27:36+00:00",
-  "seconds": 6.3,
+  "validated_at": "2026-12-15T00:37:01+00:00",
+  "seconds": 0.3,
   "sha256": "4bfa5161a3e6e28762f7ee78cf56b956a6827e96350059ba900ebc5b5aaab4be",
   "bytes": 132387,
   "kind": "csv",

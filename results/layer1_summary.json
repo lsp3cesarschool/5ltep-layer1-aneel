@@ -5,7 +5,7 @@
   "name": "ANEEL",
   "title": "ANEEL open data portal (Dados Abertos ANEEL)"
  },
- "generated_at": "2026-12-15T00:05:34+00:00",
+ "generated_at": "2026-12-15T00:41:25+00:00",
  "census_at": "2026-12-14T20:00:30+00:00",
  "method": {
   "rotation_days": 28,
@@ -48,7 +48,7 @@
   "validated": 331,
   "validation_coverage": 0.9377,
   "errors": 22,
-  "queue_remaining": 55,
+  "queue_remaining": 0,
   "declared_gb": 58.33,
   "size_unknown": 0,
   "by_format": {
@@ -68,34 +68,8 @@
     "size_unknown": 0
    }
   },
-  "queue_gb": 10.24,
-  "queue_largest": [
-   {
-    "id": "fb8580e8-61a1-43ed-8ed8-59335187d9ff",
-    "name": "Beneficiários da CDE - nov/21",
-    "gb": 0.38
-   },
-   {
-    "id": "6e0153b1-e938-4c67-8c01-e7742c7228e8",
-    "name": "Beneficiários da CDE - mai/25",
-    "gb": 0.37
-   },
-   {
-    "id": "7fc31e48-0e3c-444a-a26e-869f8ba7bdbe",
-    "name": "Beneficiários da CDE - abr/25",
-    "gb": 0.36
-   },
-   {
-    "id": "f99097fa-6abd-4ce0-96a1-7c231343be43",
-    "name": "Beneficiários da CDE - jun/25",
-    "gb": 0.36
-   },
-   {
-    "id": "d31f2c92-eac1-42bf-93b5-738f539863db",
-    "name": "Beneficiários da CDE - jan/25",
-    "gb": 0.36
-   }
-  ]
+  "queue_gb": 0.0,
+  "queue_largest": []
  },
  "schema_sources": {
   "extracted": 157,
@@ -121,8 +95,8 @@
   "observed": 4,
   "declared": 1,
   "files_with_baseline": 331,
-  "first_baseline_at": "2026-11-02T17:13:46+00:00",
-  "last_observed_at": "2026-12-15T00:02:26+00:00"
+  "first_baseline_at": "2026-12-14T20:01:23+00:00",
+  "last_observed_at": "2026-12-15T00:38:14+00:00"
  },
  "coverage": {
   "files": 353,
@@ -178,15 +152,14 @@
    "files": 353,
    "failed_files": 22,
    "gb": 53.91,
-   "minutes": 659.2,
-   "end_to_end_mb_s": 1.36,
-   "zip_download_mb_s": 5.36,
-   "first_byte_s_median": 0.47,
-   "network_share": 0.27,
-   "network_mb_s": 5.05,
+   "minutes": 589.6,
+   "end_to_end_mb_s": 1.52,
+   "zip_download_mb_s": 5.25,
+   "first_byte_s_median": 0.45,
+   "network_share": 0.307,
+   "network_mb_s": 4.97,
    "request_failures": {
-    "SSLError": 17,
-    "HTTP 502": 1
+    "SSLError": 17
    }
   },
   "by_host": {
@@ -194,15 +167,14 @@
     "files": 353,
     "failed_files": 22,
     "gb": 53.91,
-    "minutes": 659.2,
-    "end_to_end_mb_s": 1.36,
-    "zip_download_mb_s": 5.36,
-    "first_byte_s_median": 0.47,
-    "network_share": 0.27,
-    "network_mb_s": 5.05,
+    "minutes": 589.6,
+    "end_to_end_mb_s": 1.52,
+    "zip_download_mb_s": 5.25,
+    "first_byte_s_median": 0.45,
+    "network_share": 0.307,
+    "network_mb_s": 4.97,
     "request_failures": {
-     "SSLError": 17,
-     "HTTP 502": 1
+     "SSLError": 17
     }
    }
   }

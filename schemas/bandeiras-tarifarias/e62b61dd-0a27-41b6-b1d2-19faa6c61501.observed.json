@@ -116,7 +116,7 @@
    "name": "VlrCVAEnergiaReceitaAlocada",
    "type": "number",
    "decimalChar": ",",
-   "sampleEmptyShare": 0.0
+   "sampleEmptyShare": 0.0004
   },
   {
    "name": "VlrCVAESSEERReceitaAlocada",
@@ -134,7 +134,7 @@
    "name": "VlrCVAEnergiaAposRepasse",
    "type": "number",
    "decimalChar": ",",
-   "sampleEmptyShare": 0.0
+   "sampleEmptyShare": 0.0004
   },
   {
    "name": "VlrCVAESSEERAposRepasse",
@@ -152,13 +152,13 @@
    "name": "VlrAjusteRepasse",
    "type": "number",
    "decimalChar": ",",
-   "sampleEmptyShare": 0.6416
+   "sampleEmptyShare": 0.6276
   }
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-02T12:30:59+00:00",
-  "sha256": "413b0755f0404228f011d45351d8393b2c712462315131f3614000656b2f093b",
+  "observed_at": "2026-12-14T20:55:53+00:00",
+  "sha256": "64ed8791af3fe32fe17e179a0c695ec69e1c955da410096ee2b6999b84e41832",
   "encoding": "utf-8",
   "delimiter": ";",
   "sample_rows": 5000,

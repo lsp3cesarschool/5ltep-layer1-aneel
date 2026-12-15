@@ -39,18 +39,18 @@
   {
    "name": "DscEpd",
    "type": "string",
-   "sampleEmptyShare": 0.0006
+   "sampleEmptyShare": 0.0004
   },
   {
    "name": "DscSituacaoEpd",
    "type": "string",
-   "sampleEmptyShare": 0.0
+   "sampleEmptyShare": 0.0006
   },
   {
    "name": "DatEfeOprComEpd",
    "type": "date",
    "format": "%d/%m/%Y",
-   "sampleEmptyShare": 0.2422
+   "sampleEmptyShare": 0.1824
   },
   {
    "name": "DatCaoCgmAtoLgl",
@@ -77,18 +77,18 @@
   {
    "name": "DscSitObr",
    "type": "string",
-   "sampleEmptyShare": 0.0034
+   "sampleEmptyShare": 0.0038
   },
   {
    "name": "NumVdaUtlMdl",
    "type": "integer",
-   "sampleEmptyShare": 0.0028
+   "sampleEmptyShare": 0.0024
   },
   {
    "name": "DatOprComObr",
    "type": "date",
    "format": "%d/%m/%Y",
-   "sampleEmptyShare": 0.2174
+   "sampleEmptyShare": 0.1492
   },
   {
    "name": "DscTipObr",
@@ -103,7 +103,7 @@
   {
    "name": "IdeOnsMdl",
    "type": "string",
-   "sampleEmptyShare": 0.0732
+   "sampleEmptyShare": 0.0972
   },
   {
    "name": "NomMdl",
@@ -113,7 +113,7 @@
   {
    "name": "DscMdl",
    "type": "string",
-   "sampleEmptyShare": 0.6642
+   "sampleEmptyShare": 0.6502
   },
   {
    "name": "IdeTipMdl",
@@ -153,12 +153,12 @@
   {
    "name": "IdeCcoTarReceita",
    "type": "integer",
-   "sampleEmptyShare": 0.2532
+   "sampleEmptyShare": 0.2206
   },
   {
    "name": "VlrHisRct",
    "type": "number",
-   "sampleEmptyShare": 0.2532
+   "sampleEmptyShare": 0.2206
   },
   {
    "name": "DatFimCcd",
@@ -169,8 +169,8 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-09T12:31:27+00:00",
-  "sha256": "0145684c44ce548a12dfd605b42d5ed22678665aee8dece3586429c0df460523",
+  "observed_at": "2026-12-14T21:38:57+00:00",
+  "sha256": "8cd6e992dcebc4a9f4ad181867c9e85e79da17c0f3493f9ce08f41300631a99f",
   "encoding": "utf-8",
   "delimiter": ";",
   "sample_rows": 5000,

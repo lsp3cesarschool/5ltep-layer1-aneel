@@ -55,36 +55,36 @@
   {
    "name": "NumProcessoPunitivoANEEL",
    "type": "integer",
-   "sampleEmptyShare": 0.8668
+   "sampleEmptyShare": 0.8676
   },
   {
    "name": "DatRecebimentoAutoInfracao",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.0356
+   "sampleEmptyShare": 0.0287
   },
   {
    "name": "DscTipoPenalidade",
    "type": "string",
-   "sampleEmptyShare": 0.0123
+   "sampleEmptyShare": 0.0122
   },
   {
    "name": "VlrPenalidade",
    "type": "number",
    "decimalChar": ",",
-   "sampleEmptyShare": 0.0123
+   "sampleEmptyShare": 0.0122
   },
   {
    "name": "DtRecebimentoRecurso",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.7201
+   "sampleEmptyShare": 0.72
   },
   {
    "name": "DatDecisaoJuizo",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.833
+   "sampleEmptyShare": 0.8328
   },
   {
    "name": "DscDecisaoCompletaJuizo",
@@ -94,51 +94,51 @@
   {
    "name": "DscAtoJuizo",
    "type": "string",
-   "sampleEmptyShare": 0.9067
+   "sampleEmptyShare": 0.906
   },
   {
    "name": "VlrMultaAposJuizo",
    "type": "number",
    "decimalChar": ",",
-   "sampleEmptyShare": 0.8398
+   "sampleEmptyShare": 0.8395
   },
   {
    "name": "DatDecisaoDiretoria",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.8729
+   "sampleEmptyShare": 0.8731
   },
   {
    "name": "DscDecisaoCompletaDiretoria",
    "type": "string",
-   "sampleEmptyShare": 0.841
+   "sampleEmptyShare": 0.8401
   },
   {
    "name": "DscAtoDiretoria",
    "type": "string",
-   "sampleEmptyShare": 0.9079
+   "sampleEmptyShare": 0.906
   },
   {
    "name": "VlrMultaAposDiretoria",
    "type": "number",
    "decimalChar": ",",
-   "sampleEmptyShare": 0.8545
+   "sampleEmptyShare": 0.8536
   },
   {
    "name": "NumTermoEncerramento",
    "type": "string",
-   "sampleEmptyShare": 0.5985
+   "sampleEmptyShare": 0.5973
   },
   {
    "name": "DatLavraturaTE",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.5991
+   "sampleEmptyShare": 0.5979
   },
   {
    "name": "DscEnquadramentoAI",
    "type": "string",
-   "sampleEmptyShare": 0.0638
+   "sampleEmptyShare": 0.0635
   },
   {
    "name": "NumTermoNotificacao",
@@ -153,11 +153,11 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-02T12:29:46+00:00",
-  "sha256": "f3ef9fe8b40f487877ee4181acbc57937671547ca82c445f7d86ef68892fd4d7",
+  "observed_at": "2026-12-14T20:55:47+00:00",
+  "sha256": "0804ce21f23dd52474ae65ff4554cf0ab0107acf1afec75230505fa8b5f19444",
   "encoding": "utf-8",
   "delimiter": ";",
-  "sample_rows": 1629,
+  "sample_rows": 1639,
   "tables": 1,
   "distinct_headers": 1
  }

@@ -26,18 +26,18 @@
    "name": "DatIncidenciaMultaMora",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.0004
+   "sampleEmptyShare": 0.0002
   },
   {
    "name": "DatPagamentoTitulo",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.1752
+   "sampleEmptyShare": 0.1918
   },
   {
    "name": "QtdDiasEmAtraso",
    "type": "integer",
-   "sampleEmptyShare": 0.1752
+   "sampleEmptyShare": 0.1918
   },
   {
    "name": "SigNomAgente",
@@ -84,13 +84,13 @@
    "name": "VlrTotPvrArr",
    "type": "number",
    "decimalChar": ",",
-   "sampleEmptyShare": 0.0052
+   "sampleEmptyShare": 0.0036
   },
   {
    "name": "VlrTotPagArr",
    "type": "number",
    "decimalChar": ",",
-   "sampleEmptyShare": 0.1752
+   "sampleEmptyShare": 0.1916
   },
   {
    "name": "VlrTotDifPvrPagArr",
@@ -107,8 +107,8 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-09T12:28:06+00:00",
-  "sha256": "27a43b159f90bc41a9f250020dc4d049bb75711e911bd9dd40f28c2a94492832",
+  "observed_at": "2026-12-14T21:36:03+00:00",
+  "sha256": "d0573bef7b13f7a151efe0885d5e805e82d1c32046ca617d91e9cf8121b0884a",
   "encoding": "utf-8",
   "delimiter": ";",
   "sample_rows": 5000,

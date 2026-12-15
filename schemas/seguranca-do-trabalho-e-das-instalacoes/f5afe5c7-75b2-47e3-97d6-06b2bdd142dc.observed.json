@@ -19,9 +19,9 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-02T18:27:30+00:00",
-  "sha256": "9683a92d3357674d0420830c541322bf77a3ed14f106ee1d310704f0c1f02f90",
-  "encoding": "cp1252",
+  "observed_at": "2026-12-14T21:28:48+00:00",
+  "sha256": "d22d027c11da878f82e7777c65dc6b4c6c99db015ce5270ed7a7eae230885880",
+  "encoding": "utf-8",
   "delimiter": ";",
   "sample_rows": 484,
   "tables": 1,

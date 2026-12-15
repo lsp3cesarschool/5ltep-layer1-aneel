@@ -59,7 +59,7 @@
   {
    "name": "NumCNPJAgenteAcessante",
    "type": "string",
-   "sampleEmptyShare": 0.0628
+   "sampleEmptyShare": 0.098
   },
   {
    "name": "NomAgenteAcessante",
@@ -96,8 +96,8 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-10-19T09:27:22+00:00",
-  "sha256": "9543ec36b62e8e1139b327e662396c0ea10404f8072044a5033ac707c3516d35",
+  "observed_at": "2026-12-14T20:11:03+00:00",
+  "sha256": "b478ded605e019c731225120a5d3dca052dfe1ef1d235b604680a82bd7295d8f",
   "encoding": "cp1252",
   "delimiter": ";",
   "sample_rows": 5000,

@@ -113,25 +113,25 @@
    "name": "NumTempoPreparacao",
    "type": "number",
    "decimalChar": ",",
-   "sampleEmptyShare": 0.1794
+   "sampleEmptyShare": 0.9688
   },
   {
    "name": "NumTempoDeslocamento",
    "type": "number",
    "decimalChar": ",",
-   "sampleEmptyShare": 0.173
+   "sampleEmptyShare": 0.1544
   },
   {
    "name": "NumTempoExecucao",
    "type": "number",
    "decimalChar": ",",
-   "sampleEmptyShare": 0.177
+   "sampleEmptyShare": 0.2056
   }
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-02T18:16:27+00:00",
-  "sha256": "7ed1050092342916bc6e797f4dd79577ac84683956963e1f2c3be652a7876c8c",
+  "observed_at": "2026-12-14T21:27:58+00:00",
+  "sha256": "73da77360b6522309ce44f12d1cc56735724dc65e0b38af8db7c14afc1403b6c",
   "encoding": "utf-8",
   "delimiter": ";",
   "sample_rows": 5000,

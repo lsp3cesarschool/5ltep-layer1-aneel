@@ -24,7 +24,7 @@
   {
    "name": "QtdTorLinTms",
    "type": "integer",
-   "sampleEmptyShare": 0.0221
+   "sampleEmptyShare": 0.0219
   },
   {
    "name": "IdeOnsSbeOrigem",
@@ -34,7 +34,7 @@
   {
    "name": "IdeOnsSbeDestino",
    "type": "string",
-   "sampleEmptyShare": 0.0102
+   "sampleEmptyShare": 0.0101
   },
   {
    "name": "IdeMdl",
@@ -100,11 +100,11 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-09T12:31:29+00:00",
-  "sha256": "b122cef75b32520f956df2f0a4c8054d3ec80b76d2ca14f9f2e5541f7183b5c5",
+  "observed_at": "2026-12-14T21:38:58+00:00",
+  "sha256": "026f7daf5490a88e2515b5c0704f0c092507d07890214ce3b22faa51c15ecb1e",
   "encoding": "utf-8",
   "delimiter": ";",
-  "sample_rows": 588,
+  "sample_rows": 594,
   "tables": 1,
   "distinct_headers": 1
  }

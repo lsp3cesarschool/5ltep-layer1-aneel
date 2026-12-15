@@ -19,7 +19,7 @@
   },
   {
    "name": "NumCPFCNPJ",
-   "type": "string",
+   "type": "integer",
    "sampleEmptyShare": 0.0
   },
   {
@@ -80,7 +80,6 @@
   {
    "name": "NumPrazoMedioSolucao",
    "type": "number",
-   "decimalChar": ",",
    "sampleEmptyShare": 0.0
   },
   {
@@ -90,8 +89,7 @@
   },
   {
    "name": "NumSacPrazoMedioSolucaoImproc",
-   "type": "number",
-   "decimalChar": ",",
+   "type": "integer",
    "sampleEmptyShare": 0.0
   },
   {
@@ -117,8 +115,8 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-09T12:36:20+00:00",
-  "sha256": "6c99eb8c9b53c51aae6261a1398168d8ba8911146066231af57c22e10ca86019",
+  "observed_at": "2026-12-14T21:42:11+00:00",
+  "sha256": "61dceb4ba2ecb1ed7d883aed9e0ba68c80eaaaf7ff74e7f81fe7d0a17d2def36",
   "encoding": null,
   "delimiter": null,
   "sample_rows": 5000,

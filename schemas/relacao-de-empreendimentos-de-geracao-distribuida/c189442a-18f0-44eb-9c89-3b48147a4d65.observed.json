@@ -44,7 +44,7 @@
    "name": "MdaTensao",
    "type": "number",
    "decimalChar": ",",
-   "sampleEmptyShare": 0.2921
+   "sampleEmptyShare": 0.3011
   },
   {
    "name": "MdaNivelOperacionalMontante",
@@ -61,11 +61,11 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-09T12:28:47+00:00",
-  "sha256": "7b000078ea47b763fae735efd1c4395fabfac987b783b80d967b1fd84590f699",
+  "observed_at": "2026-12-14T21:36:35+00:00",
+  "sha256": "4f26b89192f960c027037010ca246ae9a1905dc73c934ea854826c9864d5d33f",
   "encoding": "utf-8",
   "delimiter": ";",
-  "sample_rows": 89,
+  "sample_rows": 93,
   "tables": 1,
   "distinct_headers": 1
  }

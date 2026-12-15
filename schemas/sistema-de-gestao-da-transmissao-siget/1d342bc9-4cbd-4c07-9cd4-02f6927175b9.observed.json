@@ -39,12 +39,12 @@
   {
    "name": "MdaCpeRaiNegMdlEqp",
    "type": "number",
-   "sampleEmptyShare": 0.7834
+   "sampleEmptyShare": 0.7832
   },
   {
    "name": "MdaCpeRaivPosMdlEqp",
    "type": "number",
-   "sampleEmptyShare": 0.8106
+   "sampleEmptyShare": 0.8107
   },
   {
    "name": "DscIdcExsMdlCnr",
@@ -55,7 +55,7 @@
    "falseValues": [
     "N"
    ],
-   "sampleEmptyShare": 0.496
+   "sampleEmptyShare": 0.4904
   },
   {
    "name": "DscFinMdlEqp",
@@ -65,17 +65,17 @@
   {
    "name": "MdaPotAtvMdlEqp",
    "type": "number",
-   "sampleEmptyShare": 0.3966
+   "sampleEmptyShare": 0.3973
   },
   {
    "name": "MdaTnsScdMdlEqp",
    "type": "number",
-   "sampleEmptyShare": 0.407
+   "sampleEmptyShare": 0.4076
   },
   {
    "name": "MdaTnsTiaMdlEqp",
    "type": "number",
-   "sampleEmptyShare": 0.6978
+   "sampleEmptyShare": 0.6949
   },
   {
    "name": "NomSubestacao",
@@ -95,11 +95,11 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-09T12:31:28+00:00",
-  "sha256": "1fa4679f17de866ac50a9d7ebd6e52a05fd246182ef9e3d2198b213769ca70f9",
+  "observed_at": "2026-12-14T21:38:57+00:00",
+  "sha256": "fd2c4d61b30aa4c34f46eed0653dd3b66c0bd7a8e2681ad01b4046f2307c7e68",
   "encoding": "utf-8",
   "delimiter": ";",
-  "sample_rows": 2022,
+  "sample_rows": 2039,
   "tables": 1,
   "distinct_headers": 1
  }

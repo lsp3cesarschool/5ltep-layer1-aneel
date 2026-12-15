@@ -87,17 +87,17 @@
   {
    "name": "QtdServAindaNaoRealiz",
    "type": "integer",
-   "sampleEmptyShare": 0.9336
+   "sampleEmptyShare": 0.9292
   },
   {
    "name": "QtdServSuspenso",
    "type": "integer",
-   "sampleEmptyShare": 0.9932
+   "sampleEmptyShare": 0.9926
   },
   {
    "name": "QtdServPendAtdDescPrazo",
    "type": "integer",
-   "sampleEmptyShare": 0.9842
+   "sampleEmptyShare": 0.9844
   },
   {
    "name": "MdaAtrazoServPendAtdDescPrazo",
@@ -124,12 +124,12 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-09T12:21:23+00:00",
-  "sha256": "55ce2da0b286534825fc3853541ce2c5c589febdc65fbb5dfae99e705aedd6ce",
+  "observed_at": "2026-12-14T21:32:16+00:00",
+  "sha256": "066af6adbb16076c01dccf707c7bf329432a3ddb81956214519754ba6df88efc",
   "encoding": "utf-8",
   "delimiter": ";",
   "sample_rows": 5000,
-  "tables": 45,
+  "tables": 47,
   "distinct_headers": 1
  }
 }

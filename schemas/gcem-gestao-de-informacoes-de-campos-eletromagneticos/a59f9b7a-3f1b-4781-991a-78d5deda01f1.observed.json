@@ -90,33 +90,33 @@
    "name": "DatMda",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.0978
+   "sampleEmptyShare": 0.0
   },
   {
    "name": "HorMda",
    "type": "string",
-   "sampleEmptyShare": 0.0978
+   "sampleEmptyShare": 0.0
   },
   {
    "name": "DscMtdCalCpoMgt",
-   "type": "string",
-   "sampleEmptyShare": 0.9022
+   "type": "any",
+   "sampleEmptyShare": 1.0
   },
   {
    "name": "DscMtdCalCpoEle",
-   "type": "string",
-   "sampleEmptyShare": 0.9022
+   "type": "any",
+   "sampleEmptyShare": 1.0
   },
   {
    "name": "DscEqpUtl",
    "type": "string",
-   "sampleEmptyShare": 0.0978
+   "sampleEmptyShare": 0.0
   }
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-02T12:27:09+00:00",
-  "sha256": "346e236c970723197511dc7d12024184096889761b4bb827240e3926e06dccac",
+  "observed_at": "2026-12-14T20:54:43+00:00",
+  "sha256": "a0bc5aa3a08f8b2081e9ddcda935e968229ddc6ab898013e5dd0d068d54eedf5",
   "encoding": "utf-8",
   "delimiter": ";",
   "sample_rows": 5000,

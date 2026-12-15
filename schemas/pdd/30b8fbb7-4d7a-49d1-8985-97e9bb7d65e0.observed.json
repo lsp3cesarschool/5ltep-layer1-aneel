@@ -18,7 +18,7 @@
   {
    "name": "DscTipoOutorga",
    "type": "string",
-   "sampleEmptyShare": 0.003
+   "sampleEmptyShare": 0.0116
   },
   {
    "name": "SigUF",
@@ -43,7 +43,7 @@
   {
    "name": "DscTipoObraClasse",
    "type": "string",
-   "sampleEmptyShare": 0.567
+   "sampleEmptyShare": 0.5422
   },
   {
    "name": "VlrTotalRealizado",
@@ -60,8 +60,8 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-02T18:20:52+00:00",
-  "sha256": "3f2cf5694fecead52a92f53c49f9ce2f9de8396a07d61bc18b1face84ee44295",
+  "observed_at": "2026-12-14T21:28:47+00:00",
+  "sha256": "91d3350756f39cedd4702e0da9e11631db5463dfcdb1e9b021eed2b8c52086c8",
   "encoding": "utf-8",
   "delimiter": ";",
   "sample_rows": 5000,

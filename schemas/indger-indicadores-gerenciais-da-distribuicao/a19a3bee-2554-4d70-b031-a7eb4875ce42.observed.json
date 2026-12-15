@@ -33,7 +33,7 @@
   },
   {
    "name": "CodAlimentador",
-   "type": "string",
+   "type": "integer",
    "sampleEmptyShare": 0.0
   },
   {
@@ -55,27 +55,27 @@
   {
    "name": "NumMesUltInspecao",
    "type": "string",
-   "sampleEmptyShare": 0.6902
+   "sampleEmptyShare": 0.7608
   },
   {
    "name": "NumAnoUltInspecao",
    "type": "integer",
-   "sampleEmptyShare": 0.0384
+   "sampleEmptyShare": 0.0772
   },
   {
    "name": "NumMesUltManutencaoPrev",
    "type": "string",
-   "sampleEmptyShare": 0.6582
+   "sampleEmptyShare": 0.7458
   },
   {
    "name": "NumAnoUltManutencaoPrev",
    "type": "integer",
-   "sampleEmptyShare": 0.0338
+   "sampleEmptyShare": 0.1108
   },
   {
    "name": "NumMesUltManutencaoCorr",
    "type": "string",
-   "sampleEmptyShare": 0.6754
+   "sampleEmptyShare": 0.7532
   },
   {
    "name": "NumAnoUltManutencaoCorr",
@@ -86,7 +86,7 @@
    "name": "PctCarregamentoMaxAlimentador",
    "type": "number",
    "decimalChar": ",",
-   "sampleEmptyShare": 0.0536
+   "sampleEmptyShare": 0.0
   },
   {
    "name": "DthCarga",
@@ -96,8 +96,8 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-09T12:23:20+00:00",
-  "sha256": "87ae7c0f08b255666fdd0bf28086b8f43fab907d7caf42c5250153ab687d45e2",
+  "observed_at": "2026-12-14T21:33:19+00:00",
+  "sha256": "d42abe1d34f565d0a3ad5d461f05da03d89e326d2505b92172f084d5188b2e74",
   "encoding": "utf-8",
   "delimiter": ";",
   "sample_rows": 5000,

@@ -115,7 +115,7 @@
    "name": "DatEfeOprComEpd",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.3165
+   "sampleEmptyShare": 0.3058
   },
   {
    "name": "DatCaoCgmAtoLgl",
@@ -132,11 +132,11 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-09T12:31:25+00:00",
-  "sha256": "6ed39104fd8217a221017788802ce2a69c07bb1973a773232be75d42f30d6e4a",
+  "observed_at": "2026-12-14T21:38:48+00:00",
+  "sha256": "bb64d36232e89d0db8e77c6897a6109e391a1ce70b54d5be17e9dc386ff29445",
   "encoding": "utf-8",
   "delimiter": ";",
-  "sample_rows": 2142,
+  "sample_rows": 2155,
   "tables": 1,
   "distinct_headers": 1
  }

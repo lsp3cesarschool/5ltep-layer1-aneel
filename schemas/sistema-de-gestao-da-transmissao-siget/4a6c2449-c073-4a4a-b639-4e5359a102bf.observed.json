@@ -19,7 +19,7 @@
   {
    "name": "IdeTipAnjManobra",
    "type": "integer",
-   "sampleEmptyShare": 0.0182
+   "sampleEmptyShare": 0.0196
   },
   {
    "name": "IdeSbe",
@@ -39,12 +39,12 @@
   {
    "name": "QtdDijMdlMno",
    "type": "integer",
-   "sampleEmptyShare": 0.1114
+   "sampleEmptyShare": 0.1171
   },
   {
    "name": "QtdChvSccMdlMno",
    "type": "integer",
-   "sampleEmptyShare": 0.1071
+   "sampleEmptyShare": 0.1105
   },
   {
    "name": "IdeOnsSbe",
@@ -69,26 +69,26 @@
   {
    "name": "SglTipAnj",
    "type": "string",
-   "sampleEmptyShare": 0.0182
+   "sampleEmptyShare": 0.0196
   },
   {
    "name": "DscTipAnj",
    "type": "string",
-   "sampleEmptyShare": 0.0182
+   "sampleEmptyShare": 0.0196
   },
   {
    "name": "IdeTipAnj",
    "type": "integer",
-   "sampleEmptyShare": 0.0182
+   "sampleEmptyShare": 0.0196
   }
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-09T12:31:30+00:00",
-  "sha256": "7a0a6e5a15ec8ce2016f3374e5d134d0e78b0534271590f8b99ff2cd4d946744",
+  "observed_at": "2026-12-14T21:38:59+00:00",
+  "sha256": "8c9daad79ce8067b51016f52dd15d7cc6c53851e080124ad118ec9404b85077c",
   "encoding": "utf-8",
   "delimiter": ";",
-  "sample_rows": 3743,
+  "sample_rows": 3784,
   "tables": 1,
   "distinct_headers": 1
  }

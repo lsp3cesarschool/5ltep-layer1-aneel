@@ -79,7 +79,7 @@
    "name": "DatValidadeAtoOriginal",
    "type": "datetime",
    "format": "%Y-%m-%d %H:%M:%S",
-   "sampleEmptyShare": 0.4443
+   "sampleEmptyShare": 0.4415
   },
   {
    "name": "DscEmpreendedores1",
@@ -156,11 +156,11 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-02T12:27:00+00:00",
-  "sha256": "9a21df1755e83922efc657c75f33cb1dc68c95b052e09982e2532fa02f27318c",
+  "observed_at": "2026-12-14T20:54:17+00:00",
+  "sha256": "b0963ced6bdec52a40bcb73ab2abbc0de229bb02a463bd0e42dca0930f736af3",
   "encoding": "utf-8",
   "delimiter": ";",
-  "sample_rows": 1256,
+  "sample_rows": 1257,
   "tables": 1,
   "distinct_headers": 1
  }

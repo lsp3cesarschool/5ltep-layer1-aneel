@@ -61,46 +61,46 @@
    "name": "DatRecebimentoTI",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.544
+   "sampleEmptyShare": 0.5321
   },
   {
    "name": "DscTipoPenalidade",
    "type": "string",
-   "sampleEmptyShare": 0.5301
+   "sampleEmptyShare": 0.5275
   },
   {
    "name": "DatRecebimentoManifestacao",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.7963
+   "sampleEmptyShare": 0.7867
   },
   {
    "name": "DscDecisaoManifestacao",
    "type": "string",
-   "sampleEmptyShare": 0.831
+   "sampleEmptyShare": 0.8234
   },
   {
    "name": "DscAtoManifestacao",
    "type": "string",
-   "sampleEmptyShare": 0.831
+   "sampleEmptyShare": 0.8234
   },
   {
    "name": "DatDecisaoManifestacao",
    "type": "datetime",
    "format": "%Y-%m-%d %H:%M:%S",
-   "sampleEmptyShare": 0.831
+   "sampleEmptyShare": 0.8234
   },
   {
    "name": "DatPublicacaoManifestacao",
    "type": "datetime",
    "format": "%Y-%m-%d %H:%M:%S",
-   "sampleEmptyShare": 0.831
+   "sampleEmptyShare": 0.8234
   },
   {
    "name": "DatProtocoloRecurso",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.9907
+   "sampleEmptyShare": 0.9908
   },
   {
    "name": "DscDecisaoDiretoria",
@@ -125,27 +125,27 @@
   {
    "name": "NumTermoEncerramento",
    "type": "string",
-   "sampleEmptyShare": 0.5579
+   "sampleEmptyShare": 0.5459
   },
   {
    "name": "DatLavraturaTE",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.5579
+   "sampleEmptyShare": 0.5459
   },
   {
    "name": "DscEnquadramentoTI",
    "type": "string",
-   "sampleEmptyShare": 0.5301
+   "sampleEmptyShare": 0.5275
   }
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-02T12:29:47+00:00",
-  "sha256": "767ccc9c743467bbda41ca7240008af88ad2a99026ffae97f33956500b79d254",
+  "observed_at": "2026-12-14T20:55:47+00:00",
+  "sha256": "62e43e1192d003a8a06a2c976726b71f3bfb0719b828ad8d49c4158e388044fd",
   "encoding": "utf-8",
   "delimiter": ";",
-  "sample_rows": 432,
+  "sample_rows": 436,
   "tables": 1,
   "distinct_headers": 1
  }

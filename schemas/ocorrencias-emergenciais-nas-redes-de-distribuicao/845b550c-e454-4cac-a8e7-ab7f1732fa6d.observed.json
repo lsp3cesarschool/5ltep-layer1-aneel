@@ -18,7 +18,7 @@
   },
   {
    "name": "NumOcorrencia",
-   "type": "integer",
+   "type": "string",
    "sampleEmptyShare": 0.0
   },
   {
@@ -51,7 +51,7 @@
   {
    "name": "DscNumInterrupcao",
    "type": "string",
-   "sampleEmptyShare": 0.48
+   "sampleEmptyShare": 0.0
   },
   {
    "name": "MdaPreparo",
@@ -84,8 +84,8 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-02T18:04:21+00:00",
-  "sha256": "56de9466decb688a5cc08cbd636e6e5f0c20a8b5429ddb6bf454f574bcd35cae",
+  "observed_at": "2026-12-14T21:15:18+00:00",
+  "sha256": "1cce152dabdee2e5ac419cbec61a920953a4f04890309a38479ce01d0bad7e73",
   "encoding": "utf-8",
   "delimiter": ";",
   "sample_rows": 5000,

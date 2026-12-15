@@ -35,7 +35,7 @@
    "name": "VlrCustoTotal",
    "type": "number",
    "decimalChar": ",",
-   "sampleEmptyShare": 0.2472
+   "sampleEmptyShare": 0.2476
   },
   {
    "name": "VlrRcbGlobal",
@@ -63,7 +63,7 @@
   {
    "name": "DscJustificativa",
    "type": "string",
-   "sampleEmptyShare": 0.485
+   "sampleEmptyShare": 0.4848
   },
   {
    "name": "DatInicioProjeto",
@@ -80,13 +80,13 @@
   {
    "name": "DscMetodologiaMv",
    "type": "string",
-   "sampleEmptyShare": 0.674
+   "sampleEmptyShare": 0.6738
   }
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-02T12:27:15+00:00",
-  "sha256": "fe2bd23d976084e8d2b6436f38b1475c3a98957b1a65f26328a02a047f5c2416",
+  "observed_at": "2026-12-14T20:54:53+00:00",
+  "sha256": "609ba3df518e87fd2fd241311138b02ba06990a1b2beab383be64e17039f60a4",
   "encoding": "cp1252",
   "delimiter": ";",
   "sample_rows": 5000,

@@ -2,124 +2,117 @@
  "fields": [
   {
    "name": "DatGeracaoConjuntoDados",
-   "type": "date",
-   "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.0
+   "type": "any",
+   "sampleEmptyShare": null
   },
   {
    "name": "CodMunicipioIBGE",
-   "type": "integer",
-   "sampleEmptyShare": 0.0
+   "type": "any",
+   "sampleEmptyShare": null
   },
   {
    "name": "DatInj",
-   "type": "date",
-   "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.0
+   "type": "any",
+   "sampleEmptyShare": null
   },
   {
    "name": "DatLim",
-   "type": "date",
-   "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.0
+   "type": "any",
+   "sampleEmptyShare": null
   },
   {
    "name": "DatOrcamentoConexao",
    "type": "any",
-   "sampleEmptyShare": 1.0
+   "sampleEmptyShare": null
   },
   {
    "name": "DatVistoria",
-   "type": "date",
-   "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.0
+   "type": "any",
+   "sampleEmptyShare": null
   },
   {
    "name": "DatSolicitacao",
-   "type": "date",
-   "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.0
+   "type": "any",
+   "sampleEmptyShare": null
   },
   {
    "name": "DscFonteGeracao",
-   "type": "string",
-   "sampleEmptyShare": 0.0
+   "type": "any",
+   "sampleEmptyShare": null
   },
   {
    "name": "DscModalidade",
-   "type": "string",
-   "sampleEmptyShare": 0.0
+   "type": "any",
+   "sampleEmptyShare": null
   },
   {
    "name": "DscMotivoSituacao",
    "type": "any",
-   "sampleEmptyShare": 1.0
+   "sampleEmptyShare": null
   },
   {
    "name": "DscNecessidadeObras",
-   "type": "string",
-   "sampleEmptyShare": 0.0
+   "type": "any",
+   "sampleEmptyShare": null
   },
   {
    "name": "MdaPotencia",
-   "type": "number",
-   "decimalChar": ",",
-   "sampleEmptyShare": 0.0
+   "type": "any",
+   "sampleEmptyShare": null
   },
   {
    "name": "NumProtocolo",
-   "type": "string",
-   "sampleEmptyShare": 0.0
+   "type": "any",
+   "sampleEmptyShare": null
   },
   {
    "name": "DscSituacaoConexao",
-   "type": "string",
-   "sampleEmptyShare": 0.0
+   "type": "any",
+   "sampleEmptyShare": null
   },
   {
    "name": "DscStatusConexao",
-   "type": "string",
-   "sampleEmptyShare": 0.0
+   "type": "any",
+   "sampleEmptyShare": null
   },
   {
    "name": "DscSubgrupoTarifario",
-   "type": "string",
-   "sampleEmptyShare": 0.0
+   "type": "any",
+   "sampleEmptyShare": null
   },
   {
    "name": "DatPrzEnvio",
-   "type": "date",
-   "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.0
+   "type": "any",
+   "sampleEmptyShare": null
   },
   {
    "name": "SigAgenteDistribuicao",
-   "type": "string",
-   "sampleEmptyShare": 0.0
+   "type": "any",
+   "sampleEmptyShare": null
   },
   {
    "name": "NumCPFCNPJ",
-   "type": "string",
-   "sampleEmptyShare": 0.0
+   "type": "any",
+   "sampleEmptyShare": null
   },
   {
    "name": "NomMunicipio",
-   "type": "string",
-   "sampleEmptyShare": 0.0
+   "type": "any",
+   "sampleEmptyShare": null
   },
   {
    "name": "NomUF",
-   "type": "string",
-   "sampleEmptyShare": 0.0
+   "type": "any",
+   "sampleEmptyShare": null
   }
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-02T11:53:13+00:00",
-  "sha256": "85fce00dc9c9cd92e248273b49fe244806e5293b71ce21ff4d9b03a6772a5af1",
+  "observed_at": "2026-12-14T20:40:23+00:00",
+  "sha256": "fb00b3fb569defe73e9147b02cf4b0925c47b7fce280e1a1108311a4d0ca0bb7",
   "encoding": "utf-8",
   "delimiter": ";",
-  "sample_rows": 5000,
+  "sample_rows": 0,
   "tables": 1,
   "distinct_headers": 1
  }

@@ -72,5 +72,21 @@
    ],
    "schema_removed": true
   }
+ },
+ {
+  "id": "f57dda258c7656e5",
+  "kind": "observed",
+  "dataset": "seguranca-do-trabalho-e-das-instalacoes",
+  "resource_id": "f5afe5c7-75b2-47e3-97d6-06b2bdd142dc",
+  "resource_name": "dominio-indicadores",
+  "at": "2026-12-14T21:28:48+00:00",
+  "before_sha256": "9683a92d3357674d0420830c541322bf77a3ed14f106ee1d310704f0c1f02f90",
+  "after_sha256": "d22d027c11da878f82e7777c65dc6b4c6c99db015ce5270ed7a7eae230885880",
+  "changes": {
+   "encoding": {
+    "before": "cp1252",
+    "after": "utf-8"
+   }
+  }
  }
 ]

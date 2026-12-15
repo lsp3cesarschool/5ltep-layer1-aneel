@@ -78,7 +78,7 @@
   {
    "name": "NumDespachoTeste",
    "type": "integer",
-   "sampleEmptyShare": 0.4906
+   "sampleEmptyShare": 0.4914
   },
   {
    "name": "MdaPotenciaLiberadaComercial",
@@ -101,13 +101,13 @@
   {
    "name": "NumDespachoComercial",
    "type": "integer",
-   "sampleEmptyShare": 0.4898
+   "sampleEmptyShare": 0.4906
   }
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-09T12:25:20+00:00",
-  "sha256": "c51d3ffb0ea7580be05b44c9ae492fe912ef7de6cdb51c4adee850b126febe0b",
+  "observed_at": "2026-12-14T21:34:10+00:00",
+  "sha256": "86b1aceed80c1392702cf7eccf00c4e0a657c32e24921d32554218be3cdb44fa",
   "encoding": "utf-8",
   "delimiter": ";",
   "sample_rows": 5000,

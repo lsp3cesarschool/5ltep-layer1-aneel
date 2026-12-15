@@ -5,8 +5,8 @@
   "name": "ANEEL",
   "title": "ANEEL open data portal (Dados Abertos ANEEL)"
  },
- "generated_at": "2026-11-09T14:01:30+00:00",
- "census_at": "2026-11-09T12:10:31+00:00",
+ "generated_at": "2026-12-15T00:05:34+00:00",
+ "census_at": "2026-12-14T20:00:30+00:00",
  "method": {
   "rotation_days": 28,
   "sample_rows": 5000,
@@ -39,90 +39,118 @@
  "tables": {
   "total": 353,
   "by_level": {
-   "0": 93,
+   "0": 94,
    "1": 220,
    "2": 0,
    "3": 4,
-   "4": 36
+   "4": 35
   },
-  "validated": 335,
-  "validation_coverage": 0.949,
-  "errors": 18,
-  "queue_remaining": 0,
-  "declared_gb": 71.65,
+  "validated": 331,
+  "validation_coverage": 0.9377,
+  "errors": 22,
+  "queue_remaining": 55,
+  "declared_gb": 58.33,
   "size_unknown": 0,
   "by_format": {
    "csv": {
     "files": 204,
-    "gb": 26.91,
+    "gb": 16.08,
     "size_unknown": 0
    },
    "zip": {
     "files": 143,
-    "gb": 44.52,
+    "gb": 42.07,
     "size_unknown": 0
    },
    "parquet": {
     "files": 6,
-    "gb": 0.22,
+    "gb": 0.17,
     "size_unknown": 0
    }
   },
-  "queue_gb": 0.0,
-  "queue_largest": []
+  "queue_gb": 10.24,
+  "queue_largest": [
+   {
+    "id": "fb8580e8-61a1-43ed-8ed8-59335187d9ff",
+    "name": "Beneficiários da CDE - nov/21",
+    "gb": 0.38
+   },
+   {
+    "id": "6e0153b1-e938-4c67-8c01-e7742c7228e8",
+    "name": "Beneficiários da CDE - mai/25",
+    "gb": 0.37
+   },
+   {
+    "id": "7fc31e48-0e3c-444a-a26e-869f8ba7bdbe",
+    "name": "Beneficiários da CDE - abr/25",
+    "gb": 0.36
+   },
+   {
+    "id": "f99097fa-6abd-4ce0-96a1-7c231343be43",
+    "name": "Beneficiários da CDE - jun/25",
+    "gb": 0.36
+   },
+   {
+    "id": "d31f2c92-eac1-42bf-93b5-738f539863db",
+    "name": "Beneficiários da CDE - jan/25",
+    "gb": 0.36
+   }
+  ]
  },
  "schema_sources": {
   "extracted": 157,
-  "datastore": 36
+  "datastore": 35
  },
  "conformance_by_source": {
   "extracted": {
    "verifiable": 157,
-   "conformant": 27,
-   "l1_rate": 0.172
+   "conformant": 28,
+   "l1_rate": 0.1783
   },
   "datastore": {
-   "verifiable": 36,
-   "conformant": 35,
-   "l1_rate": 0.9722
+   "verifiable": 35,
+   "conformant": 34,
+   "l1_rate": 0.9714
   }
  },
- "verifiable": 193,
+ "verifiable": 192,
  "conformant": 62,
- "l1_rate": 0.3212,
+ "l1_rate": 0.3229,
  "l1_pass": false,
  "drift": {
-  "observed": 3,
-  "declared": 0,
-  "files_with_baseline": 335,
-  "first_baseline_at": "2026-10-19T09:27:22+00:00",
-  "last_observed_at": "2026-11-09T13:58:59+00:00"
+  "observed": 4,
+  "declared": 1,
+  "files_with_baseline": 331,
+  "first_baseline_at": "2026-11-02T17:13:46+00:00",
+  "last_observed_at": "2026-12-15T00:02:26+00:00"
  },
  "coverage": {
   "files": 353,
-  "read": 335,
+  "read": 331,
   "empty": 0,
   "not_tabular": 0,
   "too_large": 0,
-  "not_downloaded": 18,
+  "not_downloaded": 22,
   "pending": 0,
   "not_downloaded_by_reason": {
-   "redirect loop": 11,
-   "other": 6,
-   "HTTP 502": 1
+   "redirect loop": 12,
+   "other": 4,
+   "SSLError": 4,
+   "Timeout": 2
   },
   "not_downloaded_by_host": {
-   "redirect loop · dadosabertos.aneel.gov.br": 11,
-   "other · dadosabertos.aneel.gov.br": 6,
-   "HTTP 502 · dadosabertos.aneel.gov.br": 1
+   "redirect loop · dadosabertos.aneel.gov.br": 12,
+   "other · dadosabertos.aneel.gov.br": 4,
+   "SSLError · dadosabertos.aneel.gov.br": 4,
+   "Timeout · dadosabertos.aneel.gov.br": 2
   },
-  "read_without_schema": 142,
-  "checked": 193,
-  "conform": 62,
+  "read_without_schema": 146,
+  "checked": 185,
+  "conform": 61,
   "fail_missing_fields": 12,
   "fail_undeclared_columns": 12,
-  "fail_cells_over_limit": 123,
-  "fail_only_cells": 119
+  "fail_cells_over_limit": 116,
+  "fail_only_cells": 112
  },
  "not_tables": {
   "count": 0,
@@ -130,16 +158,16 @@
  },
  "distributions": {
   "tables_with_other_formats": 113,
-  "other_formats": 100,
-  "compared": 99,
-  "same_columns": 97,
+  "other_formats": 102,
+  "compared": 97,
+  "same_columns": 95,
   "spelling_only": 0,
   "different_columns": 2,
   "not_compared": {
-   "error": 1
+   "error": 5
   },
   "by_format": {
-   "parquet": 90,
+   "parquet": 92,
    "xml": 7,
    "zip": 2,
    "json": 1
@@ -148,33 +176,33 @@
  "network": {
   "total": {
    "files": 353,
-   "failed_files": 18,
-   "gb": 63.34,
-   "minutes": 1002.5,
-   "end_to_end_mb_s": 1.05,
+   "failed_files": 22,
+   "gb": 53.91,
+   "minutes": 659.2,
+   "end_to_end_mb_s": 1.36,
    "zip_download_mb_s": 5.36,
-   "first_byte_s_median": 0.7,
-   "network_share": 0.174,
-   "network_mb_s": 6.07,
+   "first_byte_s_median": 0.47,
+   "network_share": 0.27,
+   "network_mb_s": 5.05,
    "request_failures": {
-    "ConnectionError": 1,
-    "HTTP 502": 2
+    "SSLError": 17,
+    "HTTP 502": 1
    }
   },
   "by_host": {
    "dadosabertos.aneel.gov.br": {
     "files": 353,
-    "failed_files": 18,
-    "gb": 63.34,
-    "minutes": 1002.5,
-    "end_to_end_mb_s": 1.05,
+    "failed_files": 22,
+    "gb": 53.91,
+    "minutes": 659.2,
+    "end_to_end_mb_s": 1.36,
     "zip_download_mb_s": 5.36,
-    "first_byte_s_median": 0.7,
-    "network_share": 0.174,
-    "network_mb_s": 6.07,
+    "first_byte_s_median": 0.47,
+    "network_share": 0.27,
+    "network_mb_s": 5.05,
     "request_failures": {
-     "ConnectionError": 1,
-     "HTTP 502": 2
+     "SSLError": 17,
+     "HTTP 502": 1
     }
    }
   }
@@ -215,7 +243,7 @@
    "date_fields_with_declared_format": null
   },
   "files_vs_dictionaries": {
-   "checked": 193,
+   "checked": 185,
    "with_declared_fields_missing": 12,
    "with_undeclared_columns": 12,
    "with_spelling_differences": 1,
@@ -223,10 +251,10 @@
    "similar_names": 8,
    "declared_fields_missing": 115,
    "formats_inferred_from_data": {
-    "format": 307,
-    "decimalChar": 196,
+    "format": 298,
+    "decimalChar": 188,
     "type": 17,
-    "groupChar": 96
+    "groupChar": 91
    }
   },
   "copies": {
@@ -239,30 +267,31 @@
    "results_copied": 0
   },
   "files": {
-   "validated": 335,
+   "validated": 331,
    "encodings": {
-    "utf-8": 285,
-    "cp1252": 43,
+    "utf-8": 283,
+    "cp1252": 41,
     "utf-8-sig": 1
    },
    "delimiters": {
-    ";": 227,
-    ",": 102
+    ";": 229,
+    ",": 96
    },
-   "with_decode_errors": 106,
-   "with_ragged_rows": 2,
+   "with_decode_errors": 100,
+   "with_ragged_rows": 1,
    "zips_with_several_headers": 0,
    "with_columns_without_name": 0,
    "not_tabular": 0,
    "not_tables": 0,
    "formats": {
-    "csv": 329,
+    "csv": 325,
     "parquet": 6
    },
    "unreachable_by_reason": {
-    "redirect loop": 11,
-    "other": 6,
-    "HTTP 502": 1
+    "redirect loop": 12,
+    "other": 4,
+    "SSLError": 4,
+    "Timeout": 2
    }
   },
   "pdf_extraction": {
@@ -289,11 +318,11 @@
    }
   },
   "delivery": {
-   "probed_at": "2026-11-09T12:10:31+00:00",
+   "probed_at": "2026-12-14T20:00:30+00:00",
    "hosts": {
     "dadosabertos.aneel.gov.br": {
      "linked": 353,
-     "files": 335,
+     "files": 331,
      "served_by": [
       "dadosabertos.aneel.gov.br"
      ],
@@ -302,27 +331,27 @@
      ],
      "probes": 3,
      "range": "honoured",
-     "with_etag": 335,
-     "with_last_modified": 335,
+     "with_etag": 331,
+     "with_last_modified": 331,
      "without_validator": 0,
      "without_length": 0,
-     "of": 335,
+     "of": 331,
      "generic_type": 0,
-     "typed": 335,
+     "typed": 331,
      "content_types": {
-      "text/csv": 233,
-      "application/zip": 96,
+      "text/csv": 236,
+      "application/zip": 89,
       "application/octet-stream": 6
      },
      "broken_links": 0,
-     "redirect_loops": 11
+     "redirect_loops": 12
     }
    },
    "suggestions": [
     {
      "id": "redirect-loops",
      "host": "dadosabertos.aneel.gov.br",
-     "n": 11,
+     "n": 12,
      "of": 353
     }
    ]
@@ -573,8 +602,8 @@
    "name": "indicadores-coletivos-de-continuidade-dec-e-fec",
    "level": 0,
    "tables": 8,
-   "verifiable": 2,
-   "conformant": 2,
+   "verifiable": 1,
+   "conformant": 1,
    "l1_rate": 1.0
   },
   {
@@ -646,8 +675,8 @@
    "level": 1,
    "tables": 10,
    "verifiable": 10,
-   "conformant": 8,
-   "l1_rate": 0.8
+   "conformant": 9,
+   "l1_rate": 0.9
   },
   {
    "name": "ocorrencias-emergenciais-nas-redes-de-distribuicao",

@@ -85,13 +85,13 @@
    "name": "DatInicioOpTesteOutorgada",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.9096
+   "sampleEmptyShare": 0.9092
   },
   {
    "name": "DatLiberOpTesteRealizado",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.9834
+   "sampleEmptyShare": 0.983
   },
   {
    "name": "DatUGInicioOpComerOutorgado",
@@ -103,13 +103,13 @@
    "name": "DatPrevisaoOpComercialSFG",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.1308
+   "sampleEmptyShare": 0.1246
   }
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-09T12:25:28+00:00",
-  "sha256": "ab486f0ad06cea0c4a55c0b7dd3a31a27e232ae6633608f978bf1fc3b11303c9",
+  "observed_at": "2026-12-14T21:34:22+00:00",
+  "sha256": "925f529dc7a01579cb8db69598bb1fe518c3674a5bdeea6e8459e40ada355afe",
   "encoding": "utf-8",
   "delimiter": ";",
   "sample_rows": 5000,

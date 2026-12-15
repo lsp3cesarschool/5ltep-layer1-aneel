@@ -9,7 +9,7 @@
   {
    "name": "SigAgente",
    "type": "string",
-   "sampleEmptyShare": 0.0718
+   "sampleEmptyShare": 0.067
   },
   {
    "name": "NumCNPJ",
@@ -50,8 +50,8 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-09T12:19:10+00:00",
-  "sha256": "c44f3f33c0a0daa8bdc28bfb5343be6d1f35b74a8c1d08ea01e19ebd2936c857",
+  "observed_at": "2026-12-14T21:31:22+00:00",
+  "sha256": "980aa04269873feefb0f60c0a0a082265908551f5df767f2aa5a315764cfdcdf",
   "encoding": "utf-8",
   "delimiter": ";",
   "sample_rows": 5000,

@@ -66,7 +66,7 @@
    "name": "DatRecebimentoTIPE",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.2935
+   "sampleEmptyShare": 0.2886
   },
   {
    "name": "DscTipoPenalidade",
@@ -76,8 +76,8 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-02T12:29:52+00:00",
-  "sha256": "3489c9538f38f63a8a4c22b544d9fa63d5b6a0595d56093fc9b53af0e3d52d1b",
+  "observed_at": "2026-12-14T20:55:48+00:00",
+  "sha256": "74f38df2c73281cbe9f755c8d954d0461432e510bd7cdf4ff23e9c64ea345f09",
   "encoding": "utf-8",
   "delimiter": ";",
   "sample_rows": 201,

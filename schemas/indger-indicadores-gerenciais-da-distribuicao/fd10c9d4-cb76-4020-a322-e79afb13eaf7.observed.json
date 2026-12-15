@@ -250,8 +250,8 @@
   },
   {
    "name": "QtdAtendRealizPostoDiaCasoFor",
-   "type": "any",
-   "sampleEmptyShare": 1.0
+   "type": "integer",
+   "sampleEmptyShare": 0.9974
   },
   {
    "name": "MdaTempoMedAtendimentoPosto",
@@ -268,7 +268,7 @@
   {
    "name": "QtdAtendRealizMais30MinDiaNor",
    "type": "integer",
-   "sampleEmptyShare": 0.496
+   "sampleEmptyShare": 0.7996
   },
   {
    "name": "QtdAtendRealizMais30MinDiaFor",
@@ -278,42 +278,42 @@
   {
    "name": "QtdInspecVerifProcIrregular",
    "type": "integer",
-   "sampleEmptyShare": 0.2246
+   "sampleEmptyShare": 0.338
   },
   {
    "name": "QtdTermosOcorrInspecao",
    "type": "integer",
-   "sampleEmptyShare": 0.3382
+   "sampleEmptyShare": 0.3504
   },
   {
    "name": "QtdTermosOcorrInspecaoCobr",
    "type": "integer",
-   "sampleEmptyShare": 0.8716
+   "sampleEmptyShare": 0.6322
   },
   {
    "name": "QtdTermosOcorrInspecaoEncerr",
    "type": "integer",
-   "sampleEmptyShare": 0.2534
+   "sampleEmptyShare": 0.3812
   },
   {
    "name": "QtdProceCobrDefMedidor",
    "type": "integer",
-   "sampleEmptyShare": 0.8232
+   "sampleEmptyShare": 0.6474
   },
   {
    "name": "QtdReligCobr",
    "type": "integer",
-   "sampleEmptyShare": 0.4436
+   "sampleEmptyShare": 0.3148
   },
   {
    "name": "QtdUCSuspInadimplemento",
    "type": "integer",
-   "sampleEmptyShare": 0.1678
+   "sampleEmptyShare": 0.0776
   },
   {
    "name": "QtdSuspIndev",
    "type": "integer",
-   "sampleEmptyShare": 0.9902
+   "sampleEmptyShare": 0.9
   },
   {
    "name": "VlrTotCompSuspIndevida",
@@ -329,8 +329,8 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-09T12:21:55+00:00",
-  "sha256": "e1a41c0d76df3b303f918c86ab0ccfaf4e0c2f8bf71434fdee5cc846d80fb4ee",
+  "observed_at": "2026-12-14T21:32:40+00:00",
+  "sha256": "05418c629f0357464b39d58039cd7dc6ab883f64f2c7d79d49a791518206046b",
   "encoding": "utf-8",
   "delimiter": ";",
   "sample_rows": 5000,

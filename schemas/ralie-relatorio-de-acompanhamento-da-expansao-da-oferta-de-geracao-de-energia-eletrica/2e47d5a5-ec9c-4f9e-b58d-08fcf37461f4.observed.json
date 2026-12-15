@@ -26,7 +26,7 @@
    "name": "DatEmissaoAto",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.0005
+   "sampleEmptyShare": 0.0
   },
   {
    "name": "SigUFPrincipal",
@@ -57,16 +57,16 @@
    "name": "DatInicioSuprimento",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.9182
+   "sampleEmptyShare": 0.9056
   }
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-09T12:25:48+00:00",
-  "sha256": "e7cf2c2867070aa0f4856cb1c96b290b7ce0e429de313ea11bb5a4a80ac8920c",
+  "observed_at": "2026-12-14T21:34:41+00:00",
+  "sha256": "41bb3b9fc35fa556fb7047a7a906ebc6bc4c87a76d3187288a7e91bb00c95b51",
   "encoding": "utf-8",
   "delimiter": ";",
-  "sample_rows": 2214,
+  "sample_rows": 1917,
   "tables": 1,
   "distinct_headers": 1
  }

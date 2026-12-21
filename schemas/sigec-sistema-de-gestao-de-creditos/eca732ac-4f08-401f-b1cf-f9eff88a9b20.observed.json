@@ -32,12 +32,12 @@
    "name": "DatPagamentoTitulo",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.1918
+   "sampleEmptyShare": 0.1826
   },
   {
    "name": "QtdDiasEmAtraso",
    "type": "integer",
-   "sampleEmptyShare": 0.1918
+   "sampleEmptyShare": 0.1826
   },
   {
    "name": "SigNomAgente",
@@ -90,7 +90,7 @@
    "name": "VlrTotPagArr",
    "type": "number",
    "decimalChar": ",",
-   "sampleEmptyShare": 0.1916
+   "sampleEmptyShare": 0.1824
   },
   {
    "name": "VlrTotDifPvrPagArr",
@@ -107,8 +107,8 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-12-14T21:36:03+00:00",
-  "sha256": "d0573bef7b13f7a151efe0885d5e805e82d1c32046ca617d91e9cf8121b0884a",
+  "observed_at": "2026-12-21T12:00:32+00:00",
+  "sha256": "87248dea4453e6c17b40df03e5e2b88055363fb43b9d8988c33883b277383192",
   "encoding": "utf-8",
   "delimiter": ";",
   "sample_rows": 5000,

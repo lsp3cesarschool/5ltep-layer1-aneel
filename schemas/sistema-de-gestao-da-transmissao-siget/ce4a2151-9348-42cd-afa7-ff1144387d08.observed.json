@@ -24,7 +24,7 @@
   {
    "name": "DscUso",
    "type": "string",
-   "sampleEmptyShare": 0.8723
+   "sampleEmptyShare": 0.8462
   },
   {
    "name": "SigAgente",
@@ -69,7 +69,7 @@
   {
    "name": "NumAtoLegal",
    "type": "string",
-   "sampleEmptyShare": 0.3126
+   "sampleEmptyShare": 0.433
   },
   {
    "name": "DscRAP",
@@ -97,12 +97,12 @@
   {
    "name": "SigUsuarioPagador",
    "type": "string",
-   "sampleEmptyShare": 0.9025
+   "sampleEmptyShare": 0.8857
   },
   {
    "name": "NumCNPJPagador",
    "type": "string",
-   "sampleEmptyShare": 0.9025
+   "sampleEmptyShare": 0.8857
   },
   {
    "name": "DscCicloTarifario",
@@ -117,11 +117,11 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-12-14T21:47:08+00:00",
-  "sha256": "6ed068657f475e811aa7d6b6a2b3d3592c659282ff1293c5a5f61d3b2dcb44cd",
+  "observed_at": "2026-12-21T12:21:26+00:00",
+  "sha256": "c05eb3ad519277810e0bd64302b4405536fd6c879bcb263d29d2f473ac169f41",
   "encoding": "cp1252",
   "delimiter": ";",
-  "sample_rows": 595,
+  "sample_rows": 455,
   "tables": 1,
   "distinct_headers": 1
  }

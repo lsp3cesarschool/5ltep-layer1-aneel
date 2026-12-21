@@ -1057,7 +1057,7 @@
  },
  "cc651c68-a8e6-485f-b1c0-ac36aab0ca47": {
   "dataset": "autos-de-infracao-cadastrados-pelas-areas-de-fiscalizacao-modelo-vigente-ate-2015",
-  "checked_at": "2026-12-14T21:53:45+00:00",
+  "checked_at": "2026-12-21T12:31:19+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
@@ -1548,7 +1548,7 @@
  },
  "3ae4d382-7072-4b08-90a4-dcd187a2eae2": {
   "dataset": "base-de-dados-geografica-da-distribuidora-bdgd",
-  "checked_at": "2026-12-14T21:55:57+00:00",
+  "checked_at": "2026-12-21T12:33:59+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
@@ -1558,7 +1558,7 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "status": "error",
-  "error": "ProtocolError: (…, IncompleteRead(1099112448 bytes read, 162110298 more expected))",
+  "error": "ReadTimeoutError: HTTPSConnectionPool(host=…, port=443): Read timed out.",
   "reason": "error"
  },
  "684a68fd-4278-4af1-bcf2-c02810dd7c0c": {
@@ -6465,7 +6465,7 @@
  },
  "d0437ed9-45a4-4f62-8a7d-90b27c87726e": {
   "dataset": "beneficiarios-da-cde",
-  "checked_at": "2026-12-14T22:53:32+00:00",
+  "checked_at": "2026-12-21T13:12:11+00:00",
   "schema_kind": "extracted",
   "schema_fingerprint": "88c62cc15e95a4a2",
   "ckan": {
@@ -6474,24 +6474,39 @@
    "size": 326869517
   },
   "host": "dadosabertos.aneel.gov.br",
-  "status": "error",
-  "error": "SSLError: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/a7191647-b187-4893-b20a-8954d57ff89c/resource/d0437ed9-45a4-4f62-8a7d-90b27c87726e/download/cde-beneficiarios-01dec2020.zip (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHIL […]",
-  "header": [
-   "DatGeracaoConjuntoDados",
-   "AnmReferencia",
-   "SigAgente",
-   "NumCNPJDistribuidora",
-   "CodIbgeMunicipio",
-   "IdcTipoFaturamento",
-   "IdcClasseConsumidor",
-   "IdcSubclasse",
-   "IdcSubgrupoTarifario",
-   "IdcTipoCompraEnergia",
-   "NomCliente",
-   "NumCPFCNPJCliente",
-   "DscTipoSubsidio",
-   "VlrSubsidio"
+  "timing": {
+   "first_byte_s": 1.2,
+   "download_s": 129.67,
+   "network_s": 123.78
+  },
+  "first_seen": "2026-10-03T07:00:29+00:00",
+  "pass_history": [
+   [
+    "2026-10-03",
+    false
+   ],
+   [
+    "2026-11-02",
+    false
+   ],
+   [
+    "2026-12-21",
+    false
+   ]
   ],
+  "status": "ok",
+  "validated_at": "2026-12-21T13:12:11+00:00",
+  "seconds": 391.1,
+  "sha256": "67d8a4b87de94926937258e92291efa1df93c09b5d9f6e1bcb245f268d35df09",
+  "bytes": 326869517,
+  "kind": "zip",
+  "http": {
+   "etag": "\"1784914113.3250728-326869517-1989284456\"",
+   "last_modified": "Fri, 24 Jul 2026 17:28:33 GMT",
+   "content_length": 326869517,
+   "content_type": "text/csv",
+   "served_by": "dadosabertos.aneel.gov.br"
+  },
   "summary": {
    "tables": 1,
    "rows": 16833477,
@@ -6543,34 +6558,6 @@
     "pass": false
    }
   },
-  "validated_at": "2026-11-02T14:58:30+00:00",
-  "sha256": "67d8a4b87de94926937258e92291efa1df93c09b5d9f6e1bcb245f268d35df09",
-  "pass_history": [
-   [
-    "2026-10-03",
-    false
-   ],
-   [
-    "2026-11-02",
-    false
-   ]
-  ],
-  "first_seen": "2026-10-03T07:00:29+00:00",
-  "reason": "rotation"
- },
- "2e6d3d91-50c9-44b0-9967-cf0edaf7b2df": {
-  "dataset": "beneficiarios-da-cde",
-  "checked_at": "2026-12-14T22:54:44+00:00",
-  "schema_kind": "extracted",
-  "schema_fingerprint": "88c62cc15e95a4a2",
-  "ckan": {
-   "url": "https://dadosabertos.aneel.gov.br/dataset/a7191647-b187-4893-b20a-8954d57ff89c/resource/2e6d3d91-50c9-44b0-9967-cf0edaf7b2df/download/cde-beneficiarios-01jan2021.zip",
-   "last_modified": "2026-07-24T17:30:49.609143",
-   "size": 326561768
-  },
-  "host": "dadosabertos.aneel.gov.br",
-  "status": "error",
-  "error": "SSLError: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/a7191647-b187-4893-b20a-8954d57ff89c/resource/2e6d3d91-50c9-44b0-9967-cf0edaf7b2df/download/cde-beneficiarios-01jan2021.zip (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHIL […]",
   "header": [
    "DatGeracaoConjuntoDados",
    "AnmReferencia",
@@ -6587,6 +6574,52 @@
    "DscTipoSubsidio",
    "VlrSubsidio"
   ],
+  "reason": "error"
+ },
+ "2e6d3d91-50c9-44b0-9967-cf0edaf7b2df": {
+  "dataset": "beneficiarios-da-cde",
+  "checked_at": "2026-12-21T13:14:12+00:00",
+  "schema_kind": "extracted",
+  "schema_fingerprint": "88c62cc15e95a4a2",
+  "ckan": {
+   "url": "https://dadosabertos.aneel.gov.br/dataset/a7191647-b187-4893-b20a-8954d57ff89c/resource/2e6d3d91-50c9-44b0-9967-cf0edaf7b2df/download/cde-beneficiarios-01jan2021.zip",
+   "last_modified": "2026-07-24T17:30:49.609143",
+   "size": 326561768
+  },
+  "host": "dadosabertos.aneel.gov.br",
+  "timing": {
+   "first_byte_s": 4.21,
+   "download_s": 120.82,
+   "network_s": 111.76
+  },
+  "first_seen": "2026-10-03T07:06:24+00:00",
+  "pass_history": [
+   [
+    "2026-10-03",
+    false
+   ],
+   [
+    "2026-11-02",
+    false
+   ],
+   [
+    "2026-12-21",
+    false
+   ]
+  ],
+  "status": "ok",
+  "validated_at": "2026-12-21T13:14:12+00:00",
+  "seconds": 533.4,
+  "sha256": "4a46d24366266e33a9339a1142bf9de631148d24be51d88507828bab904225fd",
+  "bytes": 326561768,
+  "kind": "zip",
+  "http": {
+   "etag": "\"1784914250.3636086-326561768-2031751968\"",
+   "last_modified": "Fri, 24 Jul 2026 17:30:50 GMT",
+   "content_length": 326561768,
+   "content_type": "application/zip",
+   "served_by": "dadosabertos.aneel.gov.br"
+  },
   "summary": {
    "tables": 1,
    "rows": 16855445,
@@ -6638,34 +6671,6 @@
     "pass": false
    }
   },
-  "validated_at": "2026-11-02T15:00:44+00:00",
-  "sha256": "4a46d24366266e33a9339a1142bf9de631148d24be51d88507828bab904225fd",
-  "pass_history": [
-   [
-    "2026-10-03",
-    false
-   ],
-   [
-    "2026-11-02",
-    false
-   ]
-  ],
-  "first_seen": "2026-10-03T07:06:24+00:00",
-  "reason": "rotation"
- },
- "99edb958-2828-402b-ba5b-a4a4e91f20f9": {
-  "dataset": "beneficiarios-da-cde",
-  "checked_at": "2026-12-14T22:55:56+00:00",
-  "schema_kind": "extracted",
-  "schema_fingerprint": "88c62cc15e95a4a2",
-  "ckan": {
-   "url": "https://dadosabertos.aneel.gov.br/dataset/a7191647-b187-4893-b20a-8954d57ff89c/resource/99edb958-2828-402b-ba5b-a4a4e91f20f9/download/cde-beneficiarios-01feb2021.zip",
-   "last_modified": "2026-07-24T17:29:30.845495",
-   "size": 324991265
-  },
-  "host": "dadosabertos.aneel.gov.br",
-  "status": "error",
-  "error": "SSLError: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/a7191647-b187-4893-b20a-8954d57ff89c/resource/99edb958-2828-402b-ba5b-a4a4e91f20f9/download/cde-beneficiarios-01feb2021.zip (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHIL […]",
   "header": [
    "DatGeracaoConjuntoDados",
    "AnmReferencia",
@@ -6682,6 +6687,52 @@
    "DscTipoSubsidio",
    "VlrSubsidio"
   ],
+  "reason": "error"
+ },
+ "99edb958-2828-402b-ba5b-a4a4e91f20f9": {
+  "dataset": "beneficiarios-da-cde",
+  "checked_at": "2026-12-21T13:15:51+00:00",
+  "schema_kind": "extracted",
+  "schema_fingerprint": "88c62cc15e95a4a2",
+  "ckan": {
+   "url": "https://dadosabertos.aneel.gov.br/dataset/a7191647-b187-4893-b20a-8954d57ff89c/resource/99edb958-2828-402b-ba5b-a4a4e91f20f9/download/cde-beneficiarios-01feb2021.zip",
+   "last_modified": "2026-07-24T17:29:30.845495",
+   "size": 324991265
+  },
+  "host": "dadosabertos.aneel.gov.br",
+  "timing": {
+   "first_byte_s": 1.2,
+   "download_s": 98.88,
+   "network_s": 91.21
+  },
+  "first_seen": "2026-10-03T07:12:37+00:00",
+  "pass_history": [
+   [
+    "2026-10-03",
+    false
+   ],
+   [
+    "2026-11-02",
+    false
+   ],
+   [
+    "2026-12-21",
+    false
+   ]
+  ],
+  "status": "ok",
+  "validated_at": "2026-12-21T13:15:51+00:00",
+  "seconds": 395.5,
+  "sha256": "d49cf598b62c1728a082b1e26d48c0a651096cb0f1ab4e5f01b86eeaee585dcb",
+  "bytes": 324991265,
+  "kind": "zip",
+  "http": {
+   "etag": "\"1784914171.5270262-324991265-2043351743\"",
+   "last_modified": "Fri, 24 Jul 2026 17:29:31 GMT",
+   "content_length": 324991265,
+   "content_type": "application/zip",
+   "served_by": "dadosabertos.aneel.gov.br"
+  },
   "summary": {
    "tables": 1,
    "rows": 16849818,
@@ -6733,34 +6784,6 @@
     "pass": false
    }
   },
-  "validated_at": "2026-11-02T15:04:00+00:00",
-  "sha256": "d49cf598b62c1728a082b1e26d48c0a651096cb0f1ab4e5f01b86eeaee585dcb",
-  "pass_history": [
-   [
-    "2026-10-03",
-    false
-   ],
-   [
-    "2026-11-02",
-    false
-   ]
-  ],
-  "first_seen": "2026-10-03T07:12:37+00:00",
-  "reason": "rotation"
- },
- "1975a3f7-b6a9-4e97-98c1-38becb743ef7": {
-  "dataset": "beneficiarios-da-cde",
-  "checked_at": "2026-12-14T22:57:12+00:00",
-  "schema_kind": "extracted",
-  "schema_fingerprint": "88c62cc15e95a4a2",
-  "ckan": {
-   "url": "https://dadosabertos.aneel.gov.br/dataset/a7191647-b187-4893-b20a-8954d57ff89c/resource/1975a3f7-b6a9-4e97-98c1-38becb743ef7/download/cde-beneficiarios-01mar2021.zip",
-   "last_modified": "2026-07-24T17:33:38.427657",
-   "size": 345096938
-  },
-  "host": "dadosabertos.aneel.gov.br",
-  "status": "error",
-  "error": "SSLError: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/a7191647-b187-4893-b20a-8954d57ff89c/resource/1975a3f7-b6a9-4e97-98c1-38becb743ef7/download/cde-beneficiarios-01mar2021.zip (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHIL […]",
   "header": [
    "DatGeracaoConjuntoDados",
    "AnmReferencia",
@@ -6777,6 +6800,52 @@
    "DscTipoSubsidio",
    "VlrSubsidio"
   ],
+  "reason": "error"
+ },
+ "1975a3f7-b6a9-4e97-98c1-38becb743ef7": {
+  "dataset": "beneficiarios-da-cde",
+  "checked_at": "2026-12-21T13:17:24+00:00",
+  "schema_kind": "extracted",
+  "schema_fingerprint": "88c62cc15e95a4a2",
+  "ckan": {
+   "url": "https://dadosabertos.aneel.gov.br/dataset/a7191647-b187-4893-b20a-8954d57ff89c/resource/1975a3f7-b6a9-4e97-98c1-38becb743ef7/download/cde-beneficiarios-01mar2021.zip",
+   "last_modified": "2026-07-24T17:33:38.427657",
+   "size": 345096938
+  },
+  "host": "dadosabertos.aneel.gov.br",
+  "timing": {
+   "first_byte_s": 0.65,
+   "download_s": 93.44,
+   "network_s": 85.67
+  },
+  "first_seen": "2026-10-03T07:17:11+00:00",
+  "pass_history": [
+   [
+    "2026-10-03",
+    false
+   ],
+   [
+    "2026-11-02",
+    false
+   ],
+   [
+    "2026-12-21",
+    false
+   ]
+  ],
+  "status": "ok",
+  "validated_at": "2026-12-21T13:17:24+00:00",
+  "seconds": 484.0,
+  "sha256": "bf61beec3bb5f659cbfb89c7ca2a41ec45e36a2fa746f98cc4daf27095124652",
+  "bytes": 345096938,
+  "kind": "zip",
+  "http": {
+   "etag": "\"1784914419.208546-345096938-2000687828\"",
+   "last_modified": "Fri, 24 Jul 2026 17:33:39 GMT",
+   "content_length": 345096938,
+   "content_type": "application/zip",
+   "served_by": "dadosabertos.aneel.gov.br"
+  },
   "summary": {
    "tables": 1,
    "rows": 17779290,
@@ -6828,20 +6897,23 @@
     "pass": false
    }
   },
-  "validated_at": "2026-11-02T15:07:05+00:00",
-  "sha256": "bf61beec3bb5f659cbfb89c7ca2a41ec45e36a2fa746f98cc4daf27095124652",
-  "pass_history": [
-   [
-    "2026-10-03",
-    false
-   ],
-   [
-    "2026-11-02",
-    false
-   ]
+  "header": [
+   "DatGeracaoConjuntoDados",
+   "AnmReferencia",
+   "SigAgente",
+   "NumCNPJDistribuidora",
+   "CodIbgeMunicipio",
+   "IdcTipoFaturamento",
+   "IdcClasseConsumidor",
+   "IdcSubclasse",
+   "IdcSubgrupoTarifario",
+   "IdcTipoCompraEnergia",
+   "NomCliente",
+   "NumCPFCNPJCliente",
+   "DscTipoSubsidio",
+   "VlrSubsidio"
   ],
-  "first_seen": "2026-10-03T07:17:11+00:00",
-  "reason": "rotation"
+  "reason": "error"
  },
  "effb57ee-20ed-4266-abce-ba33e44f53dc": {
   "dataset": "beneficiarios-da-cde",
@@ -7322,7 +7394,7 @@
  },
  "9730a17d-f721-4521-b200-9346d0dfa8a3": {
   "dataset": "beneficiarios-da-cde",
-  "checked_at": "2026-12-14T23:07:41+00:00",
+  "checked_at": "2026-12-21T13:20:47+00:00",
   "schema_kind": "extracted",
   "schema_fingerprint": "88c62cc15e95a4a2",
   "ckan": {
@@ -7331,24 +7403,39 @@
    "size": 340831811
   },
   "host": "dadosabertos.aneel.gov.br",
-  "status": "error",
-  "error": "ReadTimeoutError: HTTPSConnectionPool(host=…, port=443): Read timed out.",
-  "header": [
-   "DatGeracaoConjuntoDados",
-   "AnmReferencia",
-   "SigAgente",
-   "NumCNPJDistribuidora",
-   "CodIbgeMunicipio",
-   "IdcTipoFaturamento",
-   "IdcClasseConsumidor",
-   "IdcSubclasse",
-   "IdcSubgrupoTarifario",
-   "IdcTipoCompraEnergia",
-   "NomCliente",
-   "NumCPFCNPJCliente",
-   "DscTipoSubsidio",
-   "VlrSubsidio"
+  "timing": {
+   "first_byte_s": 4.32,
+   "download_s": 55.74,
+   "network_s": 43.97
+  },
+  "first_seen": "2026-10-03T07:40:59+00:00",
+  "pass_history": [
+   [
+    "2026-10-03",
+    false
+   ],
+   [
+    "2026-11-02",
+    false
+   ],
+   [
+    "2026-12-21",
+    false
+   ]
   ],
+  "status": "ok",
+  "validated_at": "2026-12-21T13:20:47+00:00",
+  "seconds": 343.0,
+  "sha256": "8abc79664d744f7b9114d6978e32912d3e0fea3a7d9d05ff7352be90223af683",
+  "bytes": 340831811,
+  "kind": "zip",
+  "http": {
+   "etag": "\"1784914068.8518639-340831811-1766134295\"",
+   "last_modified": "Fri, 24 Jul 2026 17:27:48 GMT",
+   "content_length": 340831811,
+   "content_type": "application/zip",
+   "served_by": "dadosabertos.aneel.gov.br"
+  },
   "summary": {
    "tables": 1,
    "rows": 17560444,
@@ -7411,20 +7498,23 @@
     "pass": false
    }
   },
-  "validated_at": "2026-11-02T15:20:49+00:00",
-  "sha256": "8abc79664d744f7b9114d6978e32912d3e0fea3a7d9d05ff7352be90223af683",
-  "pass_history": [
-   [
-    "2026-10-03",
-    false
-   ],
-   [
-    "2026-11-02",
-    false
-   ]
+  "header": [
+   "DatGeracaoConjuntoDados",
+   "AnmReferencia",
+   "SigAgente",
+   "NumCNPJDistribuidora",
+   "CodIbgeMunicipio",
+   "IdcTipoFaturamento",
+   "IdcClasseConsumidor",
+   "IdcSubclasse",
+   "IdcSubgrupoTarifario",
+   "IdcTipoCompraEnergia",
+   "NomCliente",
+   "NumCPFCNPJCliente",
+   "DscTipoSubsidio",
+   "VlrSubsidio"
   ],
-  "first_seen": "2026-10-03T07:40:59+00:00",
-  "reason": "rotation"
+  "reason": "error"
  },
  "9e7d8d2f-7188-42b2-bc99-12e8f19d77b9": {
   "dataset": "beneficiarios-da-cde",
@@ -9575,7 +9665,7 @@
  },
  "4cefdddd-675a-4b6b-b188-466242cb0aca": {
   "dataset": "beneficiarios-da-cde",
-  "checked_at": "2026-12-14T23:34:47+00:00",
+  "checked_at": "2026-12-21T13:24:23+00:00",
   "schema_kind": "extracted",
   "schema_fingerprint": "88c62cc15e95a4a2",
   "ckan": {
@@ -9584,24 +9674,39 @@
    "size": 423297962
   },
   "host": "dadosabertos.aneel.gov.br",
-  "status": "error",
-  "error": "ProtocolError: (…, IncompleteRead(48545105 bytes read, 374752857 more expected))",
-  "header": [
-   "DatGeracaoConjuntoDados",
-   "AnmReferencia",
-   "SigAgente",
-   "NumCNPJDistribuidora",
-   "CodIbgeMunicipio",
-   "IdcTipoFaturamento",
-   "IdcClasseConsumidor",
-   "IdcSubclasse",
-   "IdcSubgrupoTarifario",
-   "IdcTipoCompraEnergia",
-   "NomCliente",
-   "NumCPFCNPJCliente",
-   "DscTipoSubsidio",
-   "VlrSubsidio"
+  "timing": {
+   "first_byte_s": 5.16,
+   "download_s": 216.11,
+   "network_s": 203.36
+  },
+  "first_seen": "2026-10-03T09:11:37+00:00",
+  "pass_history": [
+   [
+    "2026-10-03",
+    false
+   ],
+   [
+    "2026-11-02",
+    false
+   ],
+   [
+    "2026-12-21",
+    false
+   ]
   ],
+  "status": "ok",
+  "validated_at": "2026-12-21T13:24:23+00:00",
+  "seconds": 553.0,
+  "sha256": "ad37724070d72d6e1b61d1ed3f51f7bfc9e08b93c4c72e6af13765fb8755c76f",
+  "bytes": 423297962,
+  "kind": "zip",
+  "http": {
+   "etag": "\"1784914014.1968052-423297962-2408125294\"",
+   "last_modified": "Fri, 24 Jul 2026 17:26:54 GMT",
+   "content_length": 423297962,
+   "content_type": "application/zip",
+   "served_by": "dadosabertos.aneel.gov.br"
+  },
   "summary": {
    "tables": 1,
    "rows": 21055549,
@@ -9653,20 +9758,23 @@
     "pass": false
    }
   },
-  "validated_at": "2026-11-02T16:16:11+00:00",
-  "sha256": "ad37724070d72d6e1b61d1ed3f51f7bfc9e08b93c4c72e6af13765fb8755c76f",
-  "pass_history": [
-   [
-    "2026-10-03",
-    false
-   ],
-   [
-    "2026-11-02",
-    false
-   ]
+  "header": [
+   "DatGeracaoConjuntoDados",
+   "AnmReferencia",
+   "SigAgente",
+   "NumCNPJDistribuidora",
+   "CodIbgeMunicipio",
+   "IdcTipoFaturamento",
+   "IdcClasseConsumidor",
+   "IdcSubclasse",
+   "IdcSubgrupoTarifario",
+   "IdcTipoCompraEnergia",
+   "NomCliente",
+   "NumCPFCNPJCliente",
+   "DscTipoSubsidio",
+   "VlrSubsidio"
   ],
-  "first_seen": "2026-10-03T09:11:37+00:00",
-  "reason": "rotation"
+  "reason": "error"
  },
  "bef7067c-4bc9-49d8-9646-9d6acbfbeb20": {
   "dataset": "beneficiarios-da-cde",
@@ -10348,7 +10456,7 @@
  },
  "957ba099-71ac-4e4d-8709-8940cc20983f": {
   "dataset": "beneficiarios-da-cde",
-  "checked_at": "2026-12-14T23:44:56+00:00",
+  "checked_at": "2026-12-21T12:26:36+00:00",
   "schema_kind": "extracted",
   "schema_fingerprint": "88c62cc15e95a4a2",
   "ckan": {
@@ -10358,9 +10466,9 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.54,
-   "download_s": 111.33,
-   "network_s": 105.47
+   "first_byte_s": 1.0,
+   "download_s": 142.04,
+   "network_s": 135.9
   },
   "first_seen": "2026-10-03T09:43:23+00:00",
   "pass_history": [
@@ -10375,11 +10483,15 @@
    [
     "2026-12-14",
     false
+   ],
+   [
+    "2026-12-21",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-12-14T23:44:56+00:00",
-  "seconds": 261.8,
+  "validated_at": "2026-12-21T12:26:36+00:00",
+  "seconds": 438.4,
   "sha256": "04f2d0fe0053258801e1d29b8ba5396e428b3dd186a97823cbf14e9dbb805fe2",
   "bytes": 360472014,
   "kind": "zip",
@@ -10457,11 +10569,11 @@
    "DscTipoSubsidio",
    "VlrSubsidio"
   ],
-  "reason": "rotation"
+  "reason": "changed"
  },
  "10f19d45-7dad-49a6-9927-bf0d8abb7cbe": {
   "dataset": "beneficiarios-da-cde",
-  "checked_at": "2026-12-14T23:46:45+00:00",
+  "checked_at": "2026-12-21T12:27:49+00:00",
   "schema_kind": "extracted",
   "schema_fingerprint": "88c62cc15e95a4a2",
   "ckan": {
@@ -10471,9 +10583,9 @@
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.43,
-   "download_s": 108.31,
-   "network_s": 103.62
+   "first_byte_s": 0.56,
+   "download_s": 73.56,
+   "network_s": 67.89
   },
   "first_seen": "2026-10-03T09:47:39+00:00",
   "pass_history": [
@@ -10488,11 +10600,15 @@
    [
     "2026-12-14",
     false
+   ],
+   [
+    "2026-12-21",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-12-14T23:46:45+00:00",
-  "seconds": 268.2,
+  "validated_at": "2026-12-21T12:27:49+00:00",
+  "seconds": 347.8,
   "sha256": "62a8baefd5e2573e804c1df08cc3268d3de4de45b6f9de3e43346dd63ff5c9c7",
   "bytes": 348309818,
   "kind": "zip",
@@ -10570,7 +10686,7 @@
    "DscTipoSubsidio",
    "VlrSubsidio"
   ],
-  "reason": "rotation"
+  "reason": "changed"
  },
  "71187a48-7808-439d-a62c-940c994c7af0": {
   "dataset": "beneficiarios-da-cde",
@@ -16972,7 +17088,7 @@
  },
  "3f60c1f9-f4a5-411e-b4bd-9559b59f62d3": {
   "dataset": "compensacao-financeira-royalties",
-  "checked_at": "2026-12-14T21:57:41+00:00",
+  "checked_at": "2026-12-21T12:36:45+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
@@ -16987,50 +17103,50 @@
  },
  "61d26571-537c-43ad-832c-50247236763b": {
   "dataset": "componentes-tarifarias",
-  "checked_at": "2026-12-14T20:34:49+00:00",
+  "checked_at": "2026-12-21T11:50:09+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/613e6b74-1a4b-4c48-a231-096815e96bd5/resource/61d26571-537c-43ad-832c-50247236763b/download/componentes-tarifarias-2012.csv",
-   "last_modified": "2026-12-12T05:19:02.270899",
-   "size": 261679486
+   "last_modified": "2026-12-19T05:33:53.094401",
+   "size": 523358606
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.28,
-   "download_s": 34.85,
-   "network_s": 34.34
+   "first_byte_s": 2.88,
+   "download_s": 94.82,
+   "network_s": 91.37
   },
   "distributions": [
    {
     "id": "325eeb40-76bd-481b-b981-025d9d21be1b",
     "format": "parquet",
     "name": "componentes-tarifarias-2012.parquet",
-    "status": "error",
-    "reason": "SSLError: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/613e6b74-1a4b-4c48-a231-096815e96bd5/resource […]"
+    "status": "ok",
+    "read_as": "parquet",
+    "same_columns": true,
+    "missing": [],
+    "extra": []
    }
   ],
-  "network_failures": {
-   "SSLError": 4
-  },
   "first_seen": "2026-10-03T11:53:20+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-12-14T20:34:49+00:00",
-  "seconds": 113.0,
-  "sha256": "0150d6f063e3a749f2f3e6a3d219817fded31e7d01225c630ee8ad678b636d61",
-  "bytes": 261679486,
+  "validated_at": "2026-12-21T11:50:09+00:00",
+  "seconds": 124.7,
+  "sha256": "d1d73f5f92f73af5542ed070b0333a9f2adf517ff2a50aa1dfabd44eab53e654",
+  "bytes": 523358606,
   "kind": "csv",
   "http": {
-   "etag": "\"1797052742.5201392-261679486-1721504147\"",
-   "last_modified": "Sat, 12 Dec 2026 05:19:02 GMT",
-   "content_length": 261679486,
+   "etag": "\"1797658433.5324314-523358606-1721504147\"",
+   "last_modified": "Sat, 19 Dec 2026 05:33:53 GMT",
+   "content_length": 523358606,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 942426,
+   "rows": 1884852,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -17068,19 +17184,19 @@
  },
  "5f3f8fbf-7110-457c-8218-1e3a9ac472eb": {
   "dataset": "componentes-tarifarias",
-  "checked_at": "2026-12-14T20:37:02+00:00",
+  "checked_at": "2026-12-21T11:51:11+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/613e6b74-1a4b-4c48-a231-096815e96bd5/resource/5f3f8fbf-7110-457c-8218-1e3a9ac472eb/download/componentes-tarifarias-2013.csv",
-   "last_modified": "2026-12-12T05:20:01.359508",
-   "size": 200541400
+   "last_modified": "2026-12-19T05:37:50.711915",
+   "size": 401082434
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 2.77,
-   "download_s": 132.93,
-   "network_s": 129.99
+   "first_byte_s": 4.2,
+   "download_s": 61.59,
+   "network_s": 56.96
   },
   "distributions": [
    {
@@ -17097,21 +17213,21 @@
   "first_seen": "2026-10-03T11:54:09+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-12-14T20:37:02+00:00",
-  "seconds": 156.5,
-  "sha256": "c3bd2518681f35e5e165e48c7ed049dc5ebbdf12852842921c8eace5893519d3",
-  "bytes": 200541400,
+  "validated_at": "2026-12-21T11:51:11+00:00",
+  "seconds": 83.1,
+  "sha256": "871f18ebb6a60a1db06709fcdda3593b59cc5eadd4da2414329bd7d9f74a408a",
+  "bytes": 401082434,
   "kind": "csv",
   "http": {
-   "etag": "\"1797052801.508896-200541400-2064061114\"",
-   "last_modified": "Sat, 12 Dec 2026 05:20:01 GMT",
-   "content_length": 200541400,
+   "etag": "\"1797658671.001675-401082434-2064061114\"",
+   "last_modified": "Sat, 19 Dec 2026 05:37:51 GMT",
+   "content_length": 401082434,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 733654,
+   "rows": 1467308,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -17149,19 +17265,19 @@
  },
  "7b103c10-0045-4f05-99dc-f6d91cb67c0d": {
   "dataset": "componentes-tarifarias",
-  "checked_at": "2026-12-14T20:02:55+00:00",
+  "checked_at": "2026-12-21T11:27:10+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/613e6b74-1a4b-4c48-a231-096815e96bd5/resource/7b103c10-0045-4f05-99dc-f6d91cb67c0d/download/componentes-tarifarias-2014.csv",
-   "last_modified": "2026-12-12T05:22:04.283963",
-   "size": 343732706
+   "last_modified": "2026-12-19T05:41:17.879992",
+   "size": 687465046
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.28,
-   "download_s": 92.79,
-   "network_s": 92.21
+   "first_byte_s": 1.46,
+   "download_s": 158.99,
+   "network_s": 156.77
   },
   "distributions": [
    {
@@ -17178,21 +17294,21 @@
   "first_seen": "2026-10-03T11:54:39+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-12-14T20:02:55+00:00",
-  "seconds": 102.2,
-  "sha256": "a664f87ca4d1947cf28fcd437487e1ce67907b4542bbdecb296d9f839ec460b8",
-  "bytes": 343732706,
+  "validated_at": "2026-12-21T11:27:10+00:00",
+  "seconds": 181.8,
+  "sha256": "4b24a602ca85316e8dc1f6a90792e5e5ae483220ad0dffda6483bb592b80f5a9",
+  "bytes": 687465046,
   "kind": "csv",
   "http": {
-   "etag": "\"1797052924.562315-343732706-1832063611\"",
-   "last_modified": "Sat, 12 Dec 2026 05:22:04 GMT",
-   "content_length": 343732706,
+   "etag": "\"1797658882.5313177-687465046-1832063611\"",
+   "last_modified": "Sat, 19 Dec 2026 05:41:22 GMT",
+   "content_length": 687465046,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 1258823,
+   "rows": 2517646,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -17230,19 +17346,19 @@
  },
  "b03ef3a3-0a85-4623-99f2-2760db30351e": {
   "dataset": "componentes-tarifarias",
-  "checked_at": "2026-12-14T20:39:40+00:00",
+  "checked_at": "2026-12-21T11:52:04+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/613e6b74-1a4b-4c48-a231-096815e96bd5/resource/b03ef3a3-0a85-4623-99f2-2760db30351e/download/componentes-tarifarias-2015.csv",
-   "last_modified": "2026-12-12T05:23:06.017251",
-   "size": 233841310
+   "last_modified": "2026-12-19T10:57:49.636645",
+   "size": 467682254
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 7.68,
-   "download_s": 157.96,
-   "network_s": 150.08
+   "first_byte_s": 0.48,
+   "download_s": 52.92,
+   "network_s": 51.94
   },
   "distributions": [
    {
@@ -17259,21 +17375,21 @@
   "first_seen": "2026-10-03T11:55:14+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-12-14T20:39:40+00:00",
-  "seconds": 175.8,
-  "sha256": "e17ffdbd563bbfe3fcaf42379747af8db82229466a505c3cd932a63d17b50adf",
-  "bytes": 233841310,
+  "validated_at": "2026-12-21T11:52:04+00:00",
+  "seconds": 69.1,
+  "sha256": "e2f444ad455a93d5560cee322352d5b68ac410c1e84940f620993c5204fdabc4",
+  "bytes": 467682254,
   "kind": "csv",
   "http": {
-   "etag": "\"1797052986.1980221-233841310-1951863322\"",
-   "last_modified": "Sat, 12 Dec 2026 05:23:06 GMT",
-   "content_length": 233841310,
+   "etag": "\"1797677870.2576592-467682254-1951863322\"",
+   "last_modified": "Sat, 19 Dec 2026 10:57:50 GMT",
+   "content_length": 467682254,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 854932,
+   "rows": 1709864,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -17311,19 +17427,19 @@
  },
  "b1b10eca-ebe5-42ab-8ac0-456fdf5c0f6e": {
   "dataset": "componentes-tarifarias",
-  "checked_at": "2026-12-14T20:04:20+00:00",
+  "checked_at": "2026-12-21T11:29:09+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/613e6b74-1a4b-4c48-a231-096815e96bd5/resource/b1b10eca-ebe5-42ab-8ac0-456fdf5c0f6e/download/componentes-tarifarias-2016.csv",
-   "last_modified": "2026-12-12T05:25:04.250393",
-   "size": 375620207
+   "last_modified": "2026-12-20T09:22:55.812699",
+   "size": 751240048
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.32,
-   "download_s": 84.57,
-   "network_s": 83.95
+   "first_byte_s": 0.29,
+   "download_s": 118.74,
+   "network_s": 117.65
   },
   "distributions": [
    {
@@ -17340,21 +17456,21 @@
   "first_seen": "2026-10-03T11:55:36+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-12-14T20:04:20+00:00",
-  "seconds": 91.8,
-  "sha256": "df11d174759d3befff023d3f91e89049aca1d3198a74b6aa396869ba6cd7813b",
-  "bytes": 375620207,
+  "validated_at": "2026-12-21T11:29:09+00:00",
+  "seconds": 136.3,
+  "sha256": "c2e20b343c0292e3ad44c5774123a73f3102f358df24a5ba350212a7b46cacc9",
+  "bytes": 751240048,
   "kind": "csv",
   "http": {
-   "etag": "\"1797053104.5275426-375620207-2409436099\"",
-   "last_modified": "Sat, 12 Dec 2026 05:25:04 GMT",
-   "content_length": 375620207,
+   "etag": "\"1797758576.3228488-751240048-2409436099\"",
+   "last_modified": "Sun, 20 Dec 2026 09:22:56 GMT",
+   "content_length": 751240048,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 1374279,
+   "rows": 2748558,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -17392,19 +17508,19 @@
  },
  "61bee465-54cc-4996-ba47-b4a31e6463be": {
   "dataset": "componentes-tarifarias",
-  "checked_at": "2026-12-14T20:46:05+00:00",
+  "checked_at": "2026-12-21T11:53:00+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/613e6b74-1a4b-4c48-a231-096815e96bd5/resource/61bee465-54cc-4996-ba47-b4a31e6463be/download/componentes-tarifarias-2017.csv",
-   "last_modified": "2026-12-12T05:27:05.206997",
-   "size": 253864982
+   "last_modified": "2026-12-20T10:37:00.317089",
+   "size": 507729598
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.74,
-   "download_s": 300.86,
-   "network_s": 299.91
+   "first_byte_s": 0.41,
+   "download_s": 53.63,
+   "network_s": 52.65
   },
   "distributions": [
    {
@@ -17421,21 +17537,21 @@
   "first_seen": "2026-10-03T11:56:13+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-12-14T20:46:05+00:00",
-  "seconds": 329.0,
-  "sha256": "69359a5af6050b606067b8ebeef9e882dac8e170982b97e0e7e50aefcd847c9e",
-  "bytes": 253864982,
+  "validated_at": "2026-12-21T11:53:00+00:00",
+  "seconds": 69.0,
+  "sha256": "6988910f3ac0ccbac6a80b9263f75b714243ca24f0f6ece245cbafd710c91cdc",
+  "bytes": 507729598,
   "kind": "csv",
   "http": {
-   "etag": "\"1797053225.462014-253864982-2059342523\"",
-   "last_modified": "Sat, 12 Dec 2026 05:27:05 GMT",
-   "content_length": 253864982,
+   "etag": "\"1797763020.609635-507729598-2059342523\"",
+   "last_modified": "Sun, 20 Dec 2026 10:37:00 GMT",
+   "content_length": 507729598,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 927912,
+   "rows": 1855824,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -17473,19 +17589,19 @@
  },
  "daf955f9-7d92-4fe0-b4cd-1fbc69b8a3a8": {
   "dataset": "componentes-tarifarias",
-  "checked_at": "2026-12-14T20:48:14+00:00",
+  "checked_at": "2026-12-21T11:54:08+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/613e6b74-1a4b-4c48-a231-096815e96bd5/resource/daf955f9-7d92-4fe0-b4cd-1fbc69b8a3a8/download/componentes-tarifarias-2018.csv",
-   "last_modified": "2026-12-12T05:28:01.841870",
-   "size": 258256194
+   "last_modified": "2026-12-20T10:38:00.773694",
+   "size": 516512022
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.33,
-   "download_s": 129.75,
-   "network_s": 129.19
+   "first_byte_s": 5.6,
+   "download_s": 68.55,
+   "network_s": 62.39
   },
   "distributions": [
    {
@@ -17502,21 +17618,21 @@
   "first_seen": "2026-10-03T11:57:42+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-12-14T20:48:14+00:00",
-  "seconds": 150.5,
-  "sha256": "21bff36356394e910f926bf2754f55d270b6a1c794ee2665f455844406c50cee",
-  "bytes": 258256194,
+  "validated_at": "2026-12-21T11:54:08+00:00",
+  "seconds": 80.0,
+  "sha256": "af5c5feda4c280f88e77efd664cd817206c6cf10d6cae930092bc0129b03feaa",
+  "bytes": 516512022,
   "kind": "csv",
   "http": {
-   "etag": "\"1797053282.0358312-258256194-2329547655\"",
-   "last_modified": "Sat, 12 Dec 2026 05:28:02 GMT",
-   "content_length": 258256194,
+   "etag": "\"1797763081.1053827-516512022-2329547655\"",
+   "last_modified": "Sun, 20 Dec 2026 10:38:01 GMT",
+   "content_length": 516512022,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 942836,
+   "rows": 1885672,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -17554,19 +17670,19 @@
  },
  "359fddf2-d1b4-4167-9c5d-b8cdfc580a53": {
   "dataset": "componentes-tarifarias",
-  "checked_at": "2026-12-14T20:05:35+00:00",
+  "checked_at": "2026-12-21T11:32:11+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/613e6b74-1a4b-4c48-a231-096815e96bd5/resource/359fddf2-d1b4-4167-9c5d-b8cdfc580a53/download/componentes-tarifarias-2019.csv",
-   "last_modified": "2026-12-12T05:30:03.785664",
-   "size": 325981429
+   "last_modified": "2026-12-20T10:42:57.115531",
+   "size": 651962492
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.27,
-   "download_s": 75.37,
-   "network_s": 74.84
+   "first_byte_s": 0.26,
+   "download_s": 182.4,
+   "network_s": 181.42
   },
   "distributions": [
    {
@@ -17583,21 +17699,21 @@
   "first_seen": "2026-10-03T11:58:09+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-12-14T20:05:35+00:00",
-  "seconds": 90.8,
-  "sha256": "80cfa2f34094bbd5bd33f34195c132406f045df003d55737158ceeaf1c1799b8",
-  "bytes": 325981429,
+  "validated_at": "2026-12-21T11:32:11+00:00",
+  "seconds": 200.7,
+  "sha256": "d78b0283f74028c4cd9d734fafb8883767297c94e18e86edc59ae87f408f06d9",
+  "bytes": 651962492,
   "kind": "csv",
   "http": {
-   "etag": "\"1797053404.008281-325981429-2200900383\"",
-   "last_modified": "Sat, 12 Dec 2026 05:30:04 GMT",
-   "content_length": 325981429,
+   "etag": "\"1797763377.533246-651962492-2200900383\"",
+   "last_modified": "Sun, 20 Dec 2026 10:42:57 GMT",
+   "content_length": 651962492,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 1192608,
+   "rows": 2385216,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -17635,19 +17751,19 @@
  },
  "133e7a3d-1ef6-4494-9ebd-e1a0935a0762": {
   "dataset": "componentes-tarifarias",
-  "checked_at": "2026-12-14T20:50:42+00:00",
+  "checked_at": "2026-12-21T11:55:23+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/613e6b74-1a4b-4c48-a231-096815e96bd5/resource/133e7a3d-1ef6-4494-9ebd-e1a0935a0762/download/componentes-tarifarias-2020.csv",
-   "last_modified": "2026-12-12T05:32:10.451528",
-   "size": 265549837
+   "last_modified": "2026-12-20T10:46:16.000013",
+   "size": 531099308
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.51,
-   "download_s": 147.19,
-   "network_s": 146.43
+   "first_byte_s": 0.35,
+   "download_s": 74.71,
+   "network_s": 73.78
   },
   "distributions": [
    {
@@ -17664,21 +17780,21 @@
   "first_seen": "2026-10-03T11:58:41+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-12-14T20:50:42+00:00",
-  "seconds": 157.0,
-  "sha256": "d45f5c44cef642acc6141736ee301244c13dd1fdc8c6235a114fec9c58ddfed7",
-  "bytes": 265549837,
+  "validated_at": "2026-12-21T11:55:23+00:00",
+  "seconds": 87.7,
+  "sha256": "f9100c499227b5a1e30fd4cdb9d97d6a86bead3ca067d545095f3d18b8d318e6",
+  "bytes": 531099308,
   "kind": "csv",
   "http": {
-   "etag": "\"1797053530.6206336-265549837-2049512068\"",
-   "last_modified": "Sat, 12 Dec 2026 05:32:10 GMT",
-   "content_length": 265549837,
+   "etag": "\"1797763576.3401303-531099308-2049512068\"",
+   "last_modified": "Sun, 20 Dec 2026 10:46:16 GMT",
+   "content_length": 531099308,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 970511,
+   "rows": 1941022,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -17716,19 +17832,19 @@
  },
  "9e40e8a7-664f-4dab-a868-e5781fcf604b": {
   "dataset": "componentes-tarifarias",
-  "checked_at": "2026-12-14T20:52:32+00:00",
+  "checked_at": "2026-12-21T11:56:56+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/613e6b74-1a4b-4c48-a231-096815e96bd5/resource/9e40e8a7-664f-4dab-a868-e5781fcf604b/download/componentes-tarifarias-2021.csv",
-   "last_modified": "2026-12-12T05:33:02.882282",
-   "size": 273555826
+   "last_modified": "2026-12-20T10:46:50.819783",
+   "size": 547111286
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.3,
-   "download_s": 109.99,
-   "network_s": 109.46
+   "first_byte_s": 0.57,
+   "download_s": 93.18,
+   "network_s": 92.01
   },
   "distributions": [
    {
@@ -17745,21 +17861,21 @@
   "first_seen": "2026-10-03T11:59:08+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-12-14T20:52:32+00:00",
-  "seconds": 128.7,
-  "sha256": "dca83650e0b4787dbf54f5f1834f150f4932efee5351788044eacdd706028869",
-  "bytes": 273555826,
+  "validated_at": "2026-12-21T11:56:56+00:00",
+  "seconds": 115.4,
+  "sha256": "4e2da728112432e53caa0c0a8a2461a407cee3c836c447d84386daa53aed2eca",
+  "bytes": 547111286,
   "kind": "csv",
   "http": {
-   "etag": "\"1797053583.1285357-273555826-2127303418\"",
-   "last_modified": "Sat, 12 Dec 2026 05:33:03 GMT",
-   "content_length": 273555826,
+   "etag": "\"1797763611.1294103-547111286-2127303418\"",
+   "last_modified": "Sun, 20 Dec 2026 10:46:51 GMT",
+   "content_length": 547111286,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 996669,
+   "rows": 1993338,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -17797,17 +17913,64 @@
  },
  "ab0f6630-9e5d-41a1-8097-343bf09d7c16": {
   "dataset": "componentes-tarifarias",
-  "checked_at": "2026-12-14T21:01:00+00:00",
+  "checked_at": "2026-12-21T11:24:31+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/613e6b74-1a4b-4c48-a231-096815e96bd5/resource/ab0f6630-9e5d-41a1-8097-343bf09d7c16/download/componentes-tarifarias-2022.csv",
-   "last_modified": "2026-12-12T05:36:06.935160",
-   "size": 465291212
+   "last_modified": "2026-12-20T10:56:58.412692",
+   "size": 930582058
   },
   "host": "dadosabertos.aneel.gov.br",
-  "status": "error",
-  "error": "ProtocolError: (…, IncompleteRead(334413145 bytes read, 130878067 more expected))",
+  "timing": {
+   "first_byte_s": 0.44,
+   "download_s": 143.72,
+   "network_s": 142.27
+  },
+  "distributions": [
+   {
+    "id": "8e724c73-d6ca-4c56-aad0-f832dc51fffc",
+    "format": "parquet",
+    "name": "componentes-tarifarias-2022.parquet",
+    "status": "ok",
+    "read_as": "parquet",
+    "same_columns": true,
+    "missing": [],
+    "extra": []
+   }
+  ],
+  "first_seen": "2026-10-03T11:59:35+00:00",
+  "pass_history": [],
+  "status": "ok",
+  "validated_at": "2026-12-21T11:24:31+00:00",
+  "seconds": 160.3,
+  "sha256": "76539afbc9c43d2fc5911dd181db87c7753dd48e54ad0d43efb73cdb23334e49",
+  "bytes": 930582058,
+  "kind": "csv",
+  "http": {
+   "etag": "\"1797764218.9208126-930582058-1996558932\"",
+   "last_modified": "Sun, 20 Dec 2026 10:56:58 GMT",
+   "content_length": 930582058,
+   "content_type": "text/csv",
+   "served_by": "dadosabertos.aneel.gov.br"
+  },
+  "summary": {
+   "tables": 1,
+   "rows": 3400622,
+   "ragged_rows": 0,
+   "decode_errors": 0,
+   "distinct_headers": 1,
+   "columns_without_name": 0,
+   "encodings": [
+    "utf-8"
+   ],
+   "delimiters": [
+    ";"
+   ],
+   "formats": [
+    "csv"
+   ]
+  },
   "header": [
    "DatGeracaoConjuntoDados",
    "DscResolucaoHomologatoria",
@@ -17827,44 +17990,23 @@
    "DscComponenteTarifario",
    "VlrComponenteTarifario"
   ],
-  "summary": {
-   "tables": 1,
-   "rows": 1700311,
-   "ragged_rows": 0,
-   "decode_errors": 0,
-   "distinct_headers": 1,
-   "columns_without_name": 0,
-   "encodings": [
-    "utf-8"
-   ],
-   "delimiters": [
-    ";"
-   ],
-   "formats": [
-    "csv"
-   ]
-  },
-  "validated_at": "2026-11-02T17:56:51+00:00",
-  "sha256": "0103fc9d248717e84037276f3f95c8676e68aa3c92afc6c5e92e8807689b6151",
-  "pass_history": [],
-  "first_seen": "2026-10-03T11:59:35+00:00",
   "reason": "changed"
  },
  "8bfa100a-fd79-4daf-8fab-8b14d02fd08a": {
   "dataset": "componentes-tarifarias",
-  "checked_at": "2026-12-14T20:08:38+00:00",
+  "checked_at": "2026-12-21T11:35:08+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/613e6b74-1a4b-4c48-a231-096815e96bd5/resource/8bfa100a-fd79-4daf-8fab-8b14d02fd08a/download/componentes-tarifarias-2023.csv",
-   "last_modified": "2026-12-12T05:38:04.418707",
-   "size": 357352199
+   "last_modified": "2026-12-20T11:04:15.299482",
+   "size": 714704032
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.49,
-   "download_s": 182.29,
-   "network_s": 181.49
+   "first_byte_s": 0.36,
+   "download_s": 176.3,
+   "network_s": 175.16
   },
   "distributions": [
    {
@@ -17881,21 +18023,21 @@
   "first_seen": "2026-10-03T12:01:00+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-12-14T20:08:38+00:00",
-  "seconds": 207.1,
-  "sha256": "a2436fb262ea4695edd44392804a1134d29c4ec0d0c0ab4aa7a6378af2c27692",
-  "bytes": 357352199,
+  "validated_at": "2026-12-21T11:35:08+00:00",
+  "seconds": 204.8,
+  "sha256": "6167c3f2151bdcd43616830cbfcc0828e6b2f2eff9afabdbaf5c61f64c4a34b3",
+  "bytes": 714704032,
   "kind": "csv",
   "http": {
-   "etag": "\"1797053884.679231-357352199-2370704283\"",
-   "last_modified": "Sat, 12 Dec 2026 05:38:04 GMT",
-   "content_length": 357352199,
+   "etag": "\"1797764656.0287511-714704032-2370704283\"",
+   "last_modified": "Sun, 20 Dec 2026 11:04:16 GMT",
+   "content_length": 714704032,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 1304415,
+   "rows": 2608830,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -17933,19 +18075,19 @@
  },
  "70ac08d1-53fc-4ceb-9c22-3a3a2c70e9fa": {
   "dataset": "componentes-tarifarias",
-  "checked_at": "2026-12-14T20:10:04+00:00",
+  "checked_at": "2026-12-21T11:37:35+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/613e6b74-1a4b-4c48-a231-096815e96bd5/resource/70ac08d1-53fc-4ceb-9c22-3a3a2c70e9fa/download/componentes-tarifarias-2024.csv",
-   "last_modified": "2026-12-12T05:40:05.960146",
-   "size": 383343336
+   "last_modified": "2026-12-20T11:09:17.469194",
+   "size": 766686306
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.29,
-   "download_s": 85.82,
-   "network_s": 85.17
+   "first_byte_s": 0.62,
+   "download_s": 147.23,
+   "network_s": 145.79
   },
   "distributions": [
    {
@@ -17962,21 +18104,21 @@
   "first_seen": "2026-10-03T12:01:45+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-12-14T20:10:04+00:00",
-  "seconds": 94.3,
-  "sha256": "f0106eadaef30a124c68a5572b10a9c58eab08c5b19f8d12a11489b0fde9091f",
-  "bytes": 383343336,
+  "validated_at": "2026-12-21T11:37:35+00:00",
+  "seconds": 180.1,
+  "sha256": "7ab7063ffec317d67c5226e60c9a5bc78ecc587b89e56987eb2f5d0c03c0ca10",
+  "bytes": 766686306,
   "kind": "csv",
   "http": {
-   "etag": "\"1797054006.2236896-383343336-2157450038\"",
-   "last_modified": "Sat, 12 Dec 2026 05:40:06 GMT",
-   "content_length": 383343336,
+   "etag": "\"1797764957.9404984-766686306-2157450038\"",
+   "last_modified": "Sun, 20 Dec 2026 11:09:17 GMT",
+   "content_length": 766686306,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 1393098,
+   "rows": 2786196,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -18014,43 +18156,43 @@
  },
  "a4060165-3a0c-404f-926c-83901088b67c": {
   "dataset": "componentes-tarifarias",
-  "checked_at": "2026-12-14T20:34:14+00:00",
+  "checked_at": "2026-12-21T11:48:34+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/613e6b74-1a4b-4c48-a231-096815e96bd5/resource/a4060165-3a0c-404f-926c-83901088b67c/download/componentes-tarifarias-2025.csv",
-   "last_modified": "2026-12-14T05:24:10.867921",
+   "last_modified": "2026-12-18T05:29:04.434122",
    "size": 829087616
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.32,
-   "download_s": 125.54,
-   "network_s": 124.49
+   "first_byte_s": 0.61,
+   "download_s": 131.32,
+   "network_s": 129.8
   },
   "distributions": [
    {
     "id": "2a7a5364-8bd7-4464-9c56-587d77329447",
     "format": "parquet",
     "name": "componentes-tarifarias-2025.parquet",
-    "status": "error",
-    "reason": "SSLError: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/613e6b74-1a4b-4c48-a231-096815e96bd5/resource […]"
+    "status": "ok",
+    "read_as": "parquet",
+    "same_columns": true,
+    "missing": [],
+    "extra": []
    }
   ],
-  "network_failures": {
-   "SSLError": 4
-  },
   "first_seen": "2026-10-03T12:02:25+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-12-14T20:34:14+00:00",
-  "seconds": 206.0,
-  "sha256": "05d37d307db74798bd0e4f8eef31da18527223bb9344153c7bba0aa0f64da93f",
+  "validated_at": "2026-12-21T11:48:34+00:00",
+  "seconds": 172.9,
+  "sha256": "f1d04ad445c6a7e92d3f2cf50bfd02cb939a53c054a116bf27899039836b8ff2",
   "bytes": 829087616,
   "kind": "csv",
   "http": {
-   "etag": "\"1797225851.8292642-829087616-1730286013\"",
-   "last_modified": "Mon, 14 Dec 2026 05:24:11 GMT",
+   "etag": "\"1797571744.994413-829087616-1730286013\"",
+   "last_modified": "Fri, 18 Dec 2026 05:29:04 GMT",
    "content_length": 829087616,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
@@ -18095,19 +18237,19 @@
  },
  "e8717aa8-2521-453f-bf16-fbb9a16eea39": {
   "dataset": "componentes-tarifarias",
-  "checked_at": "2026-12-14T21:35:43+00:00",
+  "checked_at": "2026-12-21T11:59:47+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/613e6b74-1a4b-4c48-a231-096815e96bd5/resource/e8717aa8-2521-453f-bf16-fbb9a16eea39/download/componentes-tarifarias-2026.csv",
-   "last_modified": "2026-12-14T05:27:03.027382",
-   "size": 416733437
+   "last_modified": "2026-12-20T10:38:26.753159",
+   "size": 850638848
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.32,
-   "download_s": 61.81,
-   "network_s": 61.13
+   "first_byte_s": 0.37,
+   "download_s": 111.97,
+   "network_s": 110.65
   },
   "distributions": [
    {
@@ -18124,21 +18266,21 @@
   "first_seen": "2026-10-03T12:04:14+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-12-14T21:35:43+00:00",
-  "seconds": 69.1,
-  "sha256": "73e0cc3ea7e54f2a79bb344cf781d67e110b6009916a85346ef2231e54e7ae95",
-  "bytes": 416733437,
+  "validated_at": "2026-12-21T11:59:47+00:00",
+  "seconds": 127.8,
+  "sha256": "fe232de602618763bb79580d08ff249f9e04187246658844cbbfbc8b5a191f3d",
+  "bytes": 850638848,
   "kind": "csv",
   "http": {
-   "etag": "\"1797226023.3256807-416733437-2016613097\"",
-   "last_modified": "Mon, 14 Dec 2026 05:27:03 GMT",
-   "content_length": 416733437,
+   "etag": "\"1797763107.2568414-850638848-2016613097\"",
+   "last_modified": "Sun, 20 Dec 2026 10:38:27 GMT",
+   "content_length": 850638848,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 1500231,
+   "rows": 3062700,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -18600,7 +18742,7 @@
  },
  "c46cae4c-3434-464a-9a31-b6eedcdb8f77": {
   "dataset": "desempenho-das-concessionarias-de-transmissao",
-  "checked_at": "2026-12-14T21:59:37+00:00",
+  "checked_at": "2026-12-21T12:40:41+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
@@ -18926,7 +19068,7 @@
  },
  "60a1d50d-78c1-41c7-86ec-d1511e436ce3": {
   "dataset": "fiscalizacao-economica-e-financeira",
-  "checked_at": "2026-12-14T22:01:43+00:00",
+  "checked_at": "2026-12-21T12:43:40+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
@@ -19232,7 +19374,7 @@
  },
  "f27d877d-a44b-42ad-ac05-4d78ef21af6b": {
   "dataset": "geracao",
-  "checked_at": "2026-12-14T22:03:54+00:00",
+  "checked_at": "2026-12-21T12:46:41+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
@@ -20690,7 +20832,7 @@
  },
  "e54ae6ed-0e4d-4fa8-b76f-7aa954c63d4c": {
   "dataset": "indicadores-quantitativos-modelo-vigente-ate-2015",
-  "checked_at": "2026-12-14T22:05:57+00:00",
+  "checked_at": "2026-12-21T12:49:07+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
@@ -21437,7 +21579,7 @@
  },
  "58201617-8364-4e7f-975d-21f8b8c7436f": {
   "dataset": "interrupcoes-de-energia-eletrica-nas-redes-de-distribuicao",
-  "checked_at": "2026-12-14T21:05:48+00:00",
+  "checked_at": "2026-12-21T13:25:26+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
@@ -21446,8 +21588,55 @@
    "size": 211452259
   },
   "host": "dadosabertos.aneel.gov.br",
-  "status": "error",
-  "error": "ProtocolError: (…, IncompleteRead(200408395 bytes read, 11043864 more expected))",
+  "timing": {
+   "first_byte_s": 0.45,
+   "download_s": 63.0,
+   "network_s": 57.24
+  },
+  "distributions": [
+   {
+    "id": "19b932c7-08a4-48a2-a073-ca339b13deb3",
+    "format": "parquet",
+    "name": "interrupcoes-energia-eletrica-2020.parquet",
+    "status": "ok",
+    "read_as": "parquet",
+    "same_columns": true,
+    "missing": [],
+    "extra": []
+   }
+  ],
+  "first_seen": "2026-10-03T12:30:21+00:00",
+  "pass_history": [],
+  "status": "ok",
+  "validated_at": "2026-12-21T13:25:26+00:00",
+  "seconds": 144.2,
+  "sha256": "a6b9e1a5d2a95857fb2f01628168ea1dd275c37a019b467a9851a2febde1970a",
+  "bytes": 211452259,
+  "kind": "zip",
+  "http": {
+   "etag": "\"1794504811.142649-211452259-1638207968\"",
+   "last_modified": "Thu, 12 Nov 2026 17:33:31 GMT",
+   "content_length": 211452259,
+   "content_type": "application/zip",
+   "served_by": "dadosabertos.aneel.gov.br"
+  },
+  "summary": {
+   "tables": 1,
+   "rows": 7877615,
+   "ragged_rows": 0,
+   "decode_errors": 0,
+   "distinct_headers": 1,
+   "columns_without_name": 0,
+   "encodings": [
+    "utf-8"
+   ],
+   "delimiters": [
+    ";"
+   ],
+   "formats": [
+    "csv"
+   ]
+  },
   "header": [
    "DatGeracaoConjuntoDados",
    "IdeConjuntoUnidadeConsumidora",
@@ -21468,28 +21657,7 @@
    "SigAgente",
    "NumCPFCNPJ"
   ],
-  "summary": {
-   "tables": 1,
-   "rows": 7877615,
-   "ragged_rows": 0,
-   "decode_errors": 0,
-   "distinct_headers": 1,
-   "columns_without_name": 0,
-   "encodings": [
-    "utf-8"
-   ],
-   "delimiters": [
-    ";"
-   ],
-   "formats": [
-    "csv"
-   ]
-  },
-  "validated_at": "2026-11-02T17:59:20+00:00",
-  "sha256": "a74b2c57a5959e8473b31f63ee426a89f132c80e524ec47e8f8d171c5a58e6f9",
-  "pass_history": [],
-  "first_seen": "2026-10-03T12:30:21+00:00",
-  "reason": "changed"
+  "reason": "error"
  },
  "42d778de-4a10-4b54-a00a-87c8ff35db6f": {
   "dataset": "interrupcoes-de-energia-eletrica-nas-redes-de-distribuicao",
@@ -21993,38 +22161,38 @@
  },
  "75419902-c692-498b-a6ef-85f6d4beb5b2": {
   "dataset": "liberacao-para-operacao-comercial-de-empreendimentos-de-geracao",
-  "checked_at": "2026-12-14T21:34:10+00:00",
+  "checked_at": "2026-12-21T11:57:07+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/2b2ace01-5692-4636-8c99-2a84ff094f4f/resource/75419902-c692-498b-a6ef-85f6d4beb5b2/download/unidades-geradoras-liberadas-operacao-comercial-detalhado.csv",
-   "last_modified": "2026-12-03T20:07:52.102478",
-   "size": 13487080
+   "last_modified": "2026-12-18T20:30:42.840886",
+   "size": 13502752
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.24,
-   "download_s": 2.49,
-   "network_s": 2.25
+   "first_byte_s": 6.44,
+   "download_s": 10.92,
+   "network_s": 4.46
   },
   "first_seen": "2026-10-03T12:44:18+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-12-14T21:34:10+00:00",
-  "seconds": 2.7,
-  "sha256": "86b1aceed80c1392702cf7eccf00c4e0a657c32e24921d32554218be3cdb44fa",
-  "bytes": 13487080,
+  "validated_at": "2026-12-21T11:57:07+00:00",
+  "seconds": 11.3,
+  "sha256": "26b39c6c0f9b2ed06ed42eca5931b55a5ef96fdcb6c8c84157c74b1bdfb86f79",
+  "bytes": 13502752,
   "kind": "csv",
   "http": {
-   "etag": "\"1796328472.16762-13487080-1801392795\"",
-   "last_modified": "Thu, 03 Dec 2026 20:07:52 GMT",
-   "content_length": 13487080,
+   "etag": "\"1797625842.9335847-13502752-1801392795\"",
+   "last_modified": "Fri, 18 Dec 2026 20:30:42 GMT",
+   "content_length": 13502752,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 59775,
+   "rows": 59843,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -22064,31 +22232,31 @@
  },
  "60b47530-6189-445f-acfa-882cb43bef8d": {
   "dataset": "liberacao-para-operacao-comercial-de-empreendimentos-de-geracao",
-  "checked_at": "2026-12-14T21:34:10+00:00",
+  "checked_at": "2026-12-21T11:57:11+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/2b2ace01-5692-4636-8c99-2a84ff094f4f/resource/60b47530-6189-445f-acfa-882cb43bef8d/download/unidades-geradoras-liberadas-operacao-comercial-resumido.csv",
-   "last_modified": "2026-12-03T20:07:52.662991",
+   "last_modified": "2026-12-18T20:30:43.478011",
    "size": 8147
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.23,
-   "download_s": 0.23,
+   "first_byte_s": 3.56,
+   "download_s": 3.56,
    "network_s": 0.0
   },
   "first_seen": "2026-10-03T12:44:20+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-12-14T21:34:10+00:00",
-  "seconds": 0.2,
-  "sha256": "9ea4dde9d7921165b941ca67d4b35912a0470ddb216c58aab30443090a962995",
+  "validated_at": "2026-12-21T11:57:11+00:00",
+  "seconds": 3.6,
+  "sha256": "15e639d1a4033aad72781920f5c2b9628d886deca32abeca6f42e45e62532db6",
   "bytes": 8147,
   "kind": "csv",
   "http": {
-   "etag": "\"1796328472.7016091-8147-1832653502\"",
-   "last_modified": "Thu, 03 Dec 2026 20:07:52 GMT",
+   "etag": "\"1797625843.504573-8147-1832653502\"",
+   "last_modified": "Fri, 18 Dec 2026 20:30:43 GMT",
    "content_length": 8147,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
@@ -22121,19 +22289,19 @@
  },
  "6c3e074c-d9ab-4840-8c6c-7993faa36ddb": {
   "dataset": "manifestacoes-no-1o-e-2o-niveis-da-distribuidora",
-  "checked_at": "2026-12-14T21:39:00+00:00",
+  "checked_at": "2026-12-21T12:05:30+00:00",
   "schema_kind": "extracted",
   "schema_fingerprint": "79cb3ee04839ecbc",
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/6c3e074c-d9ab-4840-8c6c-7993faa36ddb/download/manifestacoes-1-2-niveis-distribuidora-2010-2022.zip",
-   "last_modified": "2026-12-12T03:09:56.852815",
-   "size": 4602982
+   "last_modified": "2026-12-19T03:08:44.104232",
+   "size": 4604374
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.23,
-   "download_s": 1.47,
-   "network_s": 1.17
+   "first_byte_s": 6.07,
+   "download_s": 7.03,
+   "network_s": 0.87
   },
   "first_seen": "2026-10-03T12:44:22+00:00",
   "pass_history": [
@@ -22168,18 +22336,22 @@
    [
     "2026-12-14",
     false
+   ],
+   [
+    "2026-12-21",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-12-14T21:39:00+00:00",
-  "seconds": 7.4,
-  "sha256": "dd45e28239787de1d8db96e8fa6f47374cb1e43e948166951665a4d690190c57",
-  "bytes": 4602982,
+  "validated_at": "2026-12-21T12:05:30+00:00",
+  "seconds": 17.7,
+  "sha256": "e7a7f924660ce35ad7ff9d92ce5690821e2834e00bb1912f86279632fcf9751d",
+  "bytes": 4604374,
   "kind": "zip",
   "http": {
-   "etag": "\"1797044996.9093864-4602982-2109739808\"",
-   "last_modified": "Sat, 12 Dec 2026 03:09:56 GMT",
-   "content_length": 4602982,
+   "etag": "\"1797649724.253186-4604374-2109739808\"",
+   "last_modified": "Sat, 19 Dec 2026 03:08:44 GMT",
+   "content_length": 4604374,
    "content_type": "application/zip",
    "served_by": "dadosabertos.aneel.gov.br"
   },
@@ -22279,19 +22451,19 @@
  },
  "426f4fb2-6a89-452a-8236-cc48153ee607": {
   "dataset": "manifestacoes-no-1o-e-2o-niveis-da-distribuidora",
-  "checked_at": "2026-12-14T21:39:25+00:00",
+  "checked_at": "2026-12-21T12:05:44+00:00",
   "schema_kind": "extracted",
   "schema_fingerprint": "79cb3ee04839ecbc",
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/426f4fb2-6a89-452a-8236-cc48153ee607/download/manifestacoes-1-2-niveis-distribuidora-2023.zip",
-   "last_modified": "2026-12-12T03:12:58.639976",
-   "size": 59444381
+   "last_modified": "2026-12-19T03:15:43.946591",
+   "size": 59444242
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.26,
-   "download_s": 24.95,
-   "network_s": 23.7
+   "first_byte_s": 6.91,
+   "download_s": 14.73,
+   "network_s": 6.23
   },
   "first_seen": "2026-10-03T12:44:31+00:00",
   "pass_history": [
@@ -22326,18 +22498,22 @@
    [
     "2026-12-14",
     true
+   ],
+   [
+    "2026-12-21",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-12-14T21:39:25+00:00",
-  "seconds": 139.1,
-  "sha256": "623252a992f0b734855e03c73335b79c4e62248173d017364743b4add885f463",
-  "bytes": 59444381,
+  "validated_at": "2026-12-21T12:05:44+00:00",
+  "seconds": 180.3,
+  "sha256": "ded549b53b6c07c7280676b0b857705f064bc4dd3a95a2c99b59fa25b601988a",
+  "bytes": 59444242,
   "kind": "zip",
   "http": {
-   "etag": "\"1797045178.6996248-59444381-1922044463\"",
-   "last_modified": "Sat, 12 Dec 2026 03:12:58 GMT",
-   "content_length": 59444381,
+   "etag": "\"1797650144.010445-59444242-1922044463\"",
+   "last_modified": "Sat, 19 Dec 2026 03:15:44 GMT",
+   "content_length": 59444242,
    "content_type": "application/zip",
    "served_by": "dadosabertos.aneel.gov.br"
   },
@@ -22396,10 +22572,10 @@
        "count": 319,
        "rows": [
         5050926,
-        5145064,
-        5243320,
-        5243563,
-        5342988
+        5145072,
+        5243317,
+        5243606,
+        5343031
        ]
       }
      }
@@ -22449,19 +22625,19 @@
  },
  "4af32411-da8b-492c-ae15-8f615e35d2e2": {
   "dataset": "manifestacoes-no-1o-e-2o-niveis-da-distribuidora",
-  "checked_at": "2026-12-14T21:39:51+00:00",
+  "checked_at": "2026-12-21T12:06:07+00:00",
   "schema_kind": "extracted",
   "schema_fingerprint": "79cb3ee04839ecbc",
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/4af32411-da8b-492c-ae15-8f615e35d2e2/download/manifestacoes-1-2-niveis-distribuidora-2024.zip",
-   "last_modified": "2026-12-12T03:19:59.146551",
-   "size": 78760916
+   "last_modified": "2026-12-19T03:20:44.175200",
+   "size": 78708969
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 1.2,
-   "download_s": 25.62,
-   "network_s": 22.7
+   "first_byte_s": 3.56,
+   "download_s": 22.62,
+   "network_s": 16.31
   },
   "first_seen": "2026-10-03T12:46:31+00:00",
   "pass_history": [
@@ -22496,18 +22672,22 @@
    [
     "2026-12-14",
     true
+   ],
+   [
+    "2026-12-21",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-12-14T21:39:51+00:00",
-  "seconds": 222.9,
-  "sha256": "68c17b255d1ff5c416319ca8625657d93018afacac8fdb08986c998ebf6753e2",
-  "bytes": 78760916,
+  "validated_at": "2026-12-21T12:06:07+00:00",
+  "seconds": 339.3,
+  "sha256": "2866658f28276fb72eed5da87e33be39aa99db1a1e3a2f30d95c434df2f74cb1",
+  "bytes": 78708969,
   "kind": "zip",
   "http": {
-   "etag": "\"1797045599.2278948-78760916-2057835181\"",
-   "last_modified": "Sat, 12 Dec 2026 03:19:59 GMT",
-   "content_length": 78760916,
+   "etag": "\"1797650444.2542257-78708969-2057835181\"",
+   "last_modified": "Sat, 19 Dec 2026 03:20:44 GMT",
+   "content_length": 78708969,
    "content_type": "application/zip",
    "served_by": "dadosabertos.aneel.gov.br"
   },
@@ -22607,19 +22787,19 @@
  },
  "83839c4e-78f9-4f68-bcb7-51dcfcf05c9c": {
   "dataset": "manifestacoes-no-1o-e-2o-niveis-da-distribuidora",
-  "checked_at": "2026-12-14T21:40:10+00:00",
+  "checked_at": "2026-12-21T12:08:30+00:00",
   "schema_kind": "extracted",
   "schema_fingerprint": "79cb3ee04839ecbc",
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/83839c4e-78f9-4f68-bcb7-51dcfcf05c9c/download/manifestacoes-1-2-niveis-distribuidora-2025.zip",
-   "last_modified": "2026-12-12T03:25:59.183620",
-   "size": 82333318
+   "last_modified": "2026-12-19T03:25:44.265038",
+   "size": 81768243
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.27,
-   "download_s": 18.85,
-   "network_s": 16.79
+   "first_byte_s": 8.68,
+   "download_s": 21.04,
+   "network_s": 9.46
   },
   "first_seen": "2026-10-03T12:49:20+00:00",
   "pass_history": [
@@ -22654,18 +22834,22 @@
    [
     "2026-12-14",
     true
+   ],
+   [
+    "2026-12-21",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-12-14T21:40:10+00:00",
-  "seconds": 140.3,
-  "sha256": "d8e21c2e14c778b814fc84d28b905cd25f9db251f17e8733de60fd5b05cf574a",
-  "bytes": 82333318,
+  "validated_at": "2026-12-21T12:08:30+00:00",
+  "seconds": 314.1,
+  "sha256": "d85a5b282587ce846ab8ab4a7e5a258fdeb5f21c76423b8568cfc31fcd1c9326",
+  "bytes": 81768243,
   "kind": "zip",
   "http": {
-   "etag": "\"1797045959.3013978-82333318-2047218485\"",
-   "last_modified": "Sat, 12 Dec 2026 03:25:59 GMT",
-   "content_length": 82333318,
+   "etag": "\"1797650744.3340535-81768243-2047218485\"",
+   "last_modified": "Sat, 19 Dec 2026 03:25:44 GMT",
+   "content_length": 81768243,
    "content_type": "application/zip",
    "served_by": "dadosabertos.aneel.gov.br"
   },
@@ -22765,19 +22949,19 @@
  },
  "8c42c510-6549-4285-817c-58738914be19": {
   "dataset": "manifestacoes-no-1o-e-2o-niveis-da-distribuidora",
-  "checked_at": "2026-12-14T21:41:20+00:00",
+  "checked_at": "2026-12-21T12:11:24+00:00",
   "schema_kind": "extracted",
   "schema_fingerprint": "79cb3ee04839ecbc",
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/8c42c510-6549-4285-817c-58738914be19/download/manifestacoes-1-2-niveis-distribuidora-2026.zip",
-   "last_modified": "2026-12-12T03:29:58.991235",
-   "size": 68748422
+   "last_modified": "2026-12-19T03:29:44.321745",
+   "size": 68675892
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.29,
-   "download_s": 8.84,
-   "network_s": 6.98
+   "first_byte_s": 6.35,
+   "download_s": 61.74,
+   "network_s": 52.93
   },
   "first_seen": "2026-10-03T12:52:17+00:00",
   "pass_history": [
@@ -22812,24 +22996,28 @@
    [
     "2026-12-14",
     true
+   ],
+   [
+    "2026-12-21",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-12-14T21:41:20+00:00",
-  "seconds": 165.8,
-  "sha256": "f9a71fa9043fe53583108324319a8a43a7eb6560de27b56d0f8daafc28ad6ae7",
-  "bytes": 68748422,
+  "validated_at": "2026-12-21T12:11:24+00:00",
+  "seconds": 404.5,
+  "sha256": "712145222037050a01f94d3f6a80d822674da2a70fdb9dc2ec4c917cd678649d",
+  "bytes": 68675892,
   "kind": "zip",
   "http": {
-   "etag": "\"1797046199.0523937-68748422-1669796220\"",
-   "last_modified": "Sat, 12 Dec 2026 03:29:59 GMT",
-   "content_length": 68748422,
+   "etag": "\"1797650984.3851364-68675892-1669796220\"",
+   "last_modified": "Sat, 19 Dec 2026 03:29:44 GMT",
+   "content_length": 68675892,
    "content_type": "application/zip",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 7573445,
+   "rows": 7592361,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -22849,8 +23037,8 @@
     "undeclared": [],
     "spelling": {},
     "similar_names": {},
-    "cells_checked": 166615790,
-    "cells_with_errors": 1225105,
+    "cells_checked": 167031942,
+    "cells_with_errors": 1228128,
     "error_rate": 0.007353,
     "errors_by_field": {
      "SigAgente": {
@@ -22867,13 +23055,13 @@
      },
      "NumOuvPrazoMedioSolucaoImproc": {
       "type": {
-       "count": 1145624,
+       "count": 1148647,
        "rows": [
-        6427822,
-        6427823,
-        6427824,
-        6427825,
-        6427826
+        6443715,
+        6443716,
+        6443717,
+        6443718,
+        6443719
        ]
       }
      }
@@ -22923,19 +23111,19 @@
  },
  "290433a8-a5f8-4117-a450-44d3e62ead22": {
   "dataset": "manifestacoes-no-1o-e-2o-niveis-da-distribuidora",
-  "checked_at": "2026-12-14T21:42:11+00:00",
+  "checked_at": "2026-12-21T12:11:42+00:00",
   "schema_kind": "extracted",
   "schema_fingerprint": "79cb3ee04839ecbc",
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/290433a8-a5f8-4117-a450-44d3e62ead22/download/manifestacoes-1-2-niveis-distribuidora-2010-2022.parquet",
-   "last_modified": "2026-12-12T03:09:59.372816",
-   "size": 3161012
+   "last_modified": "2026-12-19T03:08:48.469393",
+   "size": 3170110
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.62,
-   "download_s": 2.45,
-   "network_s": 1.83
+   "first_byte_s": 9.5,
+   "download_s": 18.35,
+   "network_s": 8.85
   },
   "first_seen": "2026-10-03T12:54:15+00:00",
   "pass_history": [
@@ -22970,18 +23158,22 @@
    [
     "2026-12-14",
     true
+   ],
+   [
+    "2026-12-21",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-12-14T21:42:11+00:00",
-  "seconds": 10.3,
-  "sha256": "61dceb4ba2ecb1ed7d883aed9e0ba68c80eaaaf7ff74e7f81fe7d0a17d2def36",
-  "bytes": 3161012,
+  "validated_at": "2026-12-21T12:11:42+00:00",
+  "seconds": 47.0,
+  "sha256": "fc2e72e40c07114c11fbe134f9494891110d7d774fc5f521db3a59398fb7403c",
+  "bytes": 3170110,
   "kind": "parquet",
   "http": {
-   "etag": "\"1797044999.4033349-3161012-1761743385\"",
-   "last_modified": "Sat, 12 Dec 2026 03:09:59 GMT",
-   "content_length": 3161012,
+   "etag": "\"1797649728.5120971-3170110-1761743385\"",
+   "last_modified": "Sat, 19 Dec 2026 03:08:48 GMT",
+   "content_length": 3170110,
    "content_type": "application/octet-stream",
    "served_by": "dadosabertos.aneel.gov.br"
   },
@@ -23059,19 +23251,19 @@
  },
  "908f7282-7a43-41e9-8303-edcab69c2706": {
   "dataset": "manifestacoes-no-1o-e-2o-niveis-da-distribuidora",
-  "checked_at": "2026-12-14T21:42:22+00:00",
+  "checked_at": "2026-12-21T12:12:31+00:00",
   "schema_kind": "extracted",
   "schema_fingerprint": "79cb3ee04839ecbc",
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/908f7282-7a43-41e9-8303-edcab69c2706/download/manifestacoes-1-2-niveis-distribuidora-2023.parquet",
-   "last_modified": "2026-12-12T03:13:21.963933",
-   "size": 36266493
+   "last_modified": "2026-12-19T03:16:08.676410",
+   "size": 36073346
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.41,
-   "download_s": 10.53,
-   "network_s": 10.08
+   "first_byte_s": 7.54,
+   "download_s": 48.47,
+   "network_s": 40.87
   },
   "first_seen": "2026-10-03T12:54:28+00:00",
   "pass_history": [
@@ -23106,18 +23298,22 @@
    [
     "2026-12-14",
     true
+   ],
+   [
+    "2026-12-21",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-12-14T21:42:22+00:00",
-  "seconds": 159.5,
-  "sha256": "4bf2c023bfcf02f69c1d7e3c049f16b403f9d124962c9518d7bbaec475adfbc3",
-  "bytes": 36266493,
+  "validated_at": "2026-12-21T12:12:31+00:00",
+  "seconds": 289.9,
+  "sha256": "5238c9342dedf2d0a47603befbdd3fc0f3e28665616ab50f32393a323d3c72e7",
+  "bytes": 36073346,
   "kind": "parquet",
   "http": {
-   "etag": "\"1797045202.0111423-36266493-1813778992\"",
-   "last_modified": "Sat, 12 Dec 2026 03:13:22 GMT",
-   "content_length": 36266493,
+   "etag": "\"1797650168.731933-36073346-1813778992\"",
+   "last_modified": "Sat, 19 Dec 2026 03:16:08 GMT",
+   "content_length": 36073346,
    "content_type": "application/octet-stream",
    "served_by": "dadosabertos.aneel.gov.br"
   },
@@ -23172,10 +23368,10 @@
        "count": 319,
        "rows": [
         5050926,
-        5145064,
-        5243320,
-        5243563,
-        5342988
+        5145072,
+        5243317,
+        5243606,
+        5343031
        ]
       }
      }
@@ -23225,19 +23421,19 @@
  },
  "0060645e-c42c-454d-af8c-f0c06b0988ab": {
   "dataset": "manifestacoes-no-1o-e-2o-niveis-da-distribuidora",
-  "checked_at": "2026-12-14T21:43:09+00:00",
+  "checked_at": "2026-12-21T12:13:23+00:00",
   "schema_kind": "extracted",
   "schema_fingerprint": "79cb3ee04839ecbc",
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/0060645e-c42c-454d-af8c-f0c06b0988ab/download/manifestacoes-1-2-niveis-distribuidora-2024.parquet",
-   "last_modified": "2026-12-12T03:20:24.989410",
-   "size": 44669389
+   "last_modified": "2026-12-19T03:21:09.452568",
+   "size": 44202266
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.34,
-   "download_s": 10.13,
-   "network_s": 9.75
+   "first_byte_s": 2.98,
+   "download_s": 16.78,
+   "network_s": 13.75
   },
   "first_seen": "2026-10-03T12:57:06+00:00",
   "pass_history": [
@@ -23272,18 +23468,22 @@
    [
     "2026-12-14",
     true
+   ],
+   [
+    "2026-12-21",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-12-14T21:43:09+00:00",
-  "seconds": 247.0,
-  "sha256": "9e4716a69c6cbe7fbfaefb38a5b8e3ea9a68b3365ed888521229826c9e31d6b1",
-  "bytes": 44669389,
+  "validated_at": "2026-12-21T12:13:23+00:00",
+  "seconds": 496.4,
+  "sha256": "8da3e40c27d8defd2106ca37adf205337cf04a9b6fe3af05a99bd82e31384288",
+  "bytes": 44202266,
   "kind": "parquet",
   "http": {
-   "etag": "\"1797045625.0573578-44669389-1903956652\"",
-   "last_modified": "Sat, 12 Dec 2026 03:20:25 GMT",
-   "content_length": 44669389,
+   "etag": "\"1797650469.5037026-44202266-1903956652\"",
+   "last_modified": "Sat, 19 Dec 2026 03:21:09 GMT",
+   "content_length": 44202266,
    "content_type": "application/octet-stream",
    "served_by": "dadosabertos.aneel.gov.br"
   },
@@ -23379,19 +23579,22 @@
  },
  "a9ea21c7-1b2b-4c91-97b4-3d9732c77cec": {
   "dataset": "manifestacoes-no-1o-e-2o-niveis-da-distribuidora",
-  "checked_at": "2026-12-14T21:43:57+00:00",
+  "checked_at": "2026-12-21T12:16:32+00:00",
   "schema_kind": "extracted",
   "schema_fingerprint": "79cb3ee04839ecbc",
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/a9ea21c7-1b2b-4c91-97b4-3d9732c77cec/download/manifestacoes-1-2-niveis-distribuidora-2025.parquet",
-   "last_modified": "2026-12-12T03:26:25.903504",
-   "size": 46111901
+   "last_modified": "2026-12-19T03:26:10.848808",
+   "size": 45380561
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.61,
-   "download_s": 13.64,
-   "network_s": 12.98
+   "first_byte_s": 41.24,
+   "download_s": 132.17,
+   "network_s": 90.88
+  },
+  "network_failures": {
+   "HTTP 502": 2
   },
   "first_seen": "2026-10-03T13:00:49+00:00",
   "pass_history": [
@@ -23426,18 +23629,22 @@
    [
     "2026-12-14",
     true
+   ],
+   [
+    "2026-12-21",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-12-14T21:43:57+00:00",
-  "seconds": 240.4,
-  "sha256": "fb0f5ab80b2ec818e8ed08ca9a7f129ee554e96d3d5ff9d43edab2ee12498313",
-  "bytes": 46111901,
+  "validated_at": "2026-12-21T12:16:32+00:00",
+  "seconds": 536.8,
+  "sha256": "d110d1dba3712d0ac010a36b415296b6f14969b81bb4159bb64adc6af5e1b47c",
+  "bytes": 45380561,
   "kind": "parquet",
   "http": {
-   "etag": "\"1797045985.974841-46111901-2133529321\"",
-   "last_modified": "Sat, 12 Dec 2026 03:26:25 GMT",
-   "content_length": 46111901,
+   "etag": "\"1797650770.919509-45380561-2133529321\"",
+   "last_modified": "Sat, 19 Dec 2026 03:26:10 GMT",
+   "content_length": 45380561,
    "content_type": "application/octet-stream",
    "served_by": "dadosabertos.aneel.gov.br"
   },
@@ -23533,19 +23740,19 @@
  },
  "d0f619ef-1bbe-40d1-849c-35b47172df8e": {
   "dataset": "manifestacoes-no-1o-e-2o-niveis-da-distribuidora",
-  "checked_at": "2026-12-14T21:44:51+00:00",
+  "checked_at": "2026-12-21T12:17:12+00:00",
   "schema_kind": "extracted",
   "schema_fingerprint": "79cb3ee04839ecbc",
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/d0f619ef-1bbe-40d1-849c-35b47172df8e/download/manifestacoes-1-2-niveis-distribuidora-2026.parquet",
-   "last_modified": "2026-12-12T03:30:20.780183",
-   "size": 39384677
+   "last_modified": "2026-12-19T03:30:07.584267",
+   "size": 39186016
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.64,
-   "download_s": 27.69,
-   "network_s": 27.0
+   "first_byte_s": 1.37,
+   "download_s": 39.96,
+   "network_s": 38.54
   },
   "first_seen": "2026-10-03T13:07:27+00:00",
   "pass_history": [
@@ -23580,24 +23787,28 @@
    [
     "2026-12-14",
     true
+   ],
+   [
+    "2026-12-21",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-12-14T21:44:51+00:00",
-  "seconds": 215.8,
-  "sha256": "766ba2c9ad30478ab6f80caf1beb96a049cd9c4860aa269baca9d5b520634576",
-  "bytes": 39384677,
+  "validated_at": "2026-12-21T12:17:12+00:00",
+  "seconds": 383.2,
+  "sha256": "13fc0400624e65bad3f88b375c8d18fe92d39861e00d01509c48b2125ac38244",
+  "bytes": 39186016,
   "kind": "parquet",
   "http": {
-   "etag": "\"1797046220.833939-39384677-2182222572\"",
-   "last_modified": "Sat, 12 Dec 2026 03:30:20 GMT",
-   "content_length": 39384677,
+   "etag": "\"1797651007.6316602-39186016-2182222572\"",
+   "last_modified": "Sat, 19 Dec 2026 03:30:07 GMT",
+   "content_length": 39186016,
    "content_type": "application/octet-stream",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 7573445,
+   "rows": 7592361,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -23613,8 +23824,8 @@
     "undeclared": [],
     "spelling": {},
     "similar_names": {},
-    "cells_checked": 166615790,
-    "cells_with_errors": 1225105,
+    "cells_checked": 167031942,
+    "cells_with_errors": 1228128,
     "error_rate": 0.007353,
     "errors_by_field": {
      "SigAgente": {
@@ -23631,13 +23842,13 @@
      },
      "NumOuvPrazoMedioSolucaoImproc": {
       "type": {
-       "count": 1145624,
+       "count": 1148647,
        "rows": [
-        6427822,
-        6427823,
-        6427824,
-        6427825,
-        6427826
+        6443715,
+        6443716,
+        6443717,
+        6443718,
+        6443719
        ]
       }
      }
@@ -25257,38 +25468,38 @@
  },
  "93d50388-a4dd-4c31-a9e6-065ade8078f3": {
   "dataset": "ouvidoria-setorial-aneel",
-  "checked_at": "2026-12-14T21:35:51+00:00",
+  "checked_at": "2026-12-21T12:00:00+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/1206d323-ad8c-46c6-bc2d-9b731e42ee26/resource/93d50388-a4dd-4c31-a9e6-065ade8078f3/download/ouvidoria-aneel-2025.csv",
-   "last_modified": "2026-12-14T10:00:53.457369",
-   "size": 70943703
+   "last_modified": "2026-12-21T10:04:41.276160",
+   "size": 70942222
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.23,
-   "download_s": 8.47,
-   "network_s": 8.17
+   "first_byte_s": 4.55,
+   "download_s": 12.45,
+   "network_s": 7.82
   },
   "first_seen": "2026-10-03T13:36:25+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-12-14T21:35:51+00:00",
-  "seconds": 9.2,
-  "sha256": "bef04a884078e8adcca526fd46f2e6acab528f08a5f68bfd65013c33fe30212b",
-  "bytes": 70943703,
+  "validated_at": "2026-12-21T12:00:00+00:00",
+  "seconds": 13.7,
+  "sha256": "214fb73af838e5cef17b50633aeeea7b05c3217cbc1581fa1202949dbb5a035b",
+  "bytes": 70942222,
   "kind": "csv",
   "http": {
-   "etag": "\"1797242453.52033-70943703-1976439440\"",
-   "last_modified": "Mon, 14 Dec 2026 10:00:53 GMT",
-   "content_length": 70943703,
+   "etag": "\"1797847481.352966-70942222-1976439440\"",
+   "last_modified": "Mon, 21 Dec 2026 10:04:41 GMT",
+   "content_length": 70942222,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 388169,
+   "rows": 388161,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -25322,38 +25533,38 @@
  },
  "1ee51181-9d1f-40f1-ae6e-61719d276b28": {
   "dataset": "ouvidoria-setorial-aneel",
-  "checked_at": "2026-12-14T21:36:01+00:00",
+  "checked_at": "2026-12-21T12:00:22+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/1206d323-ad8c-46c6-bc2d-9b731e42ee26/resource/1ee51181-9d1f-40f1-ae6e-61719d276b28/download/ouvidoria-aneel-2026.csv",
-   "last_modified": "2026-12-14T10:01:56.091841",
-   "size": 79033232
+   "last_modified": "2026-12-21T10:04:38.599587",
+   "size": 81380335
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.24,
-   "download_s": 9.7,
-   "network_s": 9.39
+   "first_byte_s": 1.99,
+   "download_s": 22.21,
+   "network_s": 20.13
   },
   "first_seen": "2026-10-03T13:36:36+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-12-14T21:36:01+00:00",
-  "seconds": 10.5,
-  "sha256": "372797b84eb6be7656454ce8c51e3d358991860e511e4ba28b5c2314096b14e8",
-  "bytes": 79033232,
+  "validated_at": "2026-12-21T12:00:22+00:00",
+  "seconds": 23.5,
+  "sha256": "bf24f9bf059c94bbc1e288330013f25b33806829cfd22ca5a70c977878e6d7b1",
+  "bytes": 81380335,
   "kind": "csv",
   "http": {
-   "etag": "\"1797242516.1601892-79033232-1987646040\"",
-   "last_modified": "Mon, 14 Dec 2026 10:01:56 GMT",
-   "content_length": 79033232,
+   "etag": "\"1797847478.6760213-81380335-1987646040\"",
+   "last_modified": "Mon, 21 Dec 2026 10:04:38 GMT",
+   "content_length": 81380335,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 431542,
+   "rows": 444285,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -25387,38 +25598,38 @@
  },
  "43386a8b-4781-44ec-a082-fa7fdfe33186": {
   "dataset": "pautas-e-atas-das-reunioes-publicas-da-diretoria",
-  "checked_at": "2026-12-14T21:38:44+00:00",
+  "checked_at": "2026-12-21T12:03:53+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/a9fb5b4b-59ca-4be8-9690-876d9547271d/resource/43386a8b-4781-44ec-a082-fa7fdfe33186/download/pautas-atas-reunioes-publicas-diretoria.csv",
-   "last_modified": "2026-12-11T13:14:24.307601",
-   "size": 19566532
+   "last_modified": "2026-12-18T03:05:46.028291",
+   "size": 19609090
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.35,
-   "download_s": 13.06,
-   "network_s": 12.69
+   "first_byte_s": 7.05,
+   "download_s": 44.04,
+   "network_s": 36.97
   },
   "first_seen": "2026-10-03T13:36:47+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-12-14T21:38:44+00:00",
-  "seconds": 13.3,
-  "sha256": "cfd38455e7e1e8c9446add89e669f08fe9c1d572044c5afddaa4184e98d1e30c",
-  "bytes": 19566532,
+  "validated_at": "2026-12-21T12:03:53+00:00",
+  "seconds": 44.5,
+  "sha256": "fd1daa1c0598743fea9b11a1291e15ea44f709ac7d03745f10fc0314a6b7dc3a",
+  "bytes": 19609090,
   "kind": "csv",
   "http": {
-   "etag": "\"1796994864.3352854-19566532-1911886480\"",
-   "last_modified": "Fri, 11 Dec 2026 13:14:24 GMT",
-   "content_length": 19566532,
+   "etag": "\"1797563146.1343665-19609090-1911886480\"",
+   "last_modified": "Fri, 18 Dec 2026 03:05:46 GMT",
+   "content_length": 19609090,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 16601,
+   "rows": 16612,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -25783,7 +25994,7 @@
  },
  "8b4971ab-f750-4739-9059-678ab2ebeb23": {
   "dataset": "projetos-de-p-d-temas-estrategicos",
-  "checked_at": "2026-12-14T22:07:55+00:00",
+  "checked_at": "2026-12-21T12:51:55+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
@@ -25798,7 +26009,7 @@
  },
  "2824cf06-c04c-4d37-b5b3-07a501b89503": {
   "dataset": "projetos-por-tipologia",
-  "checked_at": "2026-12-14T22:09:54+00:00",
+  "checked_at": "2026-12-21T12:54:54+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
@@ -25813,7 +26024,7 @@
  },
  "cf7ad81b-ffcd-4252-9719-86fe4cec593b": {
   "dataset": "projetos-res-n-316-2008-219-2006-e-anteriores",
-  "checked_at": "2026-12-14T22:12:09+00:00",
+  "checked_at": "2026-12-21T12:57:27+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
@@ -25828,7 +26039,7 @@
  },
  "862a0727-0dd1-4318-96fd-711b84360bb4": {
   "dataset": "projetos-retornos-e-investimentos",
-  "checked_at": "2026-12-14T22:13:59+00:00",
+  "checked_at": "2026-12-21T13:03:04+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
@@ -26074,38 +26285,38 @@
  },
  "4a615df8-4c25-48fa-bbea-873a36a79518": {
   "dataset": "ralie-relatorio-de-acompanhamento-da-expansao-da-oferta-de-geracao-de-energia-eletrica",
-  "checked_at": "2026-12-14T21:34:11+00:00",
+  "checked_at": "2026-12-21T11:57:15+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/57e4b8b5-a5db-40e6-9901-27ca629d0477/resource/4a615df8-4c25-48fa-bbea-873a36a79518/download/ralie-usina-atual.csv",
-   "last_modified": "2026-12-03T21:05:52.922123",
-   "size": 1476321
+   "last_modified": "2026-12-18T21:43:43.451074",
+   "size": 1430196
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.23,
-   "download_s": 0.38,
-   "network_s": 0.16
+   "first_byte_s": 3.77,
+   "download_s": 4.43,
+   "network_s": 0.65
   },
   "first_seen": "2026-10-03T13:44:08+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-12-14T21:34:11+00:00",
-  "seconds": 0.9,
-  "sha256": "9f40df620edcc49c9451a9dd39bfa41e610b7b13599ab8a0dc4fb1069fcbad88",
-  "bytes": 1476321,
+  "validated_at": "2026-12-21T11:57:15+00:00",
+  "seconds": 5.3,
+  "sha256": "636c7739af1b5af91da3ca1cd46c2d9bc910ec52d51f403047022ccbab378d33",
+  "bytes": 1430196,
   "kind": "csv",
   "http": {
-   "etag": "\"1796331952.9616816-1476321-2127893183\"",
-   "last_modified": "Thu, 03 Dec 2026 21:05:52 GMT",
-   "content_length": 1476321,
+   "etag": "\"1797630223.4921143-1430196-2127893183\"",
+   "last_modified": "Fri, 18 Dec 2026 21:43:43 GMT",
+   "content_length": 1430196,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 1912,
+   "rows": 1843,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -26205,19 +26416,19 @@
  },
  "6b476bbe-e269-4133-a808-5309860cffb6": {
   "dataset": "ralie-relatorio-de-acompanhamento-da-expansao-da-oferta-de-geracao-de-energia-eletrica",
-  "checked_at": "2026-12-14T21:34:18+00:00",
+  "checked_at": "2026-12-21T11:57:22+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/57e4b8b5-a5db-40e6-9901-27ca629d0477/resource/6b476bbe-e269-4133-a808-5309860cffb6/download/ralie-usina-historico.zip",
-   "last_modified": "2026-12-03T21:13:27.037202",
-   "size": 26545107
+   "last_modified": "2026-12-18T21:50:31.756171",
+   "size": 26664829
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.3,
-   "download_s": 7.52,
-   "network_s": 6.83
+   "first_byte_s": 3.47,
+   "download_s": 6.42,
+   "network_s": 2.43
   },
   "distributions": [
    {
@@ -26234,21 +26445,21 @@
   "first_seen": "2026-10-03T13:44:10+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-12-14T21:34:18+00:00",
-  "seconds": 21.5,
-  "sha256": "26a5577a7178310d402db94de37b9384354b7fc3dc76051891d83d5de39cf45a",
-  "bytes": 26545107,
+  "validated_at": "2026-12-21T11:57:22+00:00",
+  "seconds": 22.4,
+  "sha256": "f108412da156a73fc3c33a5d70bf9639c76e650457dcd5ab22224c0e1c340a08",
+  "bytes": 26664829,
   "kind": "zip",
   "http": {
-   "etag": "\"1796332407.0817196-26545107-1961693792\"",
-   "last_modified": "Thu, 03 Dec 2026 21:13:27 GMT",
-   "content_length": 26545107,
+   "etag": "\"1797630631.8326848-26664829-1961693792\"",
+   "last_modified": "Fri, 18 Dec 2026 21:50:31 GMT",
+   "content_length": 26664829,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 552188,
+   "rows": 555874,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -26348,19 +26559,19 @@
  },
  "8a794ee4-3d41-4ce7-a80a-ae7702a16b7b": {
   "dataset": "ralie-relatorio-de-acompanhamento-da-expansao-da-oferta-de-geracao-de-energia-eletrica",
-  "checked_at": "2026-12-14T21:34:22+00:00",
+  "checked_at": "2026-12-21T11:57:25+00:00",
   "schema_kind": "extracted",
   "schema_fingerprint": "2ca7c10a3582e4a9",
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/57e4b8b5-a5db-40e6-9901-27ca629d0477/resource/8a794ee4-3d41-4ce7-a80a-ae7702a16b7b/download/ralie-unidade-geradora-atual.csv",
-   "last_modified": "2026-12-03T21:05:52.282402",
-   "size": 9866970
+   "last_modified": "2026-12-18T21:43:42.360658",
+   "size": 8913817
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.83,
-   "download_s": 3.14,
-   "network_s": 2.31
+   "first_byte_s": 1.98,
+   "download_s": 3.29,
+   "network_s": 1.3
   },
   "first_seen": "2026-10-03T13:44:20+00:00",
   "pass_history": [
@@ -26387,24 +26598,28 @@
    [
     "2026-12-14",
     false
+   ],
+   [
+    "2026-12-21",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-12-14T21:34:22+00:00",
-  "seconds": 4.2,
-  "sha256": "925f529dc7a01579cb8db69598bb1fe518c3674a5bdeea6e8459e40ada355afe",
-  "bytes": 9866970,
+  "validated_at": "2026-12-21T11:57:25+00:00",
+  "seconds": 5.2,
+  "sha256": "15f69dff6e295560cee7a85c0d14cfaed8f5e32bafa27cf4dcfdfa106fcfb684",
+  "bytes": 8913817,
   "kind": "csv",
   "http": {
-   "etag": "\"1796331952.352695-9866970-2103120611\"",
-   "last_modified": "Thu, 03 Dec 2026 21:05:52 GMT",
-   "content_length": 9866970,
+   "etag": "\"1797630222.4501357-8913817-2103120611\"",
+   "last_modified": "Fri, 18 Dec 2026 21:43:42 GMT",
+   "content_length": 8913817,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 60080,
+   "rows": 53987,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -26424,13 +26639,13 @@
     "undeclared": [],
     "spelling": {},
     "similar_names": {},
-    "cells_checked": 1141520,
-    "cells_with_errors": 60080,
+    "cells_checked": 1025753,
+    "cells_with_errors": 53987,
     "error_rate": 0.052632,
     "errors_by_field": {
      "DatEmissaoAto": {
       "maxLength": {
-       "count": 60080,
+       "count": 53987,
        "rows": [
         1,
         2,
@@ -26498,19 +26713,19 @@
  },
  "f08f3f8f-db6f-4c3b-9f4f-7179d099c255": {
   "dataset": "ralie-relatorio-de-acompanhamento-da-expansao-da-oferta-de-geracao-de-energia-eletrica",
-  "checked_at": "2026-12-14T21:34:40+00:00",
+  "checked_at": "2026-12-21T11:57:48+00:00",
   "schema_kind": "extracted",
   "schema_fingerprint": "2ca7c10a3582e4a9",
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/57e4b8b5-a5db-40e6-9901-27ca629d0477/resource/f08f3f8f-db6f-4c3b-9f4f-7179d099c255/download/ralie-unidade-geradora-historico.zip",
-   "last_modified": "2026-12-03T21:17:54.626019",
-   "size": 122769731
+   "last_modified": "2026-12-18T21:55:45.100375",
+   "size": 123506431
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.25,
-   "download_s": 18.37,
-   "network_s": 16.39
+   "first_byte_s": 1.62,
+   "download_s": 23.09,
+   "network_s": 18.83
   },
   "distributions": [
    {
@@ -26549,24 +26764,28 @@
    [
     "2026-12-14",
     false
+   ],
+   [
+    "2026-12-21",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-12-14T21:34:40+00:00",
-  "seconds": 341.5,
-  "sha256": "93e6a9d9a48a2d86299e5ad561748672ae64013a505f2ca3a5bc037dbbe14ede",
-  "bytes": 122769731,
+  "validated_at": "2026-12-21T11:57:48+00:00",
+  "seconds": 857.2,
+  "sha256": "e2e0b472ba9a3e8f8890b1d6e4616bbbda4016648547332f85266df0f915e000",
+  "bytes": 123506431,
   "kind": "zip",
   "http": {
-   "etag": "\"1796332674.7599082-122769731-2321158917\"",
-   "last_modified": "Thu, 03 Dec 2026 21:17:54 GMT",
-   "content_length": 122769731,
+   "etag": "\"1797630945.2241888-123506431-2321158917\"",
+   "last_modified": "Fri, 18 Dec 2026 21:55:45 GMT",
+   "content_length": 123506431,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 19522216,
+   "rows": 19630190,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -26586,13 +26805,13 @@
     "undeclared": [],
     "spelling": {},
     "similar_names": {},
-    "cells_checked": 370922104,
-    "cells_with_errors": 19515440,
+    "cells_checked": 372973610,
+    "cells_with_errors": 19623414,
     "error_rate": 0.052613,
     "errors_by_field": {
      "DatEmissaoAto": {
       "maxLength": {
-       "count": 19515440,
+       "count": 19623414,
        "rows": [
         1,
         2,
@@ -26615,9 +26834,6 @@
      },
      "MdaPotenciaLiberadaTeste": {
       "decimalChar": ","
-     },
-     "DatDescidaRotorOutorgada": {
-      "format": "%Y-%m-%d"
      },
      "DatDescidaRotorRealizada": {
       "format": "%Y-%m-%d"
@@ -26663,38 +26879,38 @@
  },
  "2e47d5a5-ec9c-4f9e-b58d-08fcf37461f4": {
   "dataset": "ralie-relatorio-de-acompanhamento-da-expansao-da-oferta-de-geracao-de-energia-eletrica",
-  "checked_at": "2026-12-14T21:34:41+00:00",
+  "checked_at": "2026-12-21T11:57:51+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/57e4b8b5-a5db-40e6-9901-27ca629d0477/resource/2e47d5a5-ec9c-4f9e-b58d-08fcf37461f4/download/ralie-leilao-atual.csv",
-   "last_modified": "2026-12-03T21:05:53.347497",
-   "size": 233558
+   "last_modified": "2026-12-18T21:43:44.471707",
+   "size": 225439
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.27,
-   "download_s": 0.27,
-   "network_s": 0.0
+   "first_byte_s": 2.3,
+   "download_s": 3.04,
+   "network_s": 0.74
   },
   "first_seen": "2026-10-03T13:51:42+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-12-14T21:34:41+00:00",
-  "seconds": 0.4,
-  "sha256": "41bb3b9fc35fa556fb7047a7a906ebc6bc4c87a76d3187288a7e91bb00c95b51",
-  "bytes": 233558,
+  "validated_at": "2026-12-21T11:57:51+00:00",
+  "seconds": 3.2,
+  "sha256": "97283847e992dc1be3f4e16eadf6f3c0d851f8a9bb45495c5709f85c5ac81142",
+  "bytes": 225439,
   "kind": "csv",
   "http": {
-   "etag": "\"1796331953.3846722-233558-2261979948\"",
-   "last_modified": "Thu, 03 Dec 2026 21:05:53 GMT",
-   "content_length": 233558,
+   "etag": "\"1797630224.5360925-225439-2261979948\"",
+   "last_modified": "Fri, 18 Dec 2026 21:43:44 GMT",
+   "content_length": 225439,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 1917,
+   "rows": 1848,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -26726,19 +26942,19 @@
  },
  "c8adddf9-bed6-4f25-989d-69e463fa0ade": {
   "dataset": "ralie-relatorio-de-acompanhamento-da-expansao-da-oferta-de-geracao-de-energia-eletrica",
-  "checked_at": "2026-12-14T21:34:41+00:00",
+  "checked_at": "2026-12-21T11:57:55+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/57e4b8b5-a5db-40e6-9901-27ca629d0477/resource/c8adddf9-bed6-4f25-989d-69e463fa0ade/download/ralie-leilao-historico.zip",
-   "last_modified": "2026-12-03T21:07:52.374855",
-   "size": 2223448
+   "last_modified": "2026-12-18T21:44:42.624230",
+   "size": 2234592
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.24,
-   "download_s": 0.43,
-   "network_s": 0.16
+   "first_byte_s": 2.1,
+   "download_s": 3.98,
+   "network_s": 1.83
   },
   "distributions": [
    {
@@ -26755,21 +26971,21 @@
   "first_seen": "2026-10-03T13:51:43+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-12-14T21:34:41+00:00",
-  "seconds": 3.0,
-  "sha256": "88fc4b1f4ef900fbbc2cea87409e8f21614ec6a0d4c85994a995a2af9e6e24a7",
-  "bytes": 2223448,
+  "validated_at": "2026-12-21T11:57:55+00:00",
+  "seconds": 7.5,
+  "sha256": "f2f1e63f24091ee20abc900e10f7aa4383816554abcb16883296c9d0a5d508da",
+  "bytes": 2234592,
   "kind": "zip",
   "http": {
-   "etag": "\"1796332072.425052-2223448-2480542655\"",
-   "last_modified": "Thu, 03 Dec 2026 21:07:52 GMT",
-   "content_length": 2223448,
+   "etag": "\"1797630282.7128868-2234592-2480542655\"",
+   "last_modified": "Fri, 18 Dec 2026 21:44:42 GMT",
+   "content_length": 2234592,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 554953,
+   "rows": 558649,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -26801,19 +27017,19 @@
  },
  "b1bd71e7-d0ad-4214-9053-cbd58e9564a7": {
   "dataset": "relacao-de-empreendimentos-de-geracao-distribuida",
-  "checked_at": "2026-12-14T21:36:35+00:00",
+  "checked_at": "2026-12-21T12:01:55+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/5e0fafd2-21b9-4d5b-b622-40438d40aba2/resource/b1bd71e7-d0ad-4214-9053-cbd58e9564a7/download/empreendimento-geracao-distribuida.zip",
-   "last_modified": "2026-12-14T05:37:55.143869",
-   "size": 116396099
+   "last_modified": "2026-12-21T08:18:39.116884",
+   "size": 117748168
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.25,
-   "download_s": 13.31,
-   "network_s": 11.58
+   "first_byte_s": 20.15,
+   "download_s": 48.25,
+   "network_s": 26.0
   },
   "distributions": [
    {
@@ -26827,24 +27043,27 @@
     "extra": []
    }
   ],
+  "network_failures": {
+   "HTTP 502": 1
+  },
   "first_seen": "2026-10-03T13:51:45+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-12-14T21:36:35+00:00",
-  "seconds": 62.1,
-  "sha256": "f9f192c88d5f4fbbd697b9e5877593dcf7b6e1ba6165936e97b517c5652dccff",
-  "bytes": 116396099,
+  "validated_at": "2026-12-21T12:01:55+00:00",
+  "seconds": 99.7,
+  "sha256": "d3869befad5c8c39746c8ba5b3060be76ab59f97a6f249398955252d86a94f13",
+  "bytes": 117748168,
   "kind": "zip",
   "http": {
-   "etag": "\"1797226675.2500541-116396099-2148733619\"",
-   "last_modified": "Mon, 14 Dec 2026 05:37:55 GMT",
-   "content_length": 116396099,
+   "etag": "\"1797841119.2573276-117748168-2148733619\"",
+   "last_modified": "Mon, 21 Dec 2026 08:18:39 GMT",
+   "content_length": 117748168,
    "content_type": "application/zip",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 4870851,
+   "rows": 4924864,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -26896,38 +27115,38 @@
  },
  "5f903d78-25ae-4a3f-a2bd-9a93351c59fb": {
   "dataset": "relacao-de-empreendimentos-de-geracao-distribuida",
-  "checked_at": "2026-12-14T21:36:35+00:00",
+  "checked_at": "2026-12-21T12:02:03+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/5e0fafd2-21b9-4d5b-b622-40438d40aba2/resource/5f903d78-25ae-4a3f-a2bd-9a93351c59fb/download/empreendimento-gd-informacoes-tecnicas-eolica.csv",
-   "last_modified": "2026-12-14T05:38:52.800155",
-   "size": 8678
+   "last_modified": "2026-12-21T08:19:36.565320",
+   "size": 8770
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.26,
-   "download_s": 0.26,
+   "first_byte_s": 7.57,
+   "download_s": 7.57,
    "network_s": 0.0
   },
   "first_seen": "2026-10-03T13:52:35+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-12-14T21:36:35+00:00",
-  "seconds": 0.3,
-  "sha256": "b4b0634f814d6c2955a2c6185ba584bb169190b5921be282da776eb62b3deaf1",
-  "bytes": 8678,
+  "validated_at": "2026-12-21T12:02:03+00:00",
+  "seconds": 7.6,
+  "sha256": "8a9dd844bbe1d75ac94a4d1ef6a5674586b995b30ed63fcaaaa8060446409383",
+  "bytes": 8770,
   "kind": "csv",
   "http": {
-   "etag": "\"1797226732.85985-8678-2077758188\"",
-   "last_modified": "Mon, 14 Dec 2026 05:38:52 GMT",
-   "content_length": 8678,
+   "etag": "\"1797841176.618156-8770-2077758188\"",
+   "last_modified": "Mon, 21 Dec 2026 08:19:36 GMT",
+   "content_length": 8770,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 95,
+   "rows": 96,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -26956,50 +27175,50 @@
  },
  "49fa9ca0-f609-4ae3-a6f7-b97bd0945a3a": {
   "dataset": "relacao-de-empreendimentos-de-geracao-distribuida",
-  "checked_at": "2026-12-14T21:52:03+00:00",
+  "checked_at": "2026-12-21T12:24:14+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/5e0fafd2-21b9-4d5b-b622-40438d40aba2/resource/49fa9ca0-f609-4ae3-a6f7-b97bd0945a3a/download/empreendimento-gd-informacoes-tecnicas-fotovoltaica.zip",
-   "last_modified": "2026-12-14T07:46:54.788233",
-   "size": 109088654
+   "last_modified": "2026-12-21T09:27:54.585144",
+   "size": 110260959
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.25,
-   "download_s": 16.41,
-   "network_s": 14.87
+   "first_byte_s": 0.21,
+   "download_s": 50.15,
+   "network_s": 48.24
   },
   "distributions": [
    {
     "id": "703c4cb8-b7e2-4f27-a9bb-7e55324a88a4",
     "format": "parquet",
     "name": "empreendimento-gd-informacoes-tecnicas-fotovoltaica.parquet",
-    "status": "ok",
-    "read_as": "parquet",
-    "same_columns": true,
-    "missing": [],
-    "extra": []
+    "status": "error",
+    "reason": "SSLError: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/5e0fafd2-21b9-4d5b-b622-40438d40aba2/resource […]"
    }
   ],
+  "network_failures": {
+   "SSLError": 4
+  },
   "first_seen": "2026-10-03T13:52:35+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-12-14T21:52:03+00:00",
-  "seconds": 50.2,
-  "sha256": "3f0d544b7fc5e6417a19f27b8a088dc34a3b08508a7a9b5c698400df7e5d95a0",
-  "bytes": 109088654,
+  "validated_at": "2026-12-21T12:24:14+00:00",
+  "seconds": 147.6,
+  "sha256": "7596c94951f55b520d0b0be710cb4731853a033d722ac694962cc1ab17179e6f",
+  "bytes": 110260959,
   "kind": "zip",
   "http": {
-   "etag": "\"1797234414.9146497-109088654-2214925084\"",
-   "last_modified": "Mon, 14 Dec 2026 07:46:54 GMT",
-   "content_length": 109088654,
+   "etag": "\"1797845274.670701-110260959-2214925084\"",
+   "last_modified": "Mon, 21 Dec 2026 09:27:54 GMT",
+   "content_length": 110260959,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 4869949,
+   "rows": 4923953,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -27032,38 +27251,38 @@
  },
  "c189442a-18f0-44eb-9c89-3b48147a4d65": {
   "dataset": "relacao-de-empreendimentos-de-geracao-distribuida",
-  "checked_at": "2026-12-14T21:36:35+00:00",
+  "checked_at": "2026-12-21T12:02:10+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/5e0fafd2-21b9-4d5b-b622-40438d40aba2/resource/c189442a-18f0-44eb-9c89-3b48147a4d65/download/empreendimento-gd-informacoes-tecnicas-hidreletrica.csv",
-   "last_modified": "2026-12-14T05:38:53.219174",
-   "size": 10494
+   "last_modified": "2026-12-21T08:19:37.176485",
+   "size": 12053
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.24,
-   "download_s": 0.24,
+   "first_byte_s": 7.79,
+   "download_s": 7.79,
    "network_s": 0.0
   },
   "first_seen": "2026-10-03T13:53:24+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-12-14T21:36:35+00:00",
-  "seconds": 0.3,
-  "sha256": "4f26b89192f960c027037010ca246ae9a1905dc73c934ea854826c9864d5d33f",
-  "bytes": 10494,
+  "validated_at": "2026-12-21T12:02:10+00:00",
+  "seconds": 7.8,
+  "sha256": "21ea832d46bdfc2dc579b5bd6aad7d42bb6960b09bb071ad7345cc36906697d1",
+  "bytes": 12053,
   "kind": "csv",
   "http": {
-   "etag": "\"1797226733.2718413-10494-1898779186\"",
-   "last_modified": "Mon, 14 Dec 2026 05:38:53 GMT",
-   "content_length": 10494,
+   "etag": "\"1797841177.2221434-12053-1898779186\"",
+   "last_modified": "Mon, 21 Dec 2026 08:19:37 GMT",
+   "content_length": 12053,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 93,
+   "rows": 108,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -27094,31 +27313,31 @@
  },
  "bd1d3783-b389-49d8-a828-a56e193d0671": {
   "dataset": "relacao-de-empreendimentos-de-geracao-distribuida",
-  "checked_at": "2026-12-14T21:36:36+00:00",
+  "checked_at": "2026-12-21T12:02:24+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/5e0fafd2-21b9-4d5b-b622-40438d40aba2/resource/bd1d3783-b389-49d8-a828-a56e193d0671/download/empreendimento-gd-informacoes-tecnicas-termeletrica.csv",
-   "last_modified": "2026-12-14T05:38:52.353918",
+   "last_modified": "2026-12-21T08:15:37.522413",
    "size": 47664
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.23,
-   "download_s": 0.23,
-   "network_s": 0.0
+   "first_byte_s": 13.22,
+   "download_s": 13.35,
+   "network_s": 0.13
   },
   "first_seen": "2026-10-03T13:53:24+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-12-14T21:36:36+00:00",
-  "seconds": 0.3,
-  "sha256": "f52ac7ba9cf4995a28be0ee4f35940175553a6cf136e97204132fba6412184f4",
+  "validated_at": "2026-12-21T12:02:24+00:00",
+  "seconds": 13.4,
+  "sha256": "e6a5ea1e37893d17d8f033b84e0adf3182d2539a6b0b077b46bc72e1876ba17c",
   "bytes": 47664,
   "kind": "csv",
   "http": {
-   "etag": "\"1797226732.4118593-47664-2013729336\"",
-   "last_modified": "Mon, 14 Dec 2026 05:38:52 GMT",
+   "etag": "\"1797840937.593038-47664-2013729336\"",
+   "last_modified": "Mon, 21 Dec 2026 08:15:37 GMT",
    "content_length": 47664,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
@@ -29590,19 +29809,19 @@
  },
  "84906f77-0bb4-4527-b9a0-cb6c2b525661": {
   "dataset": "samp",
-  "checked_at": "2026-12-14T20:11:03+00:00",
+  "checked_at": "2026-12-21T11:39:24+00:00",
   "schema_kind": "datastore",
   "schema_fingerprint": "1e89bb5bd9f3b8f3",
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/3e153db4-a503-4093-88be-75d31b002dcf/resource/84906f77-0bb4-4527-b9a0-cb6c2b525661/download/samp-2021.csv",
-   "last_modified": "2026-11-15T05:07:32.627316",
-   "size": 263122786
+   "last_modified": "2026-12-15T05:01:56.970930",
+   "size": 263123086
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.54,
-   "download_s": 59.26,
-   "network_s": 58.48
+   "first_byte_s": 0.32,
+   "download_s": 108.56,
+   "network_s": 107.95
   },
   "distributions": [
    {
@@ -29629,18 +29848,22 @@
    [
     "2026-12-14",
     true
+   ],
+   [
+    "2026-12-21",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-12-14T20:11:03+00:00",
-  "seconds": 77.8,
-  "sha256": "b478ded605e019c731225120a5d3dca052dfe1ef1d235b604680a82bd7295d8f",
-  "bytes": 263122786,
+  "validated_at": "2026-12-21T11:39:24+00:00",
+  "seconds": 150.5,
+  "sha256": "3b11b13b30d8af48f6a5af84992f82a522983360dd8272c30c535d1aae921bd8",
+  "bytes": 263123086,
   "kind": "csv",
   "http": {
-   "etag": "\"1794719252.8560843-263122786-1865486886\"",
-   "last_modified": "Sun, 15 Nov 2026 05:07:32 GMT",
-   "content_length": 263122786,
+   "etag": "\"1797310917.1595533-263123086-1865486886\"",
+   "last_modified": "Tue, 15 Dec 2026 05:01:57 GMT",
+   "content_length": 263123086,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
@@ -29705,19 +29928,19 @@
  },
  "7e097631-46ad-4051-8954-9ef8fb594fdc": {
   "dataset": "samp",
-  "checked_at": "2026-12-14T20:12:32+00:00",
+  "checked_at": "2026-12-21T11:41:36+00:00",
   "schema_kind": "datastore",
   "schema_fingerprint": "1e89bb5bd9f3b8f3",
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/3e153db4-a503-4093-88be-75d31b002dcf/resource/7e097631-46ad-4051-8954-9ef8fb594fdc/download/samp-2022.csv",
-   "last_modified": "2026-11-15T05:15:34.556350",
-   "size": 270193950
+   "last_modified": "2026-12-15T05:05:56.722346",
+   "size": 270238882
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.47,
-   "download_s": 89.46,
-   "network_s": 88.75
+   "first_byte_s": 0.44,
+   "download_s": 131.94,
+   "network_s": 131.2
   },
   "distributions": [
    {
@@ -29744,24 +29967,28 @@
    [
     "2026-12-14",
     true
+   ],
+   [
+    "2026-12-21",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-12-14T20:12:32+00:00",
-  "seconds": 124.4,
-  "sha256": "29329c124d429d9b2b58d443e8b6741346513aa2e4ff8b57231283f5478da65f",
-  "bytes": 270193950,
+  "validated_at": "2026-12-21T11:41:36+00:00",
+  "seconds": 156.2,
+  "sha256": "39ee4e9176506ad6b30e8c6e9d2725e08294f4100a7609452e7b4a910c644bf8",
+  "bytes": 270238882,
   "kind": "csv",
   "http": {
-   "etag": "\"1794719734.7691376-270193950-1795297906\"",
-   "last_modified": "Sun, 15 Nov 2026 05:15:34 GMT",
-   "content_length": 270193950,
+   "etag": "\"1797311156.9315946-270238882-1795297906\"",
+   "last_modified": "Tue, 15 Dec 2026 05:05:56 GMT",
+   "content_length": 270238882,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 973685,
+   "rows": 973865,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -29781,7 +30008,7 @@
     "undeclared": [],
     "spelling": {},
     "similar_names": {},
-    "cells_checked": 17526330,
+    "cells_checked": 17529570,
     "cells_with_errors": 0,
     "error_rate": 0.0,
     "errors_by_field": {},
@@ -29820,19 +30047,19 @@
  },
  "b9ad890b-d500-4294-bd36-1108acc54832": {
   "dataset": "samp",
-  "checked_at": "2026-12-14T20:17:01+00:00",
+  "checked_at": "2026-12-21T11:43:04+00:00",
   "schema_kind": "datastore",
   "schema_fingerprint": "49110ee4c2a95a10",
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/3e153db4-a503-4093-88be-75d31b002dcf/resource/b9ad890b-d500-4294-bd36-1108acc54832/download/samp-2023.csv",
-   "last_modified": "2026-11-15T05:17:34.207366",
-   "size": 311025857
+   "last_modified": "2026-12-15T05:10:58.692769",
+   "size": 311149585
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 4.45,
-   "download_s": 268.49,
-   "network_s": 263.77
+   "first_byte_s": 2.64,
+   "download_s": 88.67,
+   "network_s": 85.7
   },
   "distributions": [
    {
@@ -29859,24 +30086,28 @@
    [
     "2026-12-14",
     true
+   ],
+   [
+    "2026-12-21",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-12-14T20:17:01+00:00",
-  "seconds": 348.7,
-  "sha256": "e1c1ab82a2c014ff6be65a47539d7a9f7f492ff5f41832a080a943c443321629",
-  "bytes": 311025857,
+  "validated_at": "2026-12-21T11:43:04+00:00",
+  "seconds": 114.9,
+  "sha256": "7b6ca276167302034b96358fa1bcb196edc995db7380d2cceafcd7c975ea114e",
+  "bytes": 311149585,
   "kind": "csv",
   "http": {
-   "etag": "\"1794719854.4166975-311025857-2044203595\"",
-   "last_modified": "Sun, 15 Nov 2026 05:17:34 GMT",
-   "content_length": 311025857,
+   "etag": "\"1797311458.9543633-311149585-2044203595\"",
+   "last_modified": "Tue, 15 Dec 2026 05:10:58 GMT",
+   "content_length": 311149585,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 1107340,
+   "rows": 1107831,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -29896,7 +30127,7 @@
     "undeclared": [],
     "spelling": {},
     "similar_names": {},
-    "cells_checked": 19932120,
+    "cells_checked": 19940958,
     "cells_with_errors": 0,
     "error_rate": 0.0,
     "errors_by_field": {},
@@ -29935,32 +30166,32 @@
  },
  "ff80dd21-eade-4eb5-9ca8-d802c883940e": {
   "dataset": "samp",
-  "checked_at": "2026-12-14T20:31:29+00:00",
+  "checked_at": "2026-12-21T11:45:28+00:00",
   "schema_kind": "datastore",
   "schema_fingerprint": "49110ee4c2a95a10",
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/3e153db4-a503-4093-88be-75d31b002dcf/resource/ff80dd21-eade-4eb5-9ca8-d802c883940e/download/samp-2024.csv",
-   "last_modified": "2026-11-15T05:20:34.813844",
-   "size": 369278181
+   "last_modified": "2026-12-15T05:15:27.455262",
+   "size": 369417274
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.37,
-   "download_s": 333.15,
-   "network_s": 332.46
+   "first_byte_s": 1.27,
+   "download_s": 106.06,
+   "network_s": 104.39
   },
   "distributions": [
    {
     "id": "018d9180-eced-441f-8ede-d205b50421e9",
     "format": "parquet",
     "name": "samp-2024.parquet",
-    "status": "error",
-    "reason": "SSLError: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/3e153db4-a503-4093-88be-75d31b002dcf/resource […]"
+    "status": "ok",
+    "read_as": "parquet",
+    "same_columns": true,
+    "missing": [],
+    "extra": []
    }
   ],
-  "network_failures": {
-   "SSLError": 4
-  },
   "first_seen": "2026-10-03T14:06:00+00:00",
   "pass_history": [
    [
@@ -29974,24 +30205,28 @@
    [
     "2026-12-14",
     true
+   ],
+   [
+    "2026-12-21",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-12-14T20:31:29+00:00",
-  "seconds": 431.3,
-  "sha256": "d836c9f309164d717ebbe861d3eff3ccea9f890d38782ffa8b6dc50d131cbe75",
-  "bytes": 369278181,
+  "validated_at": "2026-12-21T11:45:28+00:00",
+  "seconds": 154.3,
+  "sha256": "f18af972d53dc4b494ebab70363496344e37d10bebab6f3652c58e5f755e0cbf",
+  "bytes": 369417274,
   "kind": "csv",
   "http": {
-   "etag": "\"1794720035.1380103-369278181-2426475343\"",
-   "last_modified": "Sun, 15 Nov 2026 05:20:35 GMT",
-   "content_length": 369278181,
+   "etag": "\"1797311727.7668214-369417274-2426475343\"",
+   "last_modified": "Tue, 15 Dec 2026 05:15:27 GMT",
+   "content_length": 369417274,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 1303447,
+   "rows": 1303999,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -30011,7 +30246,7 @@
     "undeclared": [],
     "spelling": {},
     "similar_names": {},
-    "cells_checked": 23462046,
+    "cells_checked": 23471982,
     "cells_with_errors": 0,
     "error_rate": 0.0,
     "errors_by_field": {},
@@ -30050,17 +30285,97 @@
  },
  "6fac5605-5df0-469d-be08-04ee22934f60": {
   "dataset": "samp",
-  "checked_at": "2026-12-14T20:22:06+00:00",
+  "checked_at": "2026-12-21T11:22:08+00:00",
   "schema_kind": "datastore",
   "schema_fingerprint": "1e89bb5bd9f3b8f3",
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/3e153db4-a503-4093-88be-75d31b002dcf/resource/6fac5605-5df0-469d-be08-04ee22934f60/download/samp-2025.csv",
-   "last_modified": "2026-11-15T05:22:37.853432",
-   "size": 389170564
+   "last_modified": "2026-12-15T05:19:04.373566",
+   "size": 389299362
   },
   "host": "dadosabertos.aneel.gov.br",
-  "status": "error",
-  "error": "ReadTimeoutError: HTTPSConnectionPool(host=…, port=443): Read timed out.",
+  "timing": {
+   "first_byte_s": 9.92,
+   "download_s": 79.24,
+   "network_s": 68.88
+  },
+  "distributions": [
+   {
+    "id": "a757e805-fe7b-4764-bb49-19caef3e5dfe",
+    "format": "parquet",
+    "name": "samp-2025.parquet",
+    "status": "ok",
+    "read_as": "parquet",
+    "same_columns": true,
+    "missing": [],
+    "extra": []
+   }
+  ],
+  "first_seen": "2026-10-03T14:08:14+00:00",
+  "pass_history": [
+   [
+    "2026-10-03",
+    true
+   ],
+   [
+    "2026-10-19",
+    true
+   ],
+   [
+    "2026-12-21",
+    true
+   ]
+  ],
+  "status": "ok",
+  "validated_at": "2026-12-21T11:22:08+00:00",
+  "seconds": 111.6,
+  "sha256": "0ede3764417a536948b1320626699a0f96b1bea5a9f70fcca8e0645e72fcc267",
+  "bytes": 389299362,
+  "kind": "csv",
+  "http": {
+   "etag": "\"1797311944.6803558-389299362-2101482121\"",
+   "last_modified": "Tue, 15 Dec 2026 05:19:04 GMT",
+   "content_length": 389299362,
+   "content_type": "text/csv",
+   "served_by": "dadosabertos.aneel.gov.br"
+  },
+  "summary": {
+   "tables": 1,
+   "rows": 1372664,
+   "ragged_rows": 0,
+   "decode_errors": 0,
+   "distinct_headers": 1,
+   "columns_without_name": 0,
+   "encodings": [
+    "cp1252"
+   ],
+   "delimiters": [
+    ";"
+   ],
+   "formats": [
+    "csv"
+   ],
+   "conformance": {
+    "declared_fields": 18,
+    "missing": [],
+    "undeclared": [],
+    "spelling": {},
+    "similar_names": {},
+    "cells_checked": 24707952,
+    "cells_with_errors": 0,
+    "error_rate": 0.0,
+    "errors_by_field": {},
+    "inferred_formats": {
+     "DatGeracaoConjuntoDados": {
+      "format": "%Y-%m-%d"
+     },
+     "DatCompetencia": {
+      "format": "%Y-%m-%d"
+     }
+    },
+    "pass": true
+   }
+  },
   "header": [
    "DatGeracaoConjuntoDados",
    "NumCNPJAgenteDistribuidora",
@@ -30081,86 +30396,36 @@
    "DatCompetencia",
    "VlrMercado"
   ],
-  "summary": {
-   "tables": 1,
-   "rows": 1372149,
-   "ragged_rows": 0,
-   "decode_errors": 0,
-   "distinct_headers": 1,
-   "columns_without_name": 0,
-   "encodings": [
-    "cp1252"
-   ],
-   "delimiters": [
-    ";"
-   ],
-   "formats": [
-    "csv"
-   ],
-   "conformance": {
-    "declared_fields": 18,
-    "missing": [],
-    "undeclared": [],
-    "spelling": {},
-    "similar_names": {},
-    "cells_checked": 24698682,
-    "cells_with_errors": 0,
-    "error_rate": 0.0,
-    "errors_by_field": {},
-    "inferred_formats": {
-     "DatGeracaoConjuntoDados": {
-      "format": "%Y-%m-%d"
-     },
-     "DatCompetencia": {
-      "format": "%Y-%m-%d"
-     }
-    },
-    "pass": true
-   }
-  },
-  "validated_at": "2026-10-19T09:29:55+00:00",
-  "sha256": "969a702143635a9c67f71bd3cc4f767a1f9dabe223a8ef68a1d13b21f790e9a7",
-  "pass_history": [
-   [
-    "2026-10-03",
-    true
-   ],
-   [
-    "2026-10-19",
-    true
-   ]
-  ],
-  "first_seen": "2026-10-03T14:08:14+00:00",
   "reason": "changed"
  },
  "56f1c242-5017-4cef-a365-0a96fffb0f2b": {
   "dataset": "samp",
-  "checked_at": "2026-12-14T20:32:08+00:00",
+  "checked_at": "2026-12-21T11:46:23+00:00",
   "schema_kind": "datastore",
   "schema_fingerprint": "1e89bb5bd9f3b8f3",
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/3e153db4-a503-4093-88be-75d31b002dcf/resource/56f1c242-5017-4cef-a365-0a96fffb0f2b/download/samp-2026.csv",
-   "last_modified": "2026-11-15T05:24:33.930601",
-   "size": 307341072
+   "last_modified": "2026-12-15T05:20:59.592883",
+   "size": 348933242
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.35,
-   "download_s": 39.31,
-   "network_s": 38.69
+   "first_byte_s": 3.18,
+   "download_s": 55.04,
+   "network_s": 51.48
   },
   "distributions": [
    {
     "id": "61dfadf0-518b-449e-bb62-fab89da3769b",
     "format": "parquet",
     "name": "samp-2026.parquet",
-    "status": "error",
-    "reason": "SSLError: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/3e153db4-a503-4093-88be-75d31b002dcf/resource […]"
+    "status": "ok",
+    "read_as": "parquet",
+    "same_columns": true,
+    "missing": [],
+    "extra": []
    }
   ],
-  "network_failures": {
-   "SSLError": 4
-  },
   "first_seen": "2026-10-03T14:08:14+00:00",
   "pass_history": [
    [
@@ -30174,24 +30439,28 @@
    [
     "2026-12-14",
     true
+   ],
+   [
+    "2026-12-21",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-12-14T20:32:08+00:00",
-  "seconds": 127.9,
-  "sha256": "d39d606828caba21208da86ac1a6d3d4a98b37c0cb2c562f122f29245b0adb8e",
-  "bytes": 307341072,
+  "validated_at": "2026-12-21T11:46:23+00:00",
+  "seconds": 85.9,
+  "sha256": "8684a6f9f30bed0e72033125f424517015479e8271786258066cc282c56c022d",
+  "bytes": 348933242,
   "kind": "csv",
   "http": {
-   "etag": "\"1794720274.2041326-307341072-1945309919\"",
-   "last_modified": "Sun, 15 Nov 2026 05:24:34 GMT",
-   "content_length": 307341072,
+   "etag": "\"1797312059.904986-348933242-1945309919\"",
+   "last_modified": "Tue, 15 Dec 2026 05:20:59 GMT",
+   "content_length": 348933242,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 1080501,
+   "rows": 1226639,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -30211,7 +30480,7 @@
     "undeclared": [],
     "spelling": {},
     "similar_names": {},
-    "cells_checked": 19449018,
+    "cells_checked": 22079502,
     "cells_with_errors": 0,
     "error_rate": 0.0,
     "errors_by_field": {},
@@ -30250,19 +30519,19 @@
  },
  "9f03a034-fb01-4daa-b6a6-e25a84d979ed": {
   "dataset": "samp-balanco",
-  "checked_at": "2026-12-14T20:25:55+00:00",
+  "checked_at": "2026-12-21T11:43:42+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/3193ebab-81b3-406e-be0e-f968a4a21689/resource/9f03a034-fb01-4daa-b6a6-e25a84d979ed/download/samp-balanco.csv",
-   "last_modified": "2026-11-15T05:04:50.684997",
-   "size": 284179117
+   "last_modified": "2026-12-15T05:00:55.718596",
+   "size": 140832225
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 2.58,
-   "download_s": 229.37,
-   "network_s": 226.55
+   "first_byte_s": 1.05,
+   "download_s": 37.39,
+   "network_s": 36.18
   },
   "distributions": [
    {
@@ -30279,21 +30548,21 @@
   "first_seen": "2026-10-03T14:08:14+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-12-14T20:25:55+00:00",
-  "seconds": 266.9,
-  "sha256": "8a73d161977c1185186b2961aefd5dd5575019f5beb53ffbe0687c15468767fd",
-  "bytes": 284179117,
+  "validated_at": "2026-12-21T11:43:42+00:00",
+  "seconds": 43.3,
+  "sha256": "002639cfa4a347b1318e0d0db95d4c0e2fe5bd12a57e193fcf1b922daa8da703",
+  "bytes": 140832225,
   "kind": "csv",
   "http": {
-   "etag": "\"1794719090.9574556-284179117-2109281041\"",
-   "last_modified": "Sun, 15 Nov 2026 05:04:50 GMT",
-   "content_length": 284179117,
+   "etag": "\"1797310855.8278239-140832225-2109281041\"",
+   "last_modified": "Tue, 15 Dec 2026 05:00:55 GMT",
+   "content_length": 140832225,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 1144822,
+   "rows": 564272,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -30326,38 +30595,38 @@
  },
  "87764789-84c3-4592-a845-cb2b317f6142": {
   "dataset": "scs-sistema-de-controle-de-subvencoes-e-programas-sociais",
-  "checked_at": "2026-12-14T20:40:14+00:00",
+  "checked_at": "2026-12-21T11:52:06+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/942de3e1-0b52-4e41-a6c1-eff9f3b7c7d6/resource/87764789-84c3-4592-a845-cb2b317f6142/download/sistema-controle-subvencoes-programas-sociais.csv",
-   "last_modified": "2026-11-20T04:06:14.767300",
-   "size": 37853531
+   "last_modified": "2026-12-20T04:01:41.736779",
+   "size": 18927035
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.44,
-   "download_s": 34.87,
-   "network_s": 34.4
+   "first_byte_s": 0.32,
+   "download_s": 2.14,
+   "network_s": 1.8
   },
   "first_seen": "2026-10-03T14:10:15+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-12-14T20:40:14+00:00",
-  "seconds": 35.3,
-  "sha256": "dee1da924cae7f5002b1d8ab1ba5fbaeb298f8b4595c8cb0b0921a4086f26fdd",
-  "bytes": 37853531,
+  "validated_at": "2026-12-21T11:52:06+00:00",
+  "seconds": 2.6,
+  "sha256": "5aba3bd719a646d62c3557935f07e287f6ec8d8fce143252e918796c8cb33bdc",
+  "bytes": 18927035,
   "kind": "csv",
   "http": {
-   "etag": "\"1795147574.85161-37853531-1673007533\"",
-   "last_modified": "Fri, 20 Nov 2026 04:06:14 GMT",
-   "content_length": 37853531,
+   "etag": "\"1797739301.7852745-18927035-1673007533\"",
+   "last_modified": "Sun, 20 Dec 2026 04:01:41 GMT",
+   "content_length": 18927035,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 150730,
+   "rows": 75365,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -30757,19 +31026,19 @@
  },
  "2f65a1b0-19b8-4360-8238-b34ab4693d55": {
   "dataset": "siga-sistema-de-informacoes-de-geracao-da-aneel",
-  "checked_at": "2026-12-14T21:36:02+00:00",
+  "checked_at": "2026-12-21T12:00:28+00:00",
   "schema_kind": "extracted",
   "schema_fingerprint": "fccf12870a78df20",
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/6d90b77c-c5f5-4d81-bdec-7bc619494bb9/resource/2f65a1b0-19b8-4360-8238-b34ab4693d55/download/siga-empreendimentos-geracao-diario.csv",
-   "last_modified": "2026-12-14T10:40:52.366702",
+   "last_modified": "2026-12-21T10:45:37.434415",
    "size": 7789542
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.22,
-   "download_s": 1.18,
-   "network_s": 0.95
+   "first_byte_s": 2.48,
+   "download_s": 6.37,
+   "network_s": 3.89
   },
   "distributions": [
    {
@@ -30812,17 +31081,21 @@
    [
     "2026-12-14",
     true
+   ],
+   [
+    "2026-12-21",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-12-14T21:36:02+00:00",
-  "seconds": 4.6,
-  "sha256": "c4ad42bbaeaa49180eb11fcc6775856b88b467120317009ed7ba42ee8b00913f",
+  "validated_at": "2026-12-21T12:00:28+00:00",
+  "seconds": 12.2,
+  "sha256": "ea535661bca05d4be6965739004157e31e3934d53c0e468c361c95ecc1404ac6",
   "bytes": 7789542,
   "kind": "csv",
   "http": {
-   "etag": "\"1797244852.4002833-7789542-1847136755\"",
-   "last_modified": "Mon, 14 Dec 2026 10:40:52 GMT",
+   "etag": "\"1797849937.5196342-7789542-1847136755\"",
+   "last_modified": "Mon, 21 Dec 2026 10:45:37 GMT",
    "content_length": 7789542,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
@@ -30911,38 +31184,38 @@
  },
  "eca732ac-4f08-401f-b1cf-f9eff88a9b20": {
   "dataset": "sigec-sistema-de-gestao-de-creditos",
-  "checked_at": "2026-12-14T21:36:03+00:00",
+  "checked_at": "2026-12-21T12:00:32+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/da3d8da5-bdc0-471a-b57e-09e49f557c9a/resource/eca732ac-4f08-401f-b1cf-f9eff88a9b20/download/sigec-multa-de-fiscalizacao.csv",
-   "last_modified": "2026-12-14T05:10:52.257882",
-   "size": 2444998
+   "last_modified": "2026-12-21T04:03:38.462819",
+   "size": 2236640
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.23,
-   "download_s": 0.55,
-   "network_s": 0.32
+   "first_byte_s": 1.88,
+   "download_s": 3.62,
+   "network_s": 1.74
   },
   "first_seen": "2026-10-03T14:12:38+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-12-14T21:36:03+00:00",
-  "seconds": 0.7,
-  "sha256": "d0573bef7b13f7a151efe0885d5e805e82d1c32046ca617d91e9cf8121b0884a",
-  "bytes": 2444998,
+  "validated_at": "2026-12-21T12:00:32+00:00",
+  "seconds": 3.9,
+  "sha256": "87248dea4453e6c17b40df03e5e2b88055363fb43b9d8988c33883b277383192",
+  "bytes": 2236640,
   "kind": "csv",
   "http": {
-   "etag": "\"1797225052.2889636-2444998-2322928502\"",
-   "last_modified": "Mon, 14 Dec 2026 05:10:52 GMT",
-   "content_length": 2444998,
+   "etag": "\"1797825818.500613-2236640-2322928502\"",
+   "last_modified": "Mon, 21 Dec 2026 04:03:38 GMT",
+   "content_length": 2236640,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 8181,
+   "rows": 7542,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -30982,19 +31255,19 @@
  },
  "0bf361e5-dc58-4380-95f0-b61a55ec3423": {
   "dataset": "sigec-sistema-de-gestao-de-creditos",
-  "checked_at": "2026-12-14T21:36:21+00:00",
+  "checked_at": "2026-12-21T12:01:07+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/da3d8da5-bdc0-471a-b57e-09e49f557c9a/resource/0bf361e5-dc58-4380-95f0-b61a55ec3423/download/sigec-taxa-de-fiscalizacao.csv",
-   "last_modified": "2026-12-14T04:27:56.520700",
-   "size": 140441743
+   "last_modified": "2026-12-21T06:49:41.009259",
+   "size": 126753777
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.34,
-   "download_s": 18.24,
-   "network_s": 17.79
+   "first_byte_s": 3.7,
+   "download_s": 34.63,
+   "network_s": 30.79
   },
   "distributions": [
    {
@@ -31008,24 +31281,27 @@
     "extra": []
    }
   ],
+  "network_failures": {
+   "HTTP 502": 1
+  },
   "first_seen": "2026-10-03T14:12:57+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-12-14T21:36:21+00:00",
-  "seconds": 27.4,
-  "sha256": "b8dec9f3c33451cb7f71cb09d85d550d6536881ae17a044654c147d02af6c16a",
-  "bytes": 140441743,
+  "validated_at": "2026-12-21T12:01:07+00:00",
+  "seconds": 58.1,
+  "sha256": "e052672062ecdf43ba35052ff1a98ddf82316306399cde08267a5a9ce94d4fb2",
+  "bytes": 126753777,
   "kind": "csv",
   "http": {
-   "etag": "\"1797222476.6556907-140441743-2000753233\"",
-   "last_modified": "Mon, 14 Dec 2026 04:27:56 GMT",
-   "content_length": 140441743,
+   "etag": "\"1797835781.1180315-126753777-2000753233\"",
+   "last_modified": "Mon, 21 Dec 2026 06:49:41 GMT",
+   "content_length": 126753777,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 514033,
+   "rows": 464065,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -31065,38 +31341,41 @@
  },
  "a1366325-1071-4eeb-94bd-27915747b177": {
   "dataset": "sistema-de-gestao-da-transmissao-siget",
-  "checked_at": "2026-12-14T21:47:33+00:00",
+  "checked_at": "2026-12-21T12:23:23+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/a1366325-1071-4eeb-94bd-27915747b177/download/siget-contrato-empreendimento-obra-modulo.csv",
-   "last_modified": "2026-12-14T05:57:52.576661",
-   "size": 18152396
+   "last_modified": "2026-12-21T06:52:54.484707",
+   "size": 8110114
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.8,
-   "download_s": 3.63,
-   "network_s": 2.81
+   "first_byte_s": 36.79,
+   "download_s": 73.25,
+   "network_s": 36.45
+  },
+  "network_failures": {
+   "HTTP 502": 2
   },
   "first_seen": "2026-10-03T14:13:37+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-12-14T21:47:33+00:00",
-  "seconds": 4.4,
-  "sha256": "ddf5d0ec60dfa6dae75c1a44e7fcf8e02d7b3c5db1b9c03e997ed3eaf8c2e564",
-  "bytes": 18152396,
+  "validated_at": "2026-12-21T12:23:23+00:00",
+  "seconds": 73.8,
+  "sha256": "eae61deaa4ec78b3be0751d127512ef208e5db088f5ad9974aa01a8a0f262e5b",
+  "bytes": 8110114,
   "kind": "csv",
   "http": {
-   "etag": "\"1797227872.650929-18152396-1761939912\"",
-   "last_modified": "Mon, 14 Dec 2026 05:57:52 GMT",
-   "content_length": 18152396,
+   "etag": "\"1797835974.5280325-8110114-1761939912\"",
+   "last_modified": "Mon, 21 Dec 2026 06:52:54 GMT",
+   "content_length": 8110114,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 22619,
+   "rows": 10517,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -31149,19 +31428,19 @@
  },
  "caec5e88-c904-45e5-bde4-d7e96ef139b6": {
   "dataset": "sistema-de-gestao-da-transmissao-siget",
-  "checked_at": "2026-12-14T21:38:45+00:00",
+  "checked_at": "2026-12-21T12:04:06+00:00",
   "schema_kind": "datastore",
   "schema_fingerprint": "bb53ccb2a42cb9eb",
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/caec5e88-c904-45e5-bde4-d7e96ef139b6/download/siget-contrato-moduloequipamento-subestacao.csv",
-   "last_modified": "2026-12-14T05:58:53.370949",
-   "size": 931476
+   "last_modified": "2026-12-21T06:52:57.635453",
+   "size": 500933
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.92,
-   "download_s": 1.24,
-   "network_s": 0.32
+   "first_byte_s": 7.33,
+   "download_s": 12.27,
+   "network_s": 4.94
   },
   "first_seen": "2026-10-03T14:15:04+00:00",
   "pass_history": [
@@ -31192,24 +31471,28 @@
    [
     "2026-12-14",
     true
+   ],
+   [
+    "2026-12-21",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-12-14T21:38:45+00:00",
-  "seconds": 1.4,
-  "sha256": "5048b39debbee1e5c81cd15db0fd445d84f0ad85a1e6618be392cc78ed263430",
-  "bytes": 931476,
+  "validated_at": "2026-12-21T12:04:06+00:00",
+  "seconds": 12.7,
+  "sha256": "93da617928a83b6ee6c2315b32bfda3261e076019fcbf55b0fa33dda8216470c",
+  "bytes": 500933,
   "kind": "csv",
   "http": {
-   "etag": "\"1797227933.4086525-931476-2358645597\"",
-   "last_modified": "Mon, 14 Dec 2026 05:58:53 GMT",
-   "content_length": 931476,
+   "etag": "\"1797835977.699967-500933-2358645597\"",
+   "last_modified": "Mon, 21 Dec 2026 06:52:57 GMT",
+   "content_length": 500933,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 4327,
+   "rows": 2336,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -31229,7 +31512,7 @@
     "undeclared": [],
     "spelling": {},
     "similar_names": {},
-    "cells_checked": 90867,
+    "cells_checked": 49056,
     "cells_with_errors": 0,
     "error_rate": 0.0,
     "errors_by_field": {},
@@ -31268,19 +31551,19 @@
  },
  "4343dcda-284a-4ede-b3b9-e809ea18385c": {
   "dataset": "sistema-de-gestao-da-transmissao-siget",
-  "checked_at": "2026-12-14T21:38:45+00:00",
+  "checked_at": "2026-12-21T12:04:12+00:00",
   "schema_kind": "datastore",
   "schema_fingerprint": "fea4d6a8aba90d6d",
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/4343dcda-284a-4ede-b3b9-e809ea18385c/download/siget-contrato-modulogeral-subestacao-tipoarranjo.csv",
-   "last_modified": "2026-12-14T05:58:52.135840",
-   "size": 86982
+   "last_modified": "2026-12-21T06:52:53.700399",
+   "size": 86819
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.29,
-   "download_s": 0.29,
-   "network_s": 0.0
+   "first_byte_s": 6.78,
+   "download_s": 6.91,
+   "network_s": 0.13
   },
   "first_seen": "2026-10-03T14:15:11+00:00",
   "pass_history": [
@@ -31311,24 +31594,28 @@
    [
     "2026-12-14",
     true
+   ],
+   [
+    "2026-12-21",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-12-14T21:38:45+00:00",
-  "seconds": 0.4,
-  "sha256": "0b0d2ad1d09c3c71915075f16f71cdce7b63b10489f91f66a04834c976aa5106",
-  "bytes": 86982,
+  "validated_at": "2026-12-21T12:04:12+00:00",
+  "seconds": 7.1,
+  "sha256": "0d2ff5fbf3f534c5ab6015c0ad864be619f2918bbd819b29f80b39eab102010d",
+  "bytes": 86819,
   "kind": "csv",
   "http": {
-   "etag": "\"1797227932.1756785-86982-2200965913\"",
-   "last_modified": "Mon, 14 Dec 2026 05:58:52 GMT",
-   "content_length": 86982,
+   "etag": "\"1797835973.7640483-86819-2200965913\"",
+   "last_modified": "Mon, 21 Dec 2026 06:52:53 GMT",
+   "content_length": 86819,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 540,
+   "rows": 539,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -31348,7 +31635,7 @@
     "undeclared": [],
     "spelling": {},
     "similar_names": {},
-    "cells_checked": 8640,
+    "cells_checked": 8624,
     "cells_with_errors": 0,
     "error_rate": 0.0,
     "errors_by_field": {},
@@ -31382,19 +31669,19 @@
  },
  "89caca18-e9a8-484c-8772-c67b456d801a": {
   "dataset": "sistema-de-gestao-da-transmissao-siget",
-  "checked_at": "2026-12-14T21:38:46+00:00",
+  "checked_at": "2026-12-21T12:04:19+00:00",
   "schema_kind": "datastore",
   "schema_fingerprint": "c5c5ccaa63247282",
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/89caca18-e9a8-484c-8772-c67b456d801a/download/siget-contrato-modulolinhatransmissao-subestacaoorigem-subestacaodestino.csv",
-   "last_modified": "2026-12-14T05:57:54.167313",
-   "size": 469661
+   "last_modified": "2026-12-21T06:52:55.992736",
+   "size": 317541
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.35,
-   "download_s": 0.51,
-   "network_s": 0.16
+   "first_byte_s": 5.7,
+   "download_s": 6.09,
+   "network_s": 0.39
   },
   "first_seen": "2026-10-03T14:15:13+00:00",
   "pass_history": [
@@ -31425,26 +31712,30 @@
    [
     "2026-12-14",
     true
+   ],
+   [
+    "2026-12-21",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-12-14T21:38:46+00:00",
-  "seconds": 1.0,
-  "sha256": "5a5492cd58737bf5ea2b9c9f1a304a48f8d94c2f8a6c63cd04f94510407bfaca",
-  "bytes": 469661,
+  "validated_at": "2026-12-21T12:04:19+00:00",
+  "seconds": 6.4,
+  "sha256": "e1febb9bebc2558d3fbcbb9e79607649ac989e6ee2c5a010229e68ffb399cf49",
+  "bytes": 317541,
   "kind": "csv",
   "http": {
-   "etag": "\"1797227874.2068963-469661-2132218521\"",
-   "last_modified": "Mon, 14 Dec 2026 05:57:54 GMT",
-   "content_length": 469661,
+   "etag": "\"1797835976.0320015-317541-2132218521\"",
+   "last_modified": "Mon, 21 Dec 2026 06:52:56 GMT",
+   "content_length": 317541,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 1743,
+   "rows": 1177,
    "ragged_rows": 0,
-   "decode_errors": 48,
+   "decode_errors": 27,
    "distinct_headers": 1,
    "columns_without_name": 0,
    "encodings": [
@@ -31462,7 +31753,7 @@
     "undeclared": [],
     "spelling": {},
     "similar_names": {},
-    "cells_checked": 50547,
+    "cells_checked": 34133,
     "cells_with_errors": 0,
     "error_rate": 0.0,
     "errors_by_field": {},
@@ -31509,19 +31800,19 @@
  },
  "7c4e7f67-b674-4223-89c5-83c95cea1450": {
   "dataset": "sistema-de-gestao-da-transmissao-siget",
-  "checked_at": "2026-12-14T21:38:47+00:00",
+  "checked_at": "2026-12-21T12:04:25+00:00",
   "schema_kind": "datastore",
   "schema_fingerprint": "c4039c7befcd3398",
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/7c4e7f67-b674-4223-89c5-83c95cea1450/download/siget-contrato-modulomanobra-subestacao-tipoarranjo.csv",
-   "last_modified": "2026-12-14T05:58:52.789018",
-   "size": 2267399
+   "last_modified": "2026-12-21T06:52:56.908361",
+   "size": 1442297
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.29,
-   "download_s": 0.92,
-   "network_s": 0.62
+   "first_byte_s": 5.99,
+   "download_s": 6.64,
+   "network_s": 0.65
   },
   "first_seen": "2026-10-03T14:15:14+00:00",
   "pass_history": [
@@ -31552,24 +31843,28 @@
    [
     "2026-12-14",
     true
+   ],
+   [
+    "2026-12-21",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-12-14T21:38:47+00:00",
-  "seconds": 1.2,
-  "sha256": "ea1f28559b617eee6e602a87ba6b9125681f841158d6efa50125b0b4a93b479a",
-  "bytes": 2267399,
+  "validated_at": "2026-12-21T12:04:25+00:00",
+  "seconds": 7.1,
+  "sha256": "97eef84b5ef85074f8dc73fec18977c1d04e0e2c0277a631d994926781c0bc64",
+  "bytes": 1442297,
   "kind": "csv",
   "http": {
-   "etag": "\"1797227932.8386645-2267399-1948848697\"",
-   "last_modified": "Mon, 14 Dec 2026 05:58:52 GMT",
-   "content_length": 2267399,
+   "etag": "\"1797835976.970982-1442297-1948848697\"",
+   "last_modified": "Mon, 21 Dec 2026 06:52:56 GMT",
+   "content_length": 1442297,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 9986,
+   "rows": 6342,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -31589,7 +31884,7 @@
     "undeclared": [],
     "spelling": {},
     "similar_names": {},
-    "cells_checked": 199720,
+    "cells_checked": 126840,
     "cells_with_errors": 0,
     "error_rate": 0.0,
     "errors_by_field": {},
@@ -31627,19 +31922,19 @@
  },
  "59ab6779-505e-4aa9-8641-3e07aca25699": {
   "dataset": "sistema-de-gestao-da-transmissao-siget",
-  "checked_at": "2026-12-14T21:38:48+00:00",
+  "checked_at": "2026-12-21T12:04:35+00:00",
   "schema_kind": "datastore",
   "schema_fingerprint": "b1207bb46c5afe16",
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/59ab6779-505e-4aa9-8641-3e07aca25699/download/siget-resolucao-contrato-agente.csv",
-   "last_modified": "2026-12-14T05:49:53.408649",
-   "size": 1779309
+   "last_modified": "2026-12-21T06:21:39.303644",
+   "size": 1832433
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.32,
-   "download_s": 0.9,
-   "network_s": 0.58
+   "first_byte_s": 8.8,
+   "download_s": 9.58,
+   "network_s": 0.77
   },
   "first_seen": "2026-10-03T14:15:15+00:00",
   "pass_history": [
@@ -31670,24 +31965,28 @@
    [
     "2026-12-14",
     true
+   ],
+   [
+    "2026-12-21",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-12-14T21:38:48+00:00",
-  "seconds": 1.3,
-  "sha256": "bb64d36232e89d0db8e77c6897a6109e391a1ce70b54d5be17e9dc386ff29445",
-  "bytes": 1779309,
+  "validated_at": "2026-12-21T12:04:35+00:00",
+  "seconds": 10.2,
+  "sha256": "2963c108f5a8d129afb91673ee5d247602d5aabd4c3a67207242427cd548fef6",
+  "bytes": 1832433,
   "kind": "csv",
   "http": {
-   "etag": "\"1797227393.4479966-1779309-1917391416\"",
-   "last_modified": "Mon, 14 Dec 2026 05:49:53 GMT",
-   "content_length": 1779309,
+   "etag": "\"1797834099.3730247-1832433-1917391416\"",
+   "last_modified": "Mon, 21 Dec 2026 06:21:39 GMT",
+   "content_length": 1832433,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 2155,
+   "rows": 2219,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -31707,7 +32006,7 @@
     "undeclared": [],
     "spelling": {},
     "similar_names": {},
-    "cells_checked": 51720,
+    "cells_checked": 53256,
     "cells_with_errors": 0,
     "error_rate": 0.0,
     "errors_by_field": {},
@@ -31773,38 +32072,38 @@
  },
  "60e111c3-6ee1-412e-abe3-bc15af897537": {
   "dataset": "sistema-de-gestao-da-transmissao-siget",
-  "checked_at": "2026-12-14T21:38:49+00:00",
+  "checked_at": "2026-12-21T12:04:45+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/60e111c3-6ee1-412e-abe3-bc15af897537/download/siget-contrato-agente.csv",
-   "last_modified": "2026-12-14T05:57:53.439402",
-   "size": 86654
+   "last_modified": "2026-12-21T06:52:55.165353",
+   "size": 90875
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.3,
-   "download_s": 1.03,
-   "network_s": 0.72
+   "first_byte_s": 10.37,
+   "download_s": 10.5,
+   "network_s": 0.13
   },
   "first_seen": "2026-10-03T14:15:16+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-12-14T21:38:49+00:00",
-  "seconds": 1.1,
-  "sha256": "d631b9364dba71171937002c9a72a1f8819fd5dfbf82f8693b3f5c76d4c52ee3",
-  "bytes": 86654,
+  "validated_at": "2026-12-21T12:04:45+00:00",
+  "seconds": 10.7,
+  "sha256": "e201477ecba156eda9a019cd9ae2e89593664d1804e5a16338ce090cc67e7e38",
+  "bytes": 90875,
   "kind": "csv",
   "http": {
-   "etag": "\"1797227873.4879115-86654-2029851307\"",
-   "last_modified": "Mon, 14 Dec 2026 05:57:53 GMT",
-   "content_length": 86654,
+   "etag": "\"1797835975.2110186-90875-2029851307\"",
+   "last_modified": "Mon, 21 Dec 2026 06:52:55 GMT",
+   "content_length": 90875,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 413,
+   "rows": 452,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -31839,38 +32138,38 @@
  },
  "1c345514-893d-44a1-8e7e-a9362137c356": {
   "dataset": "sistema-de-gestao-da-transmissao-siget",
-  "checked_at": "2026-12-14T21:38:57+00:00",
+  "checked_at": "2026-12-21T12:04:54+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/1c345514-893d-44a1-8e7e-a9362137c356/download/siget-resolucao-empreendimento-obra-modulo.csv",
-   "last_modified": "2026-12-14T05:49:54.847433",
-   "size": 9126822
+   "last_modified": "2026-12-21T06:25:49.040180",
+   "size": 9124936
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.3,
-   "download_s": 7.94,
-   "network_s": 7.63
+   "first_byte_s": 6.91,
+   "download_s": 8.22,
+   "network_s": 1.29
   },
   "first_seen": "2026-10-03T14:15:17+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-12-14T21:38:57+00:00",
-  "seconds": 8.3,
-  "sha256": "8cd6e992dcebc4a9f4ad181867c9e85e79da17c0f3493f9ce08f41300631a99f",
-  "bytes": 9126822,
+  "validated_at": "2026-12-21T12:04:54+00:00",
+  "seconds": 8.8,
+  "sha256": "475e4cf3f18c5056456a9509c96552f34e89f12b9f7e16e450044539c8b4b8b7",
+  "bytes": 9124936,
   "kind": "csv",
   "http": {
-   "etag": "\"1797227394.9169657-9126822-1766986188\"",
-   "last_modified": "Mon, 14 Dec 2026 05:49:54 GMT",
-   "content_length": 9126822,
+   "etag": "\"1797834349.0858612-9124936-1766986188\"",
+   "last_modified": "Mon, 21 Dec 2026 06:25:49 GMT",
+   "content_length": 9124936,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 10960,
+   "rows": 10950,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -31923,38 +32222,38 @@
  },
  "1d342bc9-4cbd-4c07-9cd4-02f6927175b9": {
   "dataset": "sistema-de-gestao-da-transmissao-siget",
-  "checked_at": "2026-12-14T21:38:57+00:00",
+  "checked_at": "2026-12-21T12:05:05+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/1d342bc9-4cbd-4c07-9cd4-02f6927175b9/download/siget-resolucao-moduloequipamento-subestacao.csv",
-   "last_modified": "2026-12-14T05:49:53.994308",
-   "size": 328519
+   "last_modified": "2026-12-21T06:25:47.515027",
+   "size": 327385
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.36,
-   "download_s": 0.51,
-   "network_s": 0.15
+   "first_byte_s": 10.62,
+   "download_s": 11.01,
+   "network_s": 0.39
   },
   "first_seen": "2026-10-03T14:15:32+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-12-14T21:38:57+00:00",
-  "seconds": 0.6,
-  "sha256": "fd2c4d61b30aa4c34f46eed0653dd3b66c0bd7a8e2681ad01b4046f2307c7e68",
-  "bytes": 328519,
+  "validated_at": "2026-12-21T12:05:05+00:00",
+  "seconds": 11.3,
+  "sha256": "79cf655fa78679c38f7b74a188406de3f5af55b26adc935c9093e05f0b829598",
+  "bytes": 327385,
   "kind": "csv",
   "http": {
-   "etag": "\"1797227394.0559838-328519-2101351049\"",
-   "last_modified": "Mon, 14 Dec 2026 05:49:54 GMT",
-   "content_length": 328519,
+   "etag": "\"1797834347.5848923-327385-2101351049\"",
+   "last_modified": "Mon, 21 Dec 2026 06:25:47 GMT",
+   "content_length": 327385,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 2039,
+   "rows": 2031,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -31992,38 +32291,38 @@
  },
  "1effe1be-c6ff-4ffb-93b6-ed74228edea1": {
   "dataset": "sistema-de-gestao-da-transmissao-siget",
-  "checked_at": "2026-12-14T21:38:58+00:00",
+  "checked_at": "2026-12-21T12:05:11+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/1effe1be-c6ff-4ffb-93b6-ed74228edea1/download/siget-resolucao-modulogeral-subestacao-tipoarranjo.csv",
-   "last_modified": "2026-12-14T05:50:53.411360",
-   "size": 61863
+   "last_modified": "2026-12-21T06:25:48.189999",
+   "size": 61683
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.31,
-   "download_s": 0.31,
-   "network_s": 0.0
+   "first_byte_s": 6.32,
+   "download_s": 6.45,
+   "network_s": 0.13
   },
   "first_seen": "2026-10-03T14:15:33+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-12-14T21:38:58+00:00",
-  "seconds": 0.4,
-  "sha256": "81f3a8cc5579ad02c02a10c2335cbc03cb20a1a8b33ebdb960b05c4eed09624a",
-  "bytes": 61863,
+  "validated_at": "2026-12-21T12:05:11+00:00",
+  "seconds": 6.6,
+  "sha256": "237bcc969cc0bcc48eec4594dd7996db0541e8082a0c60b6edea6cde42e4fb5c",
+  "bytes": 61683,
   "kind": "csv",
   "http": {
-   "etag": "\"1797227453.4747355-61863-2598966288\"",
-   "last_modified": "Mon, 14 Dec 2026 05:50:53 GMT",
-   "content_length": 61863,
+   "etag": "\"1797834348.2368786-61683-2598966288\"",
+   "last_modified": "Mon, 21 Dec 2026 06:25:48 GMT",
+   "content_length": 61683,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 534,
+   "rows": 533,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -32056,38 +32355,38 @@
  },
  "e5c1141e-c08c-46a5-bb55-68d66152033a": {
   "dataset": "sistema-de-gestao-da-transmissao-siget",
-  "checked_at": "2026-12-14T21:38:58+00:00",
+  "checked_at": "2026-12-21T12:05:16+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/e5c1141e-c08c-46a5-bb55-68d66152033a/download/siget-resolucao-modulolinhatransmissao-subestacaoorigem-subestacaodestino.csv",
-   "last_modified": "2026-12-14T05:49:52.736935",
-   "size": 128723
+   "last_modified": "2026-12-21T06:25:45.597145",
+   "size": 133669
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.63,
-   "download_s": 0.79,
-   "network_s": 0.16
+   "first_byte_s": 4.23,
+   "download_s": 4.49,
+   "network_s": 0.26
   },
   "first_seen": "2026-10-03T14:15:34+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-12-14T21:38:58+00:00",
-  "seconds": 0.9,
-  "sha256": "026f7daf5490a88e2515b5c0704f0c092507d07890214ce3b22faa51c15ecb1e",
-  "bytes": 128723,
+  "validated_at": "2026-12-21T12:05:16+00:00",
+  "seconds": 4.7,
+  "sha256": "22af3cab28aae9fe3f1e105fad004dba34b70a3427aabf7335fe6cb89f34e168",
+  "bytes": 133669,
   "kind": "csv",
   "http": {
-   "etag": "\"1797227392.7890105-128723-2034635336\"",
-   "last_modified": "Mon, 14 Dec 2026 05:49:52 GMT",
-   "content_length": 128723,
+   "etag": "\"1797834345.6559322-133669-2034635336\"",
+   "last_modified": "Mon, 21 Dec 2026 06:25:45 GMT",
+   "content_length": 133669,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 594,
+   "rows": 617,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -32127,38 +32426,38 @@
  },
  "4a6c2449-c073-4a4a-b639-4e5359a102bf": {
   "dataset": "sistema-de-gestao-da-transmissao-siget",
-  "checked_at": "2026-12-14T21:38:59+00:00",
+  "checked_at": "2026-12-21T12:05:22+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/4a6c2449-c073-4a4a-b639-4e5359a102bf/download/siget-resolucao-modulomanobra-subestacao-tipoarranjo.csv",
-   "last_modified": "2026-12-14T05:50:52.133693",
-   "size": 601935
+   "last_modified": "2026-12-21T06:25:46.727107",
+   "size": 599984
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.44,
-   "download_s": 0.6,
-   "network_s": 0.16
+   "first_byte_s": 6.07,
+   "download_s": 6.59,
+   "network_s": 0.52
   },
   "first_seen": "2026-10-03T14:15:38+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-12-14T21:38:59+00:00",
-  "seconds": 0.7,
-  "sha256": "8c9daad79ce8067b51016f52dd15d7cc6c53851e080124ad118ec9404b85077c",
-  "bytes": 601935,
+  "validated_at": "2026-12-21T12:05:22+00:00",
+  "seconds": 6.8,
+  "sha256": "cc13ede62284d452acaffbfac88400a08b88cc8a3350b92dd83bcc31dea132aa",
+  "bytes": 599984,
   "kind": "csv",
   "http": {
-   "etag": "\"1797227452.1847627-601935-1907102285\"",
-   "last_modified": "Mon, 14 Dec 2026 05:50:52 GMT",
-   "content_length": 601935,
+   "etag": "\"1797834346.8099082-599984-1907102285\"",
+   "last_modified": "Mon, 21 Dec 2026 06:25:46 GMT",
+   "content_length": 599984,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 3784,
+   "rows": 3770,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -32195,38 +32494,38 @@
  },
  "5e4e4916-fd70-44c7-a0eb-92bfb4efad6b": {
   "dataset": "sistema-de-gestao-da-transmissao-siget",
-  "checked_at": "2026-12-14T21:47:05+00:00",
+  "checked_at": "2026-12-21T12:21:23+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/5e4e4916-fd70-44c7-a0eb-92bfb4efad6b/download/siget-lista-modulos-previa-reajuste-rap.csv",
-   "last_modified": "2026-12-14T10:59:53.388279",
-   "size": 32209409
+   "last_modified": "2026-12-20T11:00:13.993162",
+   "size": 27975461
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.48,
-   "download_s": 5.17,
-   "network_s": 4.66
+   "first_byte_s": 2.76,
+   "download_s": 8.16,
+   "network_s": 5.37
   },
   "first_seen": "2026-10-03T14:15:39+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-12-14T21:47:05+00:00",
-  "seconds": 5.9,
-  "sha256": "2825308011f93521021cf51252142e47db93f70075ed929a5536b43d85263ff8",
-  "bytes": 32209409,
+  "validated_at": "2026-12-21T12:21:23+00:00",
+  "seconds": 9.9,
+  "sha256": "b7c189d4d2142f22e77dcbfa2cf30c79b0f6fbf39e17c4fb85e863f6790ee879",
+  "bytes": 27975461,
   "kind": "csv",
   "http": {
-   "etag": "\"1797245993.4565496-32209409-2121798521\"",
-   "last_modified": "Mon, 14 Dec 2026 10:59:53 GMT",
-   "content_length": 32209409,
+   "etag": "\"1797764414.0667672-27975461-2121798521\"",
+   "last_modified": "Sun, 20 Dec 2026 11:00:14 GMT",
+   "content_length": 27975461,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 56864,
+   "rows": 48538,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -32284,38 +32583,38 @@
  },
  "ce4a2151-9348-42cd-afa7-ff1144387d08": {
   "dataset": "sistema-de-gestao-da-transmissao-siget",
-  "checked_at": "2026-12-14T21:47:08+00:00",
+  "checked_at": "2026-12-21T12:21:26+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/ce4a2151-9348-42cd-afa7-ff1144387d08/download/siget-novas-instalacoes-operacao-comercial.csv",
-   "last_modified": "2026-12-14T10:59:51.616643",
-   "size": 203256
+   "last_modified": "2026-12-20T10:53:24.749212",
+   "size": 160195
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.8,
-   "download_s": 2.43,
-   "network_s": 1.63
+   "first_byte_s": 3.08,
+   "download_s": 3.35,
+   "network_s": 0.26
   },
   "first_seen": "2026-10-03T14:15:41+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-12-14T21:47:08+00:00",
-  "seconds": 2.7,
-  "sha256": "6ed068657f475e811aa7d6b6a2b3d3592c659282ff1293c5a5f61d3b2dcb44cd",
-  "bytes": 203256,
+  "validated_at": "2026-12-21T12:21:26+00:00",
+  "seconds": 3.9,
+  "sha256": "c05eb3ad519277810e0bd64302b4405536fd6c879bcb263d29d2f473ac169f41",
+  "bytes": 160195,
   "kind": "csv",
   "http": {
-   "etag": "\"1797245991.6735823-203256-2051871364\"",
-   "last_modified": "Mon, 14 Dec 2026 10:59:51 GMT",
-   "content_length": 203256,
+   "etag": "\"1797764004.8632503-160195-2051871364\"",
+   "last_modified": "Sun, 20 Dec 2026 10:53:24 GMT",
+   "content_length": 160195,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 595,
+   "rows": 455,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -32358,38 +32657,38 @@
  },
  "f6e911b4-1db8-434a-88aa-6580681773b8": {
   "dataset": "sistema-de-gestao-da-transmissao-siget",
-  "checked_at": "2026-12-14T21:47:08+00:00",
+  "checked_at": "2026-12-21T12:21:30+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/f6e911b4-1db8-434a-88aa-6580681773b8/download/siget-obras-concluidas-sem-termo-liberacao-identificado.csv",
-   "last_modified": "2026-12-14T10:59:57.329076",
-   "size": 17509
+   "last_modified": "2026-12-20T10:53:29.242958",
+   "size": 26499
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.31,
-   "download_s": 0.31,
+   "first_byte_s": 3.5,
+   "download_s": 3.5,
    "network_s": 0.0
   },
   "first_seen": "2026-10-03T14:15:41+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-12-14T21:47:08+00:00",
-  "seconds": 0.3,
-  "sha256": "dc42f4ad325b933d706512b3607369ff8ed0e619e3c2579134aae495ad7a0729",
-  "bytes": 17509,
+  "validated_at": "2026-12-21T12:21:30+00:00",
+  "seconds": 3.5,
+  "sha256": "79852d1a88faa5c9bafdaaccd8b400b6d04ebd8d5c2d668dc93d3e92724bd86b",
+  "bytes": 26499,
   "kind": "csv",
   "http": {
-   "etag": "\"1797245997.3744776-17509-2018841138\"",
-   "last_modified": "Mon, 14 Dec 2026 10:59:57 GMT",
-   "content_length": 17509,
+   "etag": "\"1797764009.3271577-26499-2018841138\"",
+   "last_modified": "Sun, 20 Dec 2026 10:53:29 GMT",
+   "content_length": 26499,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 41,
+   "rows": 69,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -32424,38 +32723,38 @@
  },
  "d381c304-8483-4974-8055-2dc08c740ddb": {
   "dataset": "sistema-de-gestao-da-transmissao-siget",
-  "checked_at": "2026-12-14T21:47:09+00:00",
+  "checked_at": "2026-12-21T12:21:33+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/d381c304-8483-4974-8055-2dc08c740ddb/download/siget-termo-liberacao-reajuste-rap-em-processamento.csv",
-   "last_modified": "2026-12-14T10:58:51.308570",
-   "size": 215924
+   "last_modified": "2026-12-20T10:53:27.543578",
+   "size": 163387
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.31,
-   "download_s": 0.48,
-   "network_s": 0.17
+   "first_byte_s": 3.34,
+   "download_s": 3.6,
+   "network_s": 0.26
   },
   "first_seen": "2026-10-03T14:15:41+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-12-14T21:47:09+00:00",
-  "seconds": 0.7,
-  "sha256": "76ec3d99a06f2fa0fbf1c5d5ce7183669ca5807d2f13efed098990fba02173d9",
-  "bytes": 215924,
+  "validated_at": "2026-12-21T12:21:33+00:00",
+  "seconds": 4.0,
+  "sha256": "afca9e893edcc4332c6426a8f683ef5b6f9fc2f1b9b92c4b5555edad8dfbbe92",
+  "bytes": 163387,
   "kind": "csv",
   "http": {
-   "etag": "\"1797245931.379679-215924-1706562042\"",
-   "last_modified": "Mon, 14 Dec 2026 10:58:51 GMT",
-   "content_length": 215924,
+   "etag": "\"1797764007.6131933-163387-1706562042\"",
+   "last_modified": "Sun, 20 Dec 2026 10:53:27 GMT",
+   "content_length": 163387,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 652,
+   "rows": 492,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -32489,38 +32788,38 @@
  },
  "d7ba6cc7-b5dc-4acd-b38a-e9968cc0a649": {
   "dataset": "sistema-de-gestao-da-transmissao-siget",
-  "checked_at": "2026-12-14T21:47:11+00:00",
+  "checked_at": "2026-12-21T12:21:37+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/d7ba6cc7-b5dc-4acd-b38a-e9968cc0a649/download/siget-termo-liberacao-reajuste-rap-processado.csv",
-   "last_modified": "2026-12-14T10:58:52.054821",
-   "size": 5248534
+   "last_modified": "2026-12-20T10:53:31.027820",
+   "size": 4737875
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.27,
-   "download_s": 1.67,
-   "network_s": 1.39
+   "first_byte_s": 2.03,
+   "download_s": 3.72,
+   "network_s": 1.68
   },
   "first_seen": "2026-10-03T14:15:42+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-12-14T21:47:11+00:00",
-  "seconds": 2.0,
-  "sha256": "e52502d2b985f6ea71caf2256159ee4db9809e20af1ebac5118c48f4fb927d8f",
-  "bytes": 5248534,
+  "validated_at": "2026-12-21T12:21:37+00:00",
+  "seconds": 4.1,
+  "sha256": "7eca943510ccbfc5de21d88c495f53eaf891592d95452cbfdd24cbd79fa6bdd9",
+  "bytes": 4737875,
   "kind": "csv",
   "http": {
-   "etag": "\"1797245932.1186655-5248534-2516915118\"",
-   "last_modified": "Mon, 14 Dec 2026 10:58:52 GMT",
-   "content_length": 5248534,
+   "etag": "\"1797764011.095121-4737875-2516915118\"",
+   "last_modified": "Sun, 20 Dec 2026 10:53:31 GMT",
+   "content_length": 4737875,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 16538,
+   "rows": 14901,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -32801,7 +33100,7 @@
  },
  "e6cb4eb6-3ddb-4fc7-8780-29645f9b35cf": {
   "dataset": "tarifa-social-de-energia-eletrica-beneficiarios",
-  "checked_at": "2026-12-14T22:15:44+00:00",
+  "checked_at": "2026-12-21T13:06:47+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
@@ -32816,19 +33115,19 @@
  },
  "fcf2906c-7c32-4b9b-a637-054e7a5234f4": {
   "dataset": "tarifas-distribuidoras-energia-eletrica",
-  "checked_at": "2026-12-14T21:47:26+00:00",
+  "checked_at": "2026-12-21T12:21:55+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/5a583f3e-1646-4f67-bf0f-69db4203e89e/resource/fcf2906c-7c32-4b9b-a637-054e7a5234f4/download/tarifas-homologadas-distribuidoras-energia-eletrica.csv",
-   "last_modified": "2026-12-14T10:01:58.730871",
-   "size": 91273571
+   "last_modified": "2026-12-21T10:16:42.732563",
+   "size": 91411346
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.45,
-   "download_s": 15.55,
-   "network_s": 15.0
+   "first_byte_s": 1.79,
+   "download_s": 18.11,
+   "network_s": 16.22
   },
   "distributions": [
    {
@@ -32855,21 +33154,21 @@
   "first_seen": "2026-10-03T14:16:18+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-12-14T21:47:26+00:00",
-  "seconds": 18.8,
-  "sha256": "50e3445a8c0b914cdab24d9d2efb50a9caeac79c4668dcf81e47b00f706acbfc",
-  "bytes": 91273571,
+  "validated_at": "2026-12-21T12:21:55+00:00",
+  "seconds": 32.7,
+  "sha256": "65ae79375ffd079ac908dca9b5f3017e86fea05bd1aea7e2632b19bf432d6184",
+  "bytes": 91411346,
   "kind": "csv",
   "http": {
-   "etag": "\"1797242518.812141-91273571-2130121352\"",
-   "last_modified": "Mon, 14 Dec 2026 10:01:58 GMT",
-   "content_length": 91273571,
+   "etag": "\"1797848202.7971354-91411346-2130121352\"",
+   "last_modified": "Mon, 21 Dec 2026 10:16:42 GMT",
+   "content_length": 91411346,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 335669,
+   "rows": 336175,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -33938,38 +34237,38 @@
  },
  "3ff1ab0a-0d0c-4fc6-b52e-050ee6ea19bd": {
   "dataset": "tfsee",
-  "checked_at": "2026-12-14T21:47:29+00:00",
+  "checked_at": "2026-12-21T12:22:10+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/738e425b-5554-4fe4-8a8a-2d163308e9ff/resource/3ff1ab0a-0d0c-4fc6-b52e-050ee6ea19bd/download/taxa-fiscalizacao-servicos-energia-eletrica.csv",
-   "last_modified": "2026-12-14T09:01:03.089273",
-   "size": 7944518
+   "last_modified": "2026-12-20T09:19:39.852529",
+   "size": 6494068
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.22,
-   "download_s": 1.24,
-   "network_s": 1.01
+   "first_byte_s": 0.48,
+   "download_s": 1.58,
+   "network_s": 1.1
   },
   "first_seen": "2026-10-03T14:17:39+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-12-14T21:47:29+00:00",
-  "seconds": 1.5,
-  "sha256": "d22e26435c42cf2abacb9ae2ddc5dbdec5f17f405226f84c32482ef33b893828",
-  "bytes": 7944518,
+  "validated_at": "2026-12-21T12:22:10+00:00",
+  "seconds": 2.3,
+  "sha256": "833143d44d0c727433031efc7dad92a52b5a64dd83442ef37fd0aafa09d9db93",
+  "bytes": 6494068,
   "kind": "csv",
   "http": {
-   "etag": "\"1797238863.1203732-7944518-2331579277\"",
-   "last_modified": "Mon, 14 Dec 2026 09:01:03 GMT",
-   "content_length": 7944518,
+   "etag": "\"1797758379.9040942-6494068-2331579277\"",
+   "last_modified": "Sun, 20 Dec 2026 09:19:39 GMT",
+   "content_length": 6494068,
    "content_type": "text/csv",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 40213,
+   "rows": 32965,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -34005,7 +34304,7 @@
  },
  "9058805d-f9bc-4a33-b88a-942475284114": {
   "dataset": "transmissao-e-distribuicao",
-  "checked_at": "2026-12-14T22:17:44+00:00",
+  "checked_at": "2026-12-21T13:10:01+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
@@ -34080,38 +34379,41 @@
  },
  "4a025d46-5e5e-4bb9-a63a-4f2ac90628d5": {
   "dataset": "sistema-de-gestao-da-transmissao-siget",
-  "checked_at": "2026-12-14T21:38:31+00:00",
+  "checked_at": "2026-12-21T12:03:09+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
    "url": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/4a025d46-5e5e-4bb9-a63a-4f2ac90628d5/download/siget-lista-modulos-previa-reajuste-rap.parquet",
-   "last_modified": "2026-12-14T10:59:56.089483",
-   "size": 3481362
+   "last_modified": "2026-12-20T11:00:21.339190",
+   "size": 3324884
   },
   "host": "dadosabertos.aneel.gov.br",
   "timing": {
-   "first_byte_s": 0.34,
-   "download_s": 0.82,
-   "network_s": 0.47
+   "first_byte_s": 38.4,
+   "download_s": 45.27,
+   "network_s": 6.86
+  },
+  "network_failures": {
+   "HTTP 502": 2
   },
   "first_seen": "2026-10-19T09:26:23+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-12-14T21:38:31+00:00",
-  "seconds": 2.1,
-  "sha256": "c2bb578b50c0c119463bdb591ee54220ff9a8c5958857d556bd4ec9cb6cd3399",
-  "bytes": 3481362,
+  "validated_at": "2026-12-21T12:03:09+00:00",
+  "seconds": 47.2,
+  "sha256": "dc37e9f7bcc71ad2131dd647a1607c5d51ef2a73719858f11044dda38f2ff96d",
+  "bytes": 3324884,
   "kind": "parquet",
   "http": {
-   "etag": "\"1797245996.1385002-3481362-2048070322\"",
-   "last_modified": "Mon, 14 Dec 2026 10:59:56 GMT",
-   "content_length": 3481362,
+   "etag": "\"1797764421.399615-3324884-2048070322\"",
+   "last_modified": "Sun, 20 Dec 2026 11:00:21 GMT",
+   "content_length": 3324884,
    "content_type": "application/octet-stream",
    "served_by": "dadosabertos.aneel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 56864,
+   "rows": 48538,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,

@@ -19,7 +19,7 @@
   {
    "name": "SigUF",
    "type": "string",
-   "sampleEmptyShare": 0.1966
+   "sampleEmptyShare": 0.1958
   },
   {
    "name": "IdeMdl",
@@ -34,7 +34,7 @@
   {
    "name": "NomFuncaoTransmissao",
    "type": "string",
-   "sampleEmptyShare": 0.2306
+   "sampleEmptyShare": 0.2216
   },
   {
    "name": "SigConcessionariaModulo",
@@ -59,12 +59,12 @@
   {
    "name": "IdeGrp",
    "type": "integer",
-   "sampleEmptyShare": 0.7538
+   "sampleEmptyShare": 0.7628
   },
   {
    "name": "DscTipoUso",
    "type": "string",
-   "sampleEmptyShare": 0.7538
+   "sampleEmptyShare": 0.7628
   },
   {
    "name": "IdeRct",
@@ -74,12 +74,12 @@
   {
    "name": "IdeObr",
    "type": "integer",
-   "sampleEmptyShare": 0.9034
+   "sampleEmptyShare": 0.9048
   },
   {
    "name": "IdeOnsEpd",
    "type": "string",
-   "sampleEmptyShare": 0.9034
+   "sampleEmptyShare": 0.9048
   },
   {
    "name": "SigConcessionariaReceita",
@@ -89,7 +89,7 @@
   {
    "name": "NumCNPJConcessionariaRct",
    "type": "integer",
-   "sampleEmptyShare": 0.7958
+   "sampleEmptyShare": 0.8048
   },
   {
    "name": "NumContratoReceita",
@@ -136,25 +136,25 @@
    "name": "DatIniVigencia",
    "type": "datetime",
    "format": "%Y-%m-%dT%H:%M:%S",
-   "sampleEmptyShare": 0.0126
+   "sampleEmptyShare": 0.0124
   },
   {
    "name": "DatFimVigencia",
    "type": "datetime",
    "format": "%Y-%m-%dT%H:%M:%S",
-   "sampleEmptyShare": 0.0126
+   "sampleEmptyShare": 0.0124
   },
   {
    "name": "DatPrevisao",
    "type": "datetime",
    "format": "%Y-%m-%dT%H:%M:%S",
-   "sampleEmptyShare": 0.9874
+   "sampleEmptyShare": 0.9876
   },
   {
    "name": "DatOprComercial",
    "type": "datetime",
    "format": "%Y-%m-%dT%H:%M:%S",
-   "sampleEmptyShare": 0.554
+   "sampleEmptyShare": 0.5524
   },
   {
    "name": "VlrRAPCiclo",
@@ -175,7 +175,7 @@
   {
    "name": "SigConcessionariaUsr",
    "type": "string",
-   "sampleEmptyShare": 0.7958
+   "sampleEmptyShare": 0.8048
   },
   {
    "name": "NumCNPJConcessionariaUsr",
@@ -185,7 +185,7 @@
   {
    "name": "DscTipoUsuario",
    "type": "string",
-   "sampleEmptyShare": 0.7958
+   "sampleEmptyShare": 0.8048
   },
   {
    "name": "QtdAnosCcoTar",
@@ -195,8 +195,8 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-12-14T21:38:31+00:00",
-  "sha256": "c2bb578b50c0c119463bdb591ee54220ff9a8c5958857d556bd4ec9cb6cd3399",
+  "observed_at": "2026-12-21T12:03:09+00:00",
+  "sha256": "dc37e9f7bcc71ad2131dd647a1607c5d51ef2a73719858f11044dda38f2ff96d",
   "encoding": null,
   "delimiter": null,
   "sample_rows": 5000,

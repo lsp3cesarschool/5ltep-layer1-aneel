@@ -36,12 +36,12 @@
   {
    "name": "IdAgente",
    "type": "integer",
-   "sampleEmptyShare": 0.0
+   "sampleEmptyShare": 0.0032
   },
   {
    "name": "NumCNPJ",
    "type": "string",
-   "sampleEmptyShare": 0.0
+   "sampleEmptyShare": 0.0032
   },
   {
    "name": "CodReg",
@@ -109,13 +109,13 @@
   {
    "name": "DscSituacaoEpd",
    "type": "string",
-   "sampleEmptyShare": 0.0005
+   "sampleEmptyShare": 0.0198
   },
   {
    "name": "DatEfeOprComEpd",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.3058
+   "sampleEmptyShare": 0.3096
   },
   {
    "name": "DatCaoCgmAtoLgl",
@@ -132,11 +132,11 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-12-14T21:38:48+00:00",
-  "sha256": "bb64d36232e89d0db8e77c6897a6109e391a1ce70b54d5be17e9dc386ff29445",
+  "observed_at": "2026-12-21T12:04:35+00:00",
+  "sha256": "2963c108f5a8d129afb91673ee5d247602d5aabd4c3a67207242427cd548fef6",
   "encoding": "utf-8",
   "delimiter": ";",
-  "sample_rows": 2155,
+  "sample_rows": 2219,
   "tables": 1,
   "distinct_headers": 1
  }

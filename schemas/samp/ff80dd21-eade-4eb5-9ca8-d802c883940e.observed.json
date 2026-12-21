@@ -54,12 +54,12 @@
   {
    "name": "IdeNucleoCeg",
    "type": "integer",
-   "sampleEmptyShare": 0.0022
+   "sampleEmptyShare": 0.0
   },
   {
    "name": "NumCNPJAgenteAcessante",
    "type": "string",
-   "sampleEmptyShare": 0.036
+   "sampleEmptyShare": 0.0484
   },
   {
    "name": "NomAgenteAcessante",
@@ -96,8 +96,8 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-12-14T20:31:29+00:00",
-  "sha256": "d836c9f309164d717ebbe861d3eff3ccea9f890d38782ffa8b6dc50d131cbe75",
+  "observed_at": "2026-12-21T11:45:28+00:00",
+  "sha256": "f18af972d53dc4b494ebab70363496344e37d10bebab6f3652c58e5f755e0cbf",
   "encoding": "cp1252",
   "delimiter": ";",
   "sample_rows": 5000,

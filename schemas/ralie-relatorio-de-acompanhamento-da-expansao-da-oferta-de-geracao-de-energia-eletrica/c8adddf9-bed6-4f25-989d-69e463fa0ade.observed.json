@@ -57,13 +57,13 @@
    "name": "DatInicioSuprimento",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.7274
+   "sampleEmptyShare": 0.723
   }
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-12-14T21:34:41+00:00",
-  "sha256": "88fc4b1f4ef900fbbc2cea87409e8f21614ec6a0d4c85994a995a2af9e6e24a7",
+  "observed_at": "2026-12-21T11:57:55+00:00",
+  "sha256": "f2f1e63f24091ee20abc900e10f7aa4383816554abcb16883296c9d0a5d508da",
   "encoding": "utf-8",
   "delimiter": ";",
   "sample_rows": 5000,

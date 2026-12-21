@@ -51,7 +51,7 @@
   {
    "name": "DscPropriRegimePariticipacao",
    "type": "string",
-   "sampleEmptyShare": 0.0
+   "sampleEmptyShare": 0.0022
   },
   {
    "name": "DscTipoConexao",
@@ -72,12 +72,12 @@
   {
    "name": "NomEmpresaConexao",
    "type": "string",
-   "sampleEmptyShare": 0.6156
+   "sampleEmptyShare": 0.6082
   },
   {
    "name": "NumCnpjEmpresaConexao",
    "type": "string",
-   "sampleEmptyShare": 0.6156
+   "sampleEmptyShare": 0.6082
   },
   {
    "name": "DscViabilidade",
@@ -93,133 +93,133 @@
    "name": "DatPrevisaoInicioObra",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.2448
+   "sampleEmptyShare": 0.2409
   },
   {
    "name": "DatContratoEPCOutorgado",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.9174
+   "sampleEmptyShare": 0.9143
   },
   {
    "name": "DatRecursoFinanceiroOutorgado",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.9221
+   "sampleEmptyShare": 0.9192
   },
   {
    "name": "DatCanteiroObraOutorgado",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.9467
+   "sampleEmptyShare": 0.9447
   },
   {
    "name": "DatCanteiroObraRealizado",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.9038
+   "sampleEmptyShare": 0.8904
   },
   {
    "name": "DatInicioObraOutorgado",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.8881
+   "sampleEmptyShare": 0.8839
   },
   {
    "name": "DatInicioObraRealizado",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.9273
+   "sampleEmptyShare": 0.9213
   },
   {
    "name": "DatConcretagemOutorgado",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.9508
+   "sampleEmptyShare": 0.949
   },
   {
    "name": "DatConcretagemRealizado",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.9738
+   "sampleEmptyShare": 0.9691
   },
   {
    "name": "DatDesvioRioOutorgado",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.9582
+   "sampleEmptyShare": 0.9566
   },
   {
    "name": "DatDesvioRioRealizado",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.989
+   "sampleEmptyShare": 0.9875
   },
   {
    "name": "DatMontagemOutorgado",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.8886
+   "sampleEmptyShare": 0.8844
   },
   {
    "name": "DatMontagemRealizado",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.9519
+   "sampleEmptyShare": 0.9479
   },
   {
    "name": "DatConclusaoTorresOutorgado",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.9948
+   "sampleEmptyShare": 0.9946
   },
   {
    "name": "DatConclusaoTorresRealizado",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.9895
+   "sampleEmptyShare": 0.9891
   },
   {
    "name": "DatEnchimentoOutorgado",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.9608
+   "sampleEmptyShare": 0.9593
   },
   {
    "name": "DatEnchimentoRealizado",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.9942
+   "sampleEmptyShare": 0.9929
   },
   {
    "name": "DatComissionamentoUGRealizado",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.9686
+   "sampleEmptyShare": 0.9664
   },
   {
    "name": "DatSisTransmissaoOutorgado",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.8959
+   "sampleEmptyShare": 0.892
   },
   {
    "name": "DatSisTransmissaoRealizado",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.9226
+   "sampleEmptyShare": 0.9181
   },
   {
    "name": "DatConclusaoSisTransOutorgado",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.9932
+   "sampleEmptyShare": 0.9929
   },
   {
    "name": "DatConclusaoSisTransRealizado",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.9524
+   "sampleEmptyShare": 0.9512
   },
   {
    "name": "DscJustificativaPrevisao",
@@ -240,7 +240,7 @@
    "name": "DatConclusaoTransporteRealizado",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.9979
+   "sampleEmptyShare": 0.9978
   },
   {
    "name": "DscSituacaoCronograma",
@@ -251,7 +251,7 @@
    "name": "DatRapeel",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.091
+   "sampleEmptyShare": 0.0792
   },
   {
    "name": "IdcComplexo",
@@ -262,166 +262,166 @@
    "falseValues": [
     "N"
    ],
-   "sampleEmptyShare": 0.1987
+   "sampleEmptyShare": 0.1932
   },
   {
    "name": "NomComplexo",
    "type": "string",
-   "sampleEmptyShare": 0.4718
+   "sampleEmptyShare": 0.4542
   },
   {
    "name": "DatEmissaoLP",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.1491
+   "sampleEmptyShare": 0.14
   },
   {
    "name": "DatValidadeLP",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.1229
+   "sampleEmptyShare": 0.1123
   },
   {
    "name": "DscSituacaoLP",
    "type": "string",
-   "sampleEmptyShare": 0.091
+   "sampleEmptyShare": 0.0792
   },
   {
    "name": "DatEmissaoLI",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.5785
+   "sampleEmptyShare": 0.5616
   },
   {
    "name": "DatValidadeLI",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.5654
+   "sampleEmptyShare": 0.548
   },
   {
    "name": "DscSituacaoLI",
    "type": "string",
-   "sampleEmptyShare": 0.091
+   "sampleEmptyShare": 0.0792
   },
   {
    "name": "DatSolicitacaoLO",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.8415
+   "sampleEmptyShare": 0.8307
   },
   {
    "name": "DatPrevistaEmissaoLO",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.2092
+   "sampleEmptyShare": 0.2067
   },
   {
    "name": "DatPrevMaxEmissaoLO",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.2082
+   "sampleEmptyShare": 0.2067
   },
   {
    "name": "DatEmissaoLO",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.8509
+   "sampleEmptyShare": 0.841
   },
   {
    "name": "DatValidadeLO",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.8504
+   "sampleEmptyShare": 0.8399
   },
   {
    "name": "DscSituacaoLO",
    "type": "string",
-   "sampleEmptyShare": 0.091
+   "sampleEmptyShare": 0.0792
   },
   {
    "name": "NomSituacaoParAcesso",
    "type": "string",
-   "sampleEmptyShare": 0.091
+   "sampleEmptyShare": 0.0787
   },
   {
    "name": "DatSolicitacaoParAcesso",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.6386
+   "sampleEmptyShare": 0.6272
   },
   {
    "name": "DatEmissaoParAcesso",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.659
+   "sampleEmptyShare": 0.6473
   },
   {
    "name": "DscSitCCD",
    "type": "string",
-   "sampleEmptyShare": 0.091
+   "sampleEmptyShare": 0.0787
   },
   {
    "name": "DatValidadeCCD",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.9712
+   "sampleEmptyShare": 0.9696
   },
   {
    "name": "DatAssinaturaCCD",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.9712
+   "sampleEmptyShare": 0.9696
   },
   {
    "name": "DscSitCCT",
    "type": "string",
-   "sampleEmptyShare": 0.091
+   "sampleEmptyShare": 0.0787
   },
   {
    "name": "DatValidadeCCT",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.84
+   "sampleEmptyShare": 0.8329
   },
   {
    "name": "DatAssinaturaCCT",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.84
+   "sampleEmptyShare": 0.8329
   },
   {
    "name": "DscSituacaoCusd",
    "type": "string",
-   "sampleEmptyShare": 0.091
+   "sampleEmptyShare": 0.0787
   },
   {
    "name": "DatValidadeCusd",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.9325
+   "sampleEmptyShare": 0.9316
   },
   {
    "name": "DatAssinaturaCusd",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.9325
+   "sampleEmptyShare": 0.9316
   },
   {
    "name": "DscSitCust",
    "type": "string",
-   "sampleEmptyShare": 0.091
+   "sampleEmptyShare": 0.0787
   },
   {
    "name": "DatValidadeCust",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.8311
+   "sampleEmptyShare": 0.8155
   },
   {
    "name": "DatAssinaturaCust",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.8311
+   "sampleEmptyShare": 0.8155
   },
   {
    "name": "DscAtoOutorga",
@@ -452,11 +452,11 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-12-14T21:34:11+00:00",
-  "sha256": "9f40df620edcc49c9451a9dd39bfa41e610b7b13599ab8a0dc4fb1069fcbad88",
+  "observed_at": "2026-12-21T11:57:15+00:00",
+  "sha256": "636c7739af1b5af91da3ca1cd46c2d9bc910ec52d51f403047022ccbab378d33",
   "encoding": "utf-8",
   "delimiter": ";",
-  "sample_rows": 1912,
+  "sample_rows": 1843,
   "tables": 1,
   "distinct_headers": 1
  }

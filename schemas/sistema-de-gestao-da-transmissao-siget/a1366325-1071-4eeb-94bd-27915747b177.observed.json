@@ -18,8 +18,8 @@
   },
   {
    "name": "IdeDoc",
-   "type": "integer",
-   "sampleEmptyShare": 0.4828
+   "type": "any",
+   "sampleEmptyShare": 1.0
   },
   {
    "name": "IdeEpd",
@@ -50,19 +50,19 @@
    "name": "DatEfeOprComEpd",
    "type": "date",
    "format": "%d/%m/%Y",
-   "sampleEmptyShare": 0.188
+   "sampleEmptyShare": 0.054
   },
   {
    "name": "DatCaoCgmAtoLgl",
    "type": "date",
    "format": "%d/%m/%Y",
-   "sampleEmptyShare": 0.0098
+   "sampleEmptyShare": 0.0174
   },
   {
    "name": "DatOprComEpd",
    "type": "date",
    "format": "%d/%m/%Y",
-   "sampleEmptyShare": 0.0098
+   "sampleEmptyShare": 0.0174
   },
   {
    "name": "IdeObr",
@@ -77,18 +77,18 @@
   {
    "name": "DscSitObr",
    "type": "string",
-   "sampleEmptyShare": 0.0018
+   "sampleEmptyShare": 0.0
   },
   {
    "name": "NumVdaUtlMdl",
    "type": "integer",
-   "sampleEmptyShare": 0.0546
+   "sampleEmptyShare": 0.0858
   },
   {
    "name": "DatOprComObr",
    "type": "date",
    "format": "%d/%m/%Y",
-   "sampleEmptyShare": 0.134
+   "sampleEmptyShare": 0.0038
   },
   {
    "name": "DscTipObr",
@@ -103,7 +103,7 @@
   {
    "name": "IdeOnsMdl",
    "type": "string",
-   "sampleEmptyShare": 0.0886
+   "sampleEmptyShare": 0.097
   },
   {
    "name": "NomMdl",
@@ -113,7 +113,7 @@
   {
    "name": "DscMdl",
    "type": "string",
-   "sampleEmptyShare": 0.6432
+   "sampleEmptyShare": 0.7338
   },
   {
    "name": "IdeTipMdl",
@@ -153,13 +153,13 @@
   {
    "name": "IdeCcoTarReceita",
    "type": "integer",
-   "sampleEmptyShare": 0.127
+   "sampleEmptyShare": 0.0258
   },
   {
    "name": "VlrHisRct",
    "type": "number",
    "decimalChar": ",",
-   "sampleEmptyShare": 0.127
+   "sampleEmptyShare": 0.0258
   },
   {
    "name": "DatFimCcd",
@@ -170,8 +170,8 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-12-14T21:47:33+00:00",
-  "sha256": "ddf5d0ec60dfa6dae75c1a44e7fcf8e02d7b3c5db1b9c03e997ed3eaf8c2e564",
+  "observed_at": "2026-12-21T12:23:23+00:00",
+  "sha256": "eae61deaa4ec78b3be0751d127512ef208e5db088f5ad9974aa01a8a0f262e5b",
   "encoding": "utf-8",
   "delimiter": ";",
   "sample_rows": 5000,

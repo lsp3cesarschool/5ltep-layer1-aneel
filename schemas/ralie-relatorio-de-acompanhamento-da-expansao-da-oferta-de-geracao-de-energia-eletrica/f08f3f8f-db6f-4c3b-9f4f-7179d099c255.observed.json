@@ -63,18 +63,17 @@
    "name": "MdaPotenciaLiberadaTeste",
    "type": "number",
    "decimalChar": ",",
-   "sampleEmptyShare": 0.9456
+   "sampleEmptyShare": 0.945
   },
   {
    "name": "NumDespachoTeste",
    "type": "string",
-   "sampleEmptyShare": 0.9456
+   "sampleEmptyShare": 0.945
   },
   {
    "name": "DatDescidaRotorOutorgada",
-   "type": "date",
-   "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.9894
+   "type": "any",
+   "sampleEmptyShare": 1.0
   },
   {
    "name": "DatDescidaRotorRealizada",
@@ -86,13 +85,13 @@
    "name": "DatInicioOpTesteOutorgada",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.476
+   "sampleEmptyShare": 0.4778
   },
   {
    "name": "DatLiberOpTesteRealizado",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.945
+   "sampleEmptyShare": 0.944
   },
   {
    "name": "DatUGInicioOpComerOutorgado",
@@ -104,13 +103,13 @@
    "name": "DatPrevisaoOpComercialSFG",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.4016
+   "sampleEmptyShare": 0.3946
   }
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-12-14T21:34:40+00:00",
-  "sha256": "93e6a9d9a48a2d86299e5ad561748672ae64013a505f2ca3a5bc037dbbe14ede",
+  "observed_at": "2026-12-21T11:57:48+00:00",
+  "sha256": "e2e0b472ba9a3e8f8890b1d6e4616bbbda4016648547332f85266df0f915e000",
   "encoding": "utf-8",
   "delimiter": ";",
   "sample_rows": 5000,

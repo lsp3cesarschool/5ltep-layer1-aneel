@@ -5,8 +5,8 @@
    "name": "ANEEL",
    "title": "ANEEL open data portal (Dados Abertos ANEEL)"
   },
-  "generated_at": "2026-12-21T13:30:31+00:00",
-  "census_at": "2026-12-21T11:15:31+00:00",
+  "generated_at": "2026-12-28T15:06:50+00:00",
+  "census_at": "2026-12-28T12:20:16+00:00",
   "datasets": {
    "total": 72,
    "with_tables": 72,
@@ -27,16 +27,16 @@
     "3": 4,
     "4": 35
    },
-   "validated": 340,
-   "validation_coverage": 0.9632,
-   "errors": 13,
+   "validated": 279,
+   "validation_coverage": 0.7904,
+   "errors": 74,
    "queue_remaining": 0,
-   "declared_gb": 62.61,
+   "declared_gb": 62.19,
    "size_unknown": 0,
    "by_format": {
     "csv": {
      "files": 204,
-     "gb": 20.36,
+     "gb": 19.94,
      "size_unknown": 0
     },
     "zip": {
@@ -60,33 +60,31 @@
   "drift": {
    "observed": 4,
    "declared": 1,
-   "files_with_baseline": 340,
+   "files_with_baseline": 279,
    "first_baseline_at": "2026-12-14T20:01:23+00:00",
    "last_observed_at": "2026-12-21T13:25:26+00:00"
   },
   "coverage": {
    "files": 353,
-   "read": 340,
+   "read": 279,
    "empty": 0,
    "not_tabular": 0,
    "too_large": 0,
-   "not_downloaded": 13,
+   "not_downloaded": 74,
    "pending": 0,
    "not_downloaded_by_reason": {
-    "redirect loop": 12,
-    "Timeout": 1
+    "Timeout": 74
    },
    "not_downloaded_by_host": {
-    "redirect loop · dadosabertos.aneel.gov.br": 12,
-    "Timeout · dadosabertos.aneel.gov.br": 1
+    "Timeout · dadosabertos.aneel.gov.br": 74
    },
-   "read_without_schema": 148,
-   "checked": 192,
-   "conform": 62,
+   "read_without_schema": 112,
+   "checked": 167,
+   "conform": 45,
    "fail_missing_fields": 12,
    "fail_undeclared_columns": 12,
-   "fail_cells_over_limit": 122,
-   "fail_only_cells": 118
+   "fail_cells_over_limit": 114,
+   "fail_only_cells": 110
   },
   "not_tables": {
    "count": 0,
@@ -94,51 +92,49 @@
   },
   "distributions": {
    "tables_with_other_formats": 113,
-   "other_formats": 105,
-   "compared": 103,
-   "same_columns": 101,
+   "other_formats": 92,
+   "compared": 91,
+   "same_columns": 90,
    "spelling_only": 0,
-   "different_columns": 2,
+   "different_columns": 1,
    "not_compared": {
-    "error": 2
+    "error": 1
    },
    "by_format": {
-    "parquet": 95,
-    "xml": 7,
+    "parquet": 86,
     "zip": 2,
+    "xml": 3,
     "json": 1
    }
   },
   "network": {
    "total": {
     "files": 353,
-    "failed_files": 13,
-    "gb": 61.35,
-    "minutes": 671.3,
-    "end_to_end_mb_s": 1.52,
-    "zip_download_mb_s": 4.96,
-    "first_byte_s_median": 0.51,
-    "network_share": 0.281,
-    "network_mb_s": 5.41,
+    "failed_files": 74,
+    "gb": 58.33,
+    "minutes": 588.9,
+    "end_to_end_mb_s": 1.65,
+    "zip_download_mb_s": 5.03,
+    "first_byte_s_median": 0.48,
+    "network_share": 0.298,
+    "network_mb_s": 5.54,
     "request_failures": {
-     "SSLError": 5,
-     "HTTP 502": 8
+     "SSLError": 1
     }
    },
    "by_host": {
     "dadosabertos.aneel.gov.br": {
      "files": 353,
-     "failed_files": 13,
-     "gb": 61.35,
-     "minutes": 671.3,
-     "end_to_end_mb_s": 1.52,
-     "zip_download_mb_s": 4.96,
-     "first_byte_s_median": 0.51,
-     "network_share": 0.281,
-     "network_mb_s": 5.41,
+     "failed_files": 74,
+     "gb": 58.33,
+     "minutes": 588.9,
+     "end_to_end_mb_s": 1.65,
+     "zip_download_mb_s": 5.03,
+     "first_byte_s_median": 0.48,
+     "network_share": 0.298,
+     "network_mb_s": 5.54,
      "request_failures": {
-      "SSLError": 5,
-      "HTTP 502": 8
+      "SSLError": 1
      }
     }
    }
@@ -195,7 +191,7 @@
     "date_fields_with_declared_format": null
    },
    "files_vs_dictionaries": {
-    "checked": 192,
+    "checked": 167,
     "with_declared_fields_missing": 12,
     "with_undeclared_columns": 12,
     "with_spelling_differences": 1,
@@ -203,9 +199,9 @@
     "similar_names": 8,
     "declared_fields_missing": 115,
     "formats_inferred_from_data": {
-     "format": 305,
-     "decimalChar": 194,
-     "type": 17,
+     "format": 211,
+     "decimalChar": 163,
+     "type": 9,
      "groupChar": 96
     }
    },
@@ -219,29 +215,27 @@
     "results_copied": 0
    },
    "files": {
-    "validated": 340,
+    "validated": 279,
     "encodings": {
-     "utf-8": 291,
-     "cp1252": 42,
+     "utf-8": 243,
+     "cp1252": 35,
      "utf-8-sig": 1
     },
     "delimiters": {
-     ";": 232,
+     ";": 177,
      ",": 102
     },
-    "with_decode_errors": 106,
+    "with_decode_errors": 105,
     "with_ragged_rows": 1,
     "zips_with_several_headers": 0,
     "with_columns_without_name": 0,
     "not_tabular": 0,
     "not_tables": 0,
     "formats": {
-     "csv": 334,
-     "parquet": 6
+     "csv": 279
     },
     "unreachable_by_reason": {
-     "redirect loop": 12,
-     "Timeout": 1
+     "Timeout": 74
     }
    },
    "pdf_extraction": {
@@ -268,11 +262,11 @@
     }
    },
    "delivery": {
-    "probed_at": "2026-12-21T11:15:31+00:00",
+    "probed_at": "2026-12-28T12:20:16+00:00",
     "hosts": {
      "dadosabertos.aneel.gov.br": {
       "linked": 353,
-      "files": 340,
+      "files": 279,
       "served_by": [
        "dadosabertos.aneel.gov.br"
       ],
@@ -281,30 +275,22 @@
       ],
       "probes": 3,
       "range": "honoured",
-      "with_etag": 340,
-      "with_last_modified": 340,
+      "with_etag": 279,
+      "with_last_modified": 279,
       "without_validator": 0,
       "without_length": 0,
-      "of": 340,
+      "of": 279,
       "generic_type": 0,
-      "typed": 340,
+      "typed": 279,
       "content_types": {
-       "text/csv": 239,
-       "application/zip": 95,
-       "application/octet-stream": 6
+       "text/csv": 190,
+       "application/zip": 89
       },
       "broken_links": 0,
-      "redirect_loops": 12
+      "redirect_loops": 0
      }
     },
-    "suggestions": [
-     {
-      "id": "redirect-loops",
-      "host": "dadosabertos.aneel.gov.br",
-      "n": 12,
-      "of": 353
-     }
-    ]
+    "suggestions": []
    }
   },
   "method": {
@@ -1032,7 +1018,7 @@
      "name": "auto-infracao.csv",
      "level": 1,
      "url": "https://dadosabertos.aneel.gov.br/dataset/4d690c9d-8158-4b04-ae44-7d3de8616271/resource/f221158a-93a3-423f-b794-4312b6985a24/download/auto-infracao.csv",
-     "size": 717563,
+     "size": 719577,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
@@ -1046,11 +1032,11 @@
       "url": "https://dadosabertos.aneel.gov.br/dataset/4d690c9d-8158-4b04-ae44-7d3de8616271/resource/3e8feb4d-5d33-4b1f-8c19-a1e89f127c12/download/dm-auto-de-infracao.pdf",
       "page": "https://dadosabertos.aneel.gov.br/dataset/auto-de-infracao/resource/3e8feb4d-5d33-4b1f-8c19-a1e89f127c12"
      },
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-14T20:55:47+00:00",
      "rows": 1639,
      "schema_kind": null,
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/4d690c9d-8158-4b04-ae44-7d3de8616271/resource/f221158a-93a3-423f-b794-4312b6985a24/download/auto-infracao.csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='dadosabertos.an […]",
      "encodings": [
       "utf-8"
      ],
@@ -1061,13 +1047,9 @@
      "distributions": [
       {
        "id": "20f01eef-97f5-46ce-bb52-811156ef083d",
-       "format": "xml",
        "name": "auto-infracao.xml",
-       "status": "ok",
-       "read_as": "xml",
-       "same_columns": true,
-       "missing": [],
-       "extra": []
+       "format": "xml",
+       "url": "https://dadosabertos.aneel.gov.br/dataset/4d690c9d-8158-4b04-ae44-7d3de8616271/resource/20f01eef-97f5-46ce-bb52-811156ef083d/download/auto-infracao.xml"
       }
      ],
      "schema_files": {
@@ -1099,7 +1081,7 @@
      "validated_at": null,
      "rows": null,
      "schema_kind": null,
-     "error": "TooManyRedirects: Exceeded 30 redirects.",
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/eb0360f1-0d5d-4961-8311-97edde216fe9/resource/cc651c68-a8e6-485f-b1c0-ac36aab0ca47/download/autoinfracaocadastrado.csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='dadosa […]",
      "encodings": null,
      "distinct_headers": null,
      "conformance": null,
@@ -1201,11 +1183,11 @@
      "copy_failed": false,
      "sampled": false,
      "dictionary": null,
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-14T20:55:52+00:00",
      "rows": 144,
      "schema_kind": null,
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/7f43a020-6dc5-44b8-80b4-d97eaa94436c/resource/0591b8f6-fe54-437b-b72b-1aa2efd46e42/download/bandeira-tarifaria-acionamento.csv (Caused by ConnectTimeoutError(<HTTPSConnection(host […]",
      "encodings": [
       "utf-8"
      ],
@@ -1237,11 +1219,11 @@
       "url": "https://dadosabertos.aneel.gov.br/dataset/7f43a020-6dc5-44b8-80b4-d97eaa94436c/resource/c4419e4a-d1ad-4e1e-a490-1895fa9abd4f/download/dm-bandeira-tarifaria-conta-bandeira.pdf",
       "page": "https://dadosabertos.aneel.gov.br/dataset/bandeiras-tarifarias/resource/c4419e4a-d1ad-4e1e-a490-1895fa9abd4f"
      },
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-14T20:55:53+00:00",
      "rows": 14060,
      "schema_kind": null,
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/7f43a020-6dc5-44b8-80b4-d97eaa94436c/resource/e62b61dd-0a27-41b6-b1d2-19faa6c61501/download/bandeira-tarifaria-conta-bandeira.csv (Caused by ConnectTimeoutError(<HTTPSConnection(h […]",
      "encodings": [
       "utf-8"
      ],
@@ -1335,7 +1317,7 @@
      "validated_at": null,
      "rows": null,
      "schema_kind": null,
-     "error": "ReadTimeoutError: HTTPSConnectionPool(host=…, port=443): Read timed out.",
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/4459e483-451f-4444-8022-bd8b5eac05c5/resource/3ae4d382-7072-4b08-90a4-dcd187a2eae2/download/ucbt_pj.zip (Caused by ConnectTimeoutError(<HTTPSConnection(host='dadosabertos.aneel.go […]",
      "encodings": null,
      "distinct_headers": null,
      "conformance": null,
@@ -9875,7 +9857,7 @@
      "validated_at": null,
      "rows": null,
      "schema_kind": null,
-     "error": "TooManyRedirects: Exceeded 30 redirects.",
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/39fc299f-26ad-456a-a756-2845ca69568e/resource/3f60c1f9-f4a5-411e-b4bd-9559b59f62d3/download/compensacaofinanceira.csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='dadosab […]",
      "encodings": null,
      "distinct_headers": null,
      "conformance": null,
@@ -10548,11 +10530,11 @@
       "url": "https://dadosabertos.aneel.gov.br/dataset/613e6b74-1a4b-4c48-a231-096815e96bd5/resource/cb1d06a8-5b4c-45a0-bb41-9e9546cc578b/download/dm-componentes-tarifarias.pdf",
       "page": "https://dadosabertos.aneel.gov.br/dataset/componentes-tarifarias/resource/cb1d06a8-5b4c-45a0-bb41-9e9546cc578b"
      },
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-21T11:48:34+00:00",
      "rows": 2993574,
      "schema_kind": null,
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/613e6b74-1a4b-4c48-a231-096815e96bd5/resource/a4060165-3a0c-404f-926c-83901088b67c/download/componentes-tarifarias-2025.csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='d […]",
      "encodings": [
       "utf-8"
      ],
@@ -10563,13 +10545,9 @@
      "distributions": [
       {
        "id": "2a7a5364-8bd7-4464-9c56-587d77329447",
-       "format": "parquet",
        "name": "componentes-tarifarias-2025.parquet",
-       "status": "ok",
-       "read_as": "parquet",
-       "same_columns": true,
-       "missing": [],
-       "extra": []
+       "format": "parquet",
+       "url": "https://dadosabertos.aneel.gov.br/dataset/613e6b74-1a4b-4c48-a231-096815e96bd5/resource/2a7a5364-8bd7-4464-9c56-587d77329447/download/componentes-tarifarias-2025.parquet"
       }
      ],
      "schema_files": {
@@ -10581,7 +10559,7 @@
      "name": "componentes-tarifarias-2026.csv",
      "level": 1,
      "url": "https://dadosabertos.aneel.gov.br/dataset/613e6b74-1a4b-4c48-a231-096815e96bd5/resource/e8717aa8-2521-453f-bf16-fbb9a16eea39/download/componentes-tarifarias-2026.csv",
-     "size": 850638848,
+     "size": 425319607,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
@@ -10595,11 +10573,11 @@
       "url": "https://dadosabertos.aneel.gov.br/dataset/613e6b74-1a4b-4c48-a231-096815e96bd5/resource/cb1d06a8-5b4c-45a0-bb41-9e9546cc578b/download/dm-componentes-tarifarias.pdf",
       "page": "https://dadosabertos.aneel.gov.br/dataset/componentes-tarifarias/resource/cb1d06a8-5b4c-45a0-bb41-9e9546cc578b"
      },
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-21T11:59:47+00:00",
      "rows": 3062700,
      "schema_kind": null,
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/613e6b74-1a4b-4c48-a231-096815e96bd5/resource/e8717aa8-2521-453f-bf16-fbb9a16eea39/download/componentes-tarifarias-2026.csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='d […]",
      "encodings": [
       "utf-8"
      ],
@@ -10610,13 +10588,9 @@
      "distributions": [
       {
        "id": "59c32c89-8e86-4122-a7cf-a0d5fa9d0ff5",
-       "format": "parquet",
        "name": "componentes-tarifarias-2026.parquet",
-       "status": "ok",
-       "read_as": "parquet",
-       "same_columns": true,
-       "missing": [],
-       "extra": []
+       "format": "parquet",
+       "url": "https://dadosabertos.aneel.gov.br/dataset/613e6b74-1a4b-4c48-a231-096815e96bd5/resource/59c32c89-8e86-4122-a7cf-a0d5fa9d0ff5/download/componentes-tarifarias-2026.parquet"
       }
      ],
      "schema_files": {
@@ -10990,7 +10964,7 @@
      "validated_at": null,
      "rows": null,
      "schema_kind": null,
-     "error": "TooManyRedirects: Exceeded 30 redirects.",
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/2b26eeff-b2c2-4511-8fd5-1e6920d7d7be/resource/c46cae4c-3434-464a-9a31-b6eedcdb8f77/download/desempenhoconcessionaria.csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='dado […]",
      "encodings": null,
      "distinct_headers": null,
      "conformance": null,
@@ -11288,7 +11262,7 @@
      "validated_at": null,
      "rows": null,
      "schema_kind": null,
-     "error": "TooManyRedirects: Exceeded 30 redirects.",
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/d44a7879-fff1-4921-b093-0839a95baade/resource/60a1d50d-78c1-41c7-86ec-d1511e436ce3/download/fiscaleconomicafinanceira.csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='dad […]",
      "encodings": null,
      "distinct_headers": null,
      "conformance": null,
@@ -11514,7 +11488,7 @@
      "validated_at": null,
      "rows": null,
      "schema_kind": null,
-     "error": "TooManyRedirects: Exceeded 30 redirects.",
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/26803a1c-f669-4a80-9f4b-4bcba24f8f43/resource/f27d877d-a44b-42ad-ac05-4d78ef21af6b/download/fiscalizacaogeracao.csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='dadosaber […]",
      "encodings": null,
      "distinct_headers": null,
      "conformance": null,
@@ -12359,7 +12333,7 @@
      "validated_at": null,
      "rows": null,
      "schema_kind": null,
-     "error": "TooManyRedirects: Exceeded 30 redirects.",
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/5a01baab-2890-4675-ad29-809ab364b0b6/resource/e54ae6ed-0e4d-4fa8-b76f-7aa954c63d4c/download/fiscalindicadorquantitativo.csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='d […]",
      "encodings": null,
      "distinct_headers": null,
      "conformance": null,
@@ -13100,11 +13074,11 @@
      "copy_failed": false,
      "sampled": false,
      "dictionary": null,
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-21T11:57:07+00:00",
      "rows": 59843,
      "schema_kind": null,
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/2b2ace01-5692-4636-8c99-2a84ff094f4f/resource/75419902-c692-498b-a6ef-85f6d4beb5b2/download/unidades-geradoras-liberadas-operacao-comercial-detalhado.csv (Caused by ConnectTimeout […]",
      "encodings": [
       "utf-8"
      ],
@@ -13128,11 +13102,11 @@
      "copy_failed": false,
      "sampled": false,
      "dictionary": null,
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-21T11:57:11+00:00",
      "rows": 168,
      "schema_kind": null,
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/2b2ace01-5692-4636-8c99-2a84ff094f4f/resource/60b47530-6189-445f-acfa-882cb43bef8d/download/unidades-geradoras-liberadas-operacao-comercial-resumido.csv (Caused by ConnectTimeoutE […]",
      "encodings": [
       "utf-8"
      ],
@@ -13171,7 +13145,7 @@
      "name": "manifestacoes-n1e2-distribuidoras-2010-2022.zip",
      "level": 1,
      "url": "https://dadosabertos.aneel.gov.br/dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/6c3e074c-d9ab-4840-8c6c-7993faa36ddb/download/manifestacoes-1-2-niveis-distribuidora-2010-2022.zip",
-     "size": 4604374,
+     "size": 4605352,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
@@ -13185,11 +13159,11 @@
       "url": "https://dadosabertos.aneel.gov.br/dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/928f6910-1a40-41a2-8bf1-7965a5fe4ca7/download/dm-manifestacoes-nos-1-e-2-niveis-da-distribuidora.pdf",
       "page": "https://dadosabertos.aneel.gov.br/dataset/manifestacoes-no-1o-e-2o-niveis-da-distribuidora/resource/928f6910-1a40-41a2-8bf1-7965a5fe4ca7"
      },
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-21T12:05:30+00:00",
      "rows": 435845,
      "schema_kind": "extracted",
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/6c3e074c-d9ab-4840-8c6c-7993faa36ddb/download/manifestacoes-1-2-niveis-distribuidora-2010-2022.zip (Caused by ConnectTimeoutError(<HT […]",
      "encodings": [
       "utf-8"
      ],
@@ -13238,7 +13212,7 @@
      "name": "manifestacoes-n1e2-distribuidoras-2023.zip",
      "level": 1,
      "url": "https://dadosabertos.aneel.gov.br/dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/426f4fb2-6a89-452a-8236-cc48153ee607/download/manifestacoes-1-2-niveis-distribuidora-2023.zip",
-     "size": 59444242,
+     "size": 59518620,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
@@ -13252,11 +13226,11 @@
       "url": "https://dadosabertos.aneel.gov.br/dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/928f6910-1a40-41a2-8bf1-7965a5fe4ca7/download/dm-manifestacoes-nos-1-e-2-niveis-da-distribuidora.pdf",
       "page": "https://dadosabertos.aneel.gov.br/dataset/manifestacoes-no-1o-e-2o-niveis-da-distribuidora/resource/928f6910-1a40-41a2-8bf1-7965a5fe4ca7"
      },
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-21T12:05:44+00:00",
      "rows": 6044391,
      "schema_kind": "extracted",
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/426f4fb2-6a89-452a-8236-cc48153ee607/download/manifestacoes-1-2-niveis-distribuidora-2023.zip (Caused by ConnectTimeoutError(<HTTPSCo […]",
      "encodings": [
       "utf-8"
      ],
@@ -13308,7 +13282,7 @@
      "name": "manifestacoes-n1e2-distribuidoras-2024.zip",
      "level": 1,
      "url": "https://dadosabertos.aneel.gov.br/dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/4af32411-da8b-492c-ae15-8f615e35d2e2/download/manifestacoes-1-2-niveis-distribuidora-2024.zip",
-     "size": 78708969,
+     "size": 78410739,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
@@ -13322,11 +13296,11 @@
       "url": "https://dadosabertos.aneel.gov.br/dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/928f6910-1a40-41a2-8bf1-7965a5fe4ca7/download/dm-manifestacoes-nos-1-e-2-niveis-da-distribuidora.pdf",
       "page": "https://dadosabertos.aneel.gov.br/dataset/manifestacoes-no-1o-e-2o-niveis-da-distribuidora/resource/928f6910-1a40-41a2-8bf1-7965a5fe4ca7"
      },
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-21T12:06:07+00:00",
      "rows": 8749642,
      "schema_kind": "extracted",
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/4af32411-da8b-492c-ae15-8f615e35d2e2/download/manifestacoes-1-2-niveis-distribuidora-2024.zip (Caused by ConnectTimeoutError(<HTTPSCo […]",
      "encodings": [
       "utf-8"
      ],
@@ -13375,7 +13349,7 @@
      "name": "manifestacoes-n1e2-distribuidoras-2025.zip",
      "level": 1,
      "url": "https://dadosabertos.aneel.gov.br/dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/83839c4e-78f9-4f68-bcb7-51dcfcf05c9c/download/manifestacoes-1-2-niveis-distribuidora-2025.zip",
-     "size": 81768243,
+     "size": 82190832,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
@@ -13389,11 +13363,11 @@
       "url": "https://dadosabertos.aneel.gov.br/dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/928f6910-1a40-41a2-8bf1-7965a5fe4ca7/download/dm-manifestacoes-nos-1-e-2-niveis-da-distribuidora.pdf",
       "page": "https://dadosabertos.aneel.gov.br/dataset/manifestacoes-no-1o-e-2o-niveis-da-distribuidora/resource/928f6910-1a40-41a2-8bf1-7965a5fe4ca7"
      },
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-21T12:08:30+00:00",
      "rows": 9186074,
      "schema_kind": "extracted",
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/83839c4e-78f9-4f68-bcb7-51dcfcf05c9c/download/manifestacoes-1-2-niveis-distribuidora-2025.zip (Caused by ConnectTimeoutError(<HTTPSCo […]",
      "encodings": [
       "utf-8"
      ],
@@ -13442,7 +13416,7 @@
      "name": "manifestacoes-n1e2-distribuidoras-2026.zip",
      "level": 1,
      "url": "https://dadosabertos.aneel.gov.br/dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/8c42c510-6549-4285-817c-58738914be19/download/manifestacoes-1-2-niveis-distribuidora-2026.zip",
-     "size": 68675892,
+     "size": 69068561,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
@@ -13456,11 +13430,11 @@
       "url": "https://dadosabertos.aneel.gov.br/dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/928f6910-1a40-41a2-8bf1-7965a5fe4ca7/download/dm-manifestacoes-nos-1-e-2-niveis-da-distribuidora.pdf",
       "page": "https://dadosabertos.aneel.gov.br/dataset/manifestacoes-no-1o-e-2o-niveis-da-distribuidora/resource/928f6910-1a40-41a2-8bf1-7965a5fe4ca7"
      },
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-21T12:11:24+00:00",
      "rows": 7592361,
      "schema_kind": "extracted",
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/8c42c510-6549-4285-817c-58738914be19/download/manifestacoes-1-2-niveis-distribuidora-2026.zip (Caused by ConnectTimeoutError(<HTTPSCo […]",
      "encodings": [
       "utf-8"
      ],
@@ -13509,7 +13483,7 @@
      "name": "manifestacoes-1-2-niveis-distribuidora-2010-2022.parquet",
      "level": 1,
      "url": "https://dadosabertos.aneel.gov.br/dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/290433a8-a5f8-4117-a450-44d3e62ead22/download/manifestacoes-1-2-niveis-distribuidora-2010-2022.parquet",
-     "size": 3170110,
+     "size": 3164772,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
@@ -13523,11 +13497,11 @@
       "url": "https://dadosabertos.aneel.gov.br/dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/928f6910-1a40-41a2-8bf1-7965a5fe4ca7/download/dm-manifestacoes-nos-1-e-2-niveis-da-distribuidora.pdf",
       "page": "https://dadosabertos.aneel.gov.br/dataset/manifestacoes-no-1o-e-2o-niveis-da-distribuidora/resource/928f6910-1a40-41a2-8bf1-7965a5fe4ca7"
      },
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-21T12:11:42+00:00",
      "rows": 435845,
      "schema_kind": "extracted",
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/290433a8-a5f8-4117-a450-44d3e62ead22/download/manifestacoes-1-2-niveis-distribuidora-2010-2022.parquet (Caused by ConnectTimeoutError […]",
      "encodings": [],
      "distinct_headers": 1,
      "conformance": {
@@ -13565,7 +13539,7 @@
      "name": "manifestacoes-1-2-niveis-distribuidora-2023.parquet",
      "level": 1,
      "url": "https://dadosabertos.aneel.gov.br/dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/908f7282-7a43-41e9-8303-edcab69c2706/download/manifestacoes-1-2-niveis-distribuidora-2023.parquet",
-     "size": 36073346,
+     "size": 36431945,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
@@ -13579,11 +13553,11 @@
       "url": "https://dadosabertos.aneel.gov.br/dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/928f6910-1a40-41a2-8bf1-7965a5fe4ca7/download/dm-manifestacoes-nos-1-e-2-niveis-da-distribuidora.pdf",
       "page": "https://dadosabertos.aneel.gov.br/dataset/manifestacoes-no-1o-e-2o-niveis-da-distribuidora/resource/928f6910-1a40-41a2-8bf1-7965a5fe4ca7"
      },
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-21T12:12:31+00:00",
      "rows": 6044391,
      "schema_kind": "extracted",
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/908f7282-7a43-41e9-8303-edcab69c2706/download/manifestacoes-1-2-niveis-distribuidora-2023.parquet (Caused by ConnectTimeoutError(<HTT […]",
      "encodings": [],
      "distinct_headers": 1,
      "conformance": {
@@ -13633,7 +13607,7 @@
      "name": "manifestacoes-1-2-niveis-distribuidora-2024.parquet",
      "level": 1,
      "url": "https://dadosabertos.aneel.gov.br/dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/0060645e-c42c-454d-af8c-f0c06b0988ab/download/manifestacoes-1-2-niveis-distribuidora-2024.parquet",
-     "size": 44202266,
+     "size": 43692481,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
@@ -13647,11 +13621,11 @@
       "url": "https://dadosabertos.aneel.gov.br/dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/928f6910-1a40-41a2-8bf1-7965a5fe4ca7/download/dm-manifestacoes-nos-1-e-2-niveis-da-distribuidora.pdf",
       "page": "https://dadosabertos.aneel.gov.br/dataset/manifestacoes-no-1o-e-2o-niveis-da-distribuidora/resource/928f6910-1a40-41a2-8bf1-7965a5fe4ca7"
      },
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-21T12:13:23+00:00",
      "rows": 8749642,
      "schema_kind": "extracted",
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/0060645e-c42c-454d-af8c-f0c06b0988ab/download/manifestacoes-1-2-niveis-distribuidora-2024.parquet (Caused by ConnectTimeoutError(<HTT […]",
      "encodings": [],
      "distinct_headers": 1,
      "conformance": {
@@ -13698,7 +13672,7 @@
      "name": "manifestacoes-1-2-niveis-distribuidora-2025.parquet",
      "level": 1,
      "url": "https://dadosabertos.aneel.gov.br/dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/a9ea21c7-1b2b-4c91-97b4-3d9732c77cec/download/manifestacoes-1-2-niveis-distribuidora-2025.parquet",
-     "size": 45380561,
+     "size": 46014726,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
@@ -13712,11 +13686,11 @@
       "url": "https://dadosabertos.aneel.gov.br/dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/928f6910-1a40-41a2-8bf1-7965a5fe4ca7/download/dm-manifestacoes-nos-1-e-2-niveis-da-distribuidora.pdf",
       "page": "https://dadosabertos.aneel.gov.br/dataset/manifestacoes-no-1o-e-2o-niveis-da-distribuidora/resource/928f6910-1a40-41a2-8bf1-7965a5fe4ca7"
      },
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-21T12:16:32+00:00",
      "rows": 9186074,
      "schema_kind": "extracted",
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/a9ea21c7-1b2b-4c91-97b4-3d9732c77cec/download/manifestacoes-1-2-niveis-distribuidora-2025.parquet (Caused by ConnectTimeoutError(<HTT […]",
      "encodings": [],
      "distinct_headers": 1,
      "conformance": {
@@ -13763,7 +13737,7 @@
      "name": "manifestacoes-1-2-niveis-distribuidora-2026.parquet",
      "level": 1,
      "url": "https://dadosabertos.aneel.gov.br/dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/d0f619ef-1bbe-40d1-849c-35b47172df8e/download/manifestacoes-1-2-niveis-distribuidora-2026.parquet",
-     "size": 39186016,
+     "size": 39700968,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
@@ -13777,11 +13751,11 @@
       "url": "https://dadosabertos.aneel.gov.br/dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/928f6910-1a40-41a2-8bf1-7965a5fe4ca7/download/dm-manifestacoes-nos-1-e-2-niveis-da-distribuidora.pdf",
       "page": "https://dadosabertos.aneel.gov.br/dataset/manifestacoes-no-1o-e-2o-niveis-da-distribuidora/resource/928f6910-1a40-41a2-8bf1-7965a5fe4ca7"
      },
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-21T12:17:12+00:00",
      "rows": 7592361,
      "schema_kind": "extracted",
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/d0f619ef-1bbe-40d1-849c-35b47172df8e/download/manifestacoes-1-2-niveis-distribuidora-2026.parquet (Caused by ConnectTimeoutError(<HTT […]",
      "encodings": [],
      "distinct_headers": 1,
      "conformance": {
@@ -14718,7 +14692,7 @@
      "name": "ouvidoria-aneel-2025",
      "level": 1,
      "url": "https://dadosabertos.aneel.gov.br/dataset/1206d323-ad8c-46c6-bc2d-9b731e42ee26/resource/93d50388-a4dd-4c31-a9e6-065ade8078f3/download/ouvidoria-aneel-2025.csv",
-     "size": 70942222,
+     "size": 70942165,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
@@ -14732,11 +14706,11 @@
       "url": "https://dadosabertos.aneel.gov.br/dataset/1206d323-ad8c-46c6-bc2d-9b731e42ee26/resource/9b01f108-34c1-45d2-a8c9-0aeb19905257/download/dm-ouvidoriaaneel.pdf",
       "page": "https://dadosabertos.aneel.gov.br/dataset/ouvidoria-setorial-aneel/resource/9b01f108-34c1-45d2-a8c9-0aeb19905257"
      },
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-21T12:00:00+00:00",
      "rows": 388161,
      "schema_kind": null,
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/1206d323-ad8c-46c6-bc2d-9b731e42ee26/resource/93d50388-a4dd-4c31-a9e6-065ade8078f3/download/ouvidoria-aneel-2025.csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='dadosabe […]",
      "encodings": [
       "utf-8"
      ],
@@ -14754,7 +14728,7 @@
      "name": "ouvidoria-aneel-2026",
      "level": 1,
      "url": "https://dadosabertos.aneel.gov.br/dataset/1206d323-ad8c-46c6-bc2d-9b731e42ee26/resource/1ee51181-9d1f-40f1-ae6e-61719d276b28/download/ouvidoria-aneel-2026.csv",
-     "size": 81380335,
+     "size": 82937755,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
@@ -14768,11 +14742,11 @@
       "url": "https://dadosabertos.aneel.gov.br/dataset/1206d323-ad8c-46c6-bc2d-9b731e42ee26/resource/9b01f108-34c1-45d2-a8c9-0aeb19905257/download/dm-ouvidoriaaneel.pdf",
       "page": "https://dadosabertos.aneel.gov.br/dataset/ouvidoria-setorial-aneel/resource/9b01f108-34c1-45d2-a8c9-0aeb19905257"
      },
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-21T12:00:22+00:00",
      "rows": 444285,
      "schema_kind": null,
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/1206d323-ad8c-46c6-bc2d-9b731e42ee26/resource/1ee51181-9d1f-40f1-ae6e-61719d276b28/download/ouvidoria-aneel-2026.csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='dadosabe […]",
      "encodings": [
       "utf-8"
      ],
@@ -14811,7 +14785,7 @@
      "name": "pautas-atas-reunioes-publicas-diretoria.csv",
      "level": 1,
      "url": "https://dadosabertos.aneel.gov.br/dataset/a9fb5b4b-59ca-4be8-9690-876d9547271d/resource/43386a8b-4781-44ec-a082-fa7fdfe33186/download/pautas-atas-reunioes-publicas-diretoria.csv",
-     "size": 19609090,
+     "size": 19608858,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
@@ -14825,11 +14799,11 @@
       "url": "https://dadosabertos.aneel.gov.br/dataset/a9fb5b4b-59ca-4be8-9690-876d9547271d/resource/496665e6-d735-4521-88c8-d909d99d31a2/download/dm-pautas-e-atas-das-reunioes-publicas-da-diretoria.pdf",
       "page": "https://dadosabertos.aneel.gov.br/dataset/pautas-e-atas-das-reunioes-publicas-da-diretoria/resource/496665e6-d735-4521-88c8-d909d99d31a2"
      },
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-21T12:03:53+00:00",
      "rows": 16612,
      "schema_kind": null,
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/a9fb5b4b-59ca-4be8-9690-876d9547271d/resource/43386a8b-4781-44ec-a082-fa7fdfe33186/download/pautas-atas-reunioes-publicas-diretoria.csv (Caused by ConnectTimeoutError(<HTTPSConnec […]",
      "encodings": [
       "utf-8"
      ],
@@ -15125,7 +15099,7 @@
      "validated_at": null,
      "rows": null,
      "schema_kind": null,
-     "error": "TooManyRedirects: Exceeded 30 redirects.",
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/2df0845e-d782-413a-85fc-4cd79d66c34d/resource/8b4971ab-f750-4739-9059-678ab2ebeb23/download/pesquisadesenvolvimentotema.csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='d […]",
      "encodings": null,
      "distinct_headers": null,
      "conformance": null,
@@ -15191,7 +15165,7 @@
      "validated_at": null,
      "rows": null,
      "schema_kind": null,
-     "error": "TooManyRedirects: Exceeded 30 redirects.",
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/8ea45cdf-0031-44c8-9524-e400aaf86a06/resource/2824cf06-c04c-4d37-b5b3-07a501b89503/download/novoprojeto.csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='dadosabertos.anee […]",
      "encodings": null,
      "distinct_headers": null,
      "conformance": null,
@@ -15257,7 +15231,7 @@
      "validated_at": null,
      "rows": null,
      "schema_kind": null,
-     "error": "TooManyRedirects: Exceeded 30 redirects.",
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/77ec79dc-9ef0-4e50-8dfc-7c3bc7c26caf/resource/cf7ad81b-ffcd-4252-9719-86fe4cec593b/download/pesquisadesenvolvimentoprojeto.csv (Caused by ConnectTimeoutError(<HTTPSConnection(host […]",
      "encodings": null,
      "distinct_headers": null,
      "conformance": null,
@@ -15323,7 +15297,7 @@
      "validated_at": null,
      "rows": null,
      "schema_kind": null,
-     "error": "TooManyRedirects: Exceeded 30 redirects.",
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/dbe863ff-f27f-49bf-ad07-84eddb1629ba/resource/862a0727-0dd1-4318-96fd-711b84360bb4/download/projetoretornoinvestimento.csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='da […]",
      "encodings": null,
      "distinct_headers": null,
      "conformance": null,
@@ -15544,17 +15518,17 @@
      "name": "ralie-usina-atual.csv",
      "level": 0,
      "url": "https://dadosabertos.aneel.gov.br/dataset/57e4b8b5-a5db-40e6-9901-27ca629d0477/resource/4a615df8-4c25-48fa-bbea-873a36a79518/download/ralie-usina-atual.csv",
-     "size": 1430196,
+     "size": 1430183,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
      "dictionary": null,
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-21T11:57:15+00:00",
      "rows": 1843,
      "schema_kind": null,
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/57e4b8b5-a5db-40e6-9901-27ca629d0477/resource/4a615df8-4c25-48fa-bbea-873a36a79518/download/ralie-usina-atual.csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='dadosaberto […]",
      "encodings": [
       "utf-8"
      ],
@@ -15572,17 +15546,17 @@
      "name": "ralie-usina-historico.zip",
      "level": 0,
      "url": "https://dadosabertos.aneel.gov.br/dataset/57e4b8b5-a5db-40e6-9901-27ca629d0477/resource/6b476bbe-e269-4133-a808-5309860cffb6/download/ralie-usina-historico.zip",
-     "size": 26664829,
+     "size": 26768601,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
      "dictionary": null,
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-21T11:57:22+00:00",
      "rows": 555874,
      "schema_kind": null,
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/57e4b8b5-a5db-40e6-9901-27ca629d0477/resource/6b476bbe-e269-4133-a808-5309860cffb6/download/ralie-usina-historico.zip (Caused by ConnectTimeoutError(<HTTPSConnection(host='dadosab […]",
      "encodings": [
       "utf-8"
      ],
@@ -15593,13 +15567,9 @@
      "distributions": [
       {
        "id": "4cd32195-55fb-4f3f-83e9-2168369e818d",
-       "format": "parquet",
        "name": "ralie-usina-historico.parquet",
-       "status": "ok",
-       "read_as": "parquet",
-       "same_columns": true,
-       "missing": [],
-       "extra": []
+       "format": "parquet",
+       "url": "https://dadosabertos.aneel.gov.br/dataset/57e4b8b5-a5db-40e6-9901-27ca629d0477/resource/4cd32195-55fb-4f3f-83e9-2168369e818d/download/ralie-usina-historico.parquet"
       }
      ],
      "schema_files": {
@@ -15625,11 +15595,11 @@
       "url": "https://dadosabertos.aneel.gov.br/dataset/57e4b8b5-a5db-40e6-9901-27ca629d0477/resource/a3c58ecb-e936-4dc1-884b-9941f7079a73/download/dm-ralie-relatorio-de-acompanhamento-da-expansao-da-oferta-de-geracao-unidade-geradora.pdf",
       "page": "https://dadosabertos.aneel.gov.br/dataset/ralie-relatorio-de-acompanhamento-da-expansao-da-oferta-de-geracao-de-energia-eletrica/resource/a3c58ecb-e936-4dc1-884b-9941f7079a73"
      },
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-21T11:57:25+00:00",
      "rows": 53987,
      "schema_kind": "extracted",
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/57e4b8b5-a5db-40e6-9901-27ca629d0477/resource/8a794ee4-3d41-4ce7-a80a-ae7702a16b7b/download/ralie-unidade-geradora-atual.csv (Caused by ConnectTimeoutError(<HTTPSConnection(host=' […]",
      "encodings": [
       "utf-8"
      ],
@@ -15690,7 +15660,7 @@
      "name": "ralie-unidade-geradora-historico.zip",
      "level": 1,
      "url": "https://dadosabertos.aneel.gov.br/dataset/57e4b8b5-a5db-40e6-9901-27ca629d0477/resource/f08f3f8f-db6f-4c3b-9f4f-7179d099c255/download/ralie-unidade-geradora-historico.zip",
-     "size": 123506431,
+     "size": 123810445,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
@@ -15704,11 +15674,11 @@
       "url": "https://dadosabertos.aneel.gov.br/dataset/57e4b8b5-a5db-40e6-9901-27ca629d0477/resource/a3c58ecb-e936-4dc1-884b-9941f7079a73/download/dm-ralie-relatorio-de-acompanhamento-da-expansao-da-oferta-de-geracao-unidade-geradora.pdf",
       "page": "https://dadosabertos.aneel.gov.br/dataset/ralie-relatorio-de-acompanhamento-da-expansao-da-oferta-de-geracao-de-energia-eletrica/resource/a3c58ecb-e936-4dc1-884b-9941f7079a73"
      },
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-21T11:57:48+00:00",
      "rows": 19630190,
      "schema_kind": "extracted",
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/57e4b8b5-a5db-40e6-9901-27ca629d0477/resource/f08f3f8f-db6f-4c3b-9f4f-7179d099c255/download/ralie-unidade-geradora-historico.zip (Caused by ConnectTimeoutError(<HTTPSConnection(ho […]",
      "encodings": [
       "utf-8"
      ],
@@ -15761,13 +15731,9 @@
      "distributions": [
       {
        "id": "896a51b2-6d40-4b0a-b2b2-b460f6a5b7ed",
-       "format": "parquet",
        "name": "ralie-unidade-geradora-historico.parquet",
-       "status": "ok",
-       "read_as": "parquet",
-       "same_columns": true,
-       "missing": [],
-       "extra": []
+       "format": "parquet",
+       "url": "https://dadosabertos.aneel.gov.br/dataset/57e4b8b5-a5db-40e6-9901-27ca629d0477/resource/896a51b2-6d40-4b0a-b2b2-b460f6a5b7ed/download/ralie-unidade-geradora-historico.parquet"
       }
      ],
      "schema_files": {
@@ -15786,11 +15752,11 @@
      "copy_failed": false,
      "sampled": false,
      "dictionary": null,
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-21T11:57:51+00:00",
      "rows": 1848,
      "schema_kind": null,
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/57e4b8b5-a5db-40e6-9901-27ca629d0477/resource/2e47d5a5-ec9c-4f9e-b58d-08fcf37461f4/download/ralie-leilao-atual.csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='dadosabert […]",
      "encodings": [
       "utf-8"
      ],
@@ -15808,17 +15774,17 @@
      "name": "ralie-leilao-historico.zip",
      "level": 0,
      "url": "https://dadosabertos.aneel.gov.br/dataset/57e4b8b5-a5db-40e6-9901-27ca629d0477/resource/c8adddf9-bed6-4f25-989d-69e463fa0ade/download/ralie-leilao-historico.zip",
-     "size": 2234592,
+     "size": 2242187,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
      "dictionary": null,
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-21T11:57:55+00:00",
      "rows": 558649,
      "schema_kind": null,
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/57e4b8b5-a5db-40e6-9901-27ca629d0477/resource/c8adddf9-bed6-4f25-989d-69e463fa0ade/download/ralie-leilao-historico.zip (Caused by ConnectTimeoutError(<HTTPSConnection(host='dadosa […]",
      "encodings": [
       "utf-8"
      ],
@@ -15829,13 +15795,9 @@
      "distributions": [
       {
        "id": "9e335531-bc63-4b4f-8d1e-bd2c98fbcfb7",
-       "format": "parquet",
        "name": "ralie-leilao-historico.parquet",
-       "status": "ok",
-       "read_as": "parquet",
-       "same_columns": true,
-       "missing": [],
-       "extra": []
+       "format": "parquet",
+       "url": "https://dadosabertos.aneel.gov.br/dataset/57e4b8b5-a5db-40e6-9901-27ca629d0477/resource/9e335531-bc63-4b4f-8d1e-bd2c98fbcfb7/download/ralie-leilao-historico.parquet"
       }
      ],
      "schema_files": {
@@ -15868,7 +15830,7 @@
      "name": "empreendimento-geracao-distribuida.zip",
      "level": 1,
      "url": "https://dadosabertos.aneel.gov.br/dataset/5e0fafd2-21b9-4d5b-b622-40438d40aba2/resource/b1bd71e7-d0ad-4214-9053-cbd58e9564a7/download/empreendimento-geracao-distribuida.zip",
-     "size": 117748168,
+     "size": 117990066,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
@@ -15882,11 +15844,11 @@
       "url": "https://dadosabertos.aneel.gov.br/dataset/5e0fafd2-21b9-4d5b-b622-40438d40aba2/resource/3fabb9e8-668a-4f94-8f0e-ed9cd2682979/download/dm-geracao-distribuida-relacao-de-empreendimentos.pdf",
       "page": "https://dadosabertos.aneel.gov.br/dataset/relacao-de-empreendimentos-de-geracao-distribuida/resource/3fabb9e8-668a-4f94-8f0e-ed9cd2682979"
      },
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-21T12:01:55+00:00",
      "rows": 4924864,
      "schema_kind": null,
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/5e0fafd2-21b9-4d5b-b622-40438d40aba2/resource/b1bd71e7-d0ad-4214-9053-cbd58e9564a7/download/empreendimento-geracao-distribuida.zip (Caused by ConnectTimeoutError(<HTTPSConnection( […]",
      "encodings": [
       "utf-8"
      ],
@@ -15897,13 +15859,9 @@
      "distributions": [
       {
        "id": "cd29f6eb-e08d-4db7-b6fb-ed6e3b682d27",
-       "format": "parquet",
        "name": "empreendimento-geracao-distribuida.parquet",
-       "status": "ok",
-       "read_as": "parquet",
-       "same_columns": true,
-       "missing": [],
-       "extra": []
+       "format": "parquet",
+       "url": "https://dadosabertos.aneel.gov.br/dataset/5e0fafd2-21b9-4d5b-b622-40438d40aba2/resource/cd29f6eb-e08d-4db7-b6fb-ed6e3b682d27/download/empreendimento-geracao-distribuida.parquet"
       }
      ],
      "schema_files": {
@@ -15929,11 +15887,11 @@
       "url": "https://dadosabertos.aneel.gov.br/dataset/5e0fafd2-21b9-4d5b-b622-40438d40aba2/resource/3fabb9e8-668a-4f94-8f0e-ed9cd2682979/download/dm-geracao-distribuida-relacao-de-empreendimentos.pdf",
       "page": "https://dadosabertos.aneel.gov.br/dataset/relacao-de-empreendimentos-de-geracao-distribuida/resource/3fabb9e8-668a-4f94-8f0e-ed9cd2682979"
      },
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-21T12:02:03+00:00",
      "rows": 96,
      "schema_kind": null,
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/5e0fafd2-21b9-4d5b-b622-40438d40aba2/resource/5f903d78-25ae-4a3f-a2bd-9a93351c59fb/download/empreendimento-gd-informacoes-tecnicas-eolica.csv (Caused by ConnectTimeoutError(<HTTPS […]",
      "encodings": [
       "utf-8"
      ],
@@ -15951,7 +15909,7 @@
      "name": "empreendimento-gd-informacoes-tecnicas-fotovoltaica.zip",
      "level": 1,
      "url": "https://dadosabertos.aneel.gov.br/dataset/5e0fafd2-21b9-4d5b-b622-40438d40aba2/resource/49fa9ca0-f609-4ae3-a6f7-b97bd0945a3a/download/empreendimento-gd-informacoes-tecnicas-fotovoltaica.zip",
-     "size": 110260959,
+     "size": 110470606,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
@@ -15965,11 +15923,11 @@
       "url": "https://dadosabertos.aneel.gov.br/dataset/5e0fafd2-21b9-4d5b-b622-40438d40aba2/resource/3fabb9e8-668a-4f94-8f0e-ed9cd2682979/download/dm-geracao-distribuida-relacao-de-empreendimentos.pdf",
       "page": "https://dadosabertos.aneel.gov.br/dataset/relacao-de-empreendimentos-de-geracao-distribuida/resource/3fabb9e8-668a-4f94-8f0e-ed9cd2682979"
      },
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-21T12:24:14+00:00",
      "rows": 4923953,
      "schema_kind": null,
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/5e0fafd2-21b9-4d5b-b622-40438d40aba2/resource/49fa9ca0-f609-4ae3-a6f7-b97bd0945a3a/download/empreendimento-gd-informacoes-tecnicas-fotovoltaica.zip (Caused by ConnectTimeoutError( […]",
      "encodings": [
       "utf-8"
      ],
@@ -15980,10 +15938,9 @@
      "distributions": [
       {
        "id": "703c4cb8-b7e2-4f27-a9bb-7e55324a88a4",
-       "format": "parquet",
        "name": "empreendimento-gd-informacoes-tecnicas-fotovoltaica.parquet",
-       "status": "error",
-       "reason": "SSLError: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/5e0fafd2-21b9-4d5b-b622-40438d40aba2/resource […]"
+       "format": "parquet",
+       "url": "https://dadosabertos.aneel.gov.br/dataset/5e0fafd2-21b9-4d5b-b622-40438d40aba2/resource/703c4cb8-b7e2-4f27-a9bb-7e55324a88a4/download/empreendimento-gd-informacoes-tecnicas-fotovoltaica.parquet"
       }
      ],
      "schema_files": {
@@ -16009,11 +15966,11 @@
       "url": "https://dadosabertos.aneel.gov.br/dataset/5e0fafd2-21b9-4d5b-b622-40438d40aba2/resource/3fabb9e8-668a-4f94-8f0e-ed9cd2682979/download/dm-geracao-distribuida-relacao-de-empreendimentos.pdf",
       "page": "https://dadosabertos.aneel.gov.br/dataset/relacao-de-empreendimentos-de-geracao-distribuida/resource/3fabb9e8-668a-4f94-8f0e-ed9cd2682979"
      },
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-21T12:02:10+00:00",
      "rows": 108,
      "schema_kind": null,
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/5e0fafd2-21b9-4d5b-b622-40438d40aba2/resource/c189442a-18f0-44eb-9c89-3b48147a4d65/download/empreendimento-gd-informacoes-tecnicas-hidreletrica.csv (Caused by ConnectTimeoutError( […]",
      "encodings": [
       "utf-8"
      ],
@@ -16045,11 +16002,11 @@
       "url": "https://dadosabertos.aneel.gov.br/dataset/5e0fafd2-21b9-4d5b-b622-40438d40aba2/resource/3fabb9e8-668a-4f94-8f0e-ed9cd2682979/download/dm-geracao-distribuida-relacao-de-empreendimentos.pdf",
       "page": "https://dadosabertos.aneel.gov.br/dataset/relacao-de-empreendimentos-de-geracao-distribuida/resource/3fabb9e8-668a-4f94-8f0e-ed9cd2682979"
      },
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-21T12:02:24+00:00",
      "rows": 659,
      "schema_kind": null,
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/5e0fafd2-21b9-4d5b-b622-40438d40aba2/resource/bd1d3783-b389-49d8-a828-a56e193d0671/download/empreendimento-gd-informacoes-tecnicas-termeletrica.csv (Caused by ConnectTimeoutError( […]",
      "encodings": [
       "utf-8"
      ],
@@ -18314,11 +18271,11 @@
       "url": "https://dadosabertos.aneel.gov.br/dataset/6d90b77c-c5f5-4d81-bdec-7bc619494bb9/resource/25722a60-194d-4234-ab3b-b71354078402/download/dm-siga-sistema-de-informacoes-de-geracao-da-aneel.pdf",
       "page": "https://dadosabertos.aneel.gov.br/dataset/siga-sistema-de-informacoes-de-geracao-da-aneel/resource/25722a60-194d-4234-ab3b-b71354078402"
      },
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-21T12:00:28+00:00",
      "rows": 24767,
      "schema_kind": "extracted",
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/6d90b77c-c5f5-4d81-bdec-7bc619494bb9/resource/2f65a1b0-19b8-4360-8238-b34ab4693d55/download/siga-empreendimentos-geracao-diario.csv (Caused by ConnectTimeoutError(<HTTPSConnection […]",
      "encodings": [
       "utf-8"
      ],
@@ -18364,13 +18321,9 @@
      "distributions": [
       {
        "id": "7ba82384-bb4d-442f-930f-4c4a743cf4fb",
-       "format": "xml",
        "name": "siga-empreendimentos-geracao-diario.xml",
-       "status": "ok",
-       "read_as": "xml",
-       "same_columns": true,
-       "missing": [],
-       "extra": []
+       "format": "xml",
+       "url": "https://dadosabertos.aneel.gov.br/dataset/6d90b77c-c5f5-4d81-bdec-7bc619494bb9/resource/7ba82384-bb4d-442f-930f-4c4a743cf4fb/download/siga-empreendimentos-geracao-diario.xml"
       }
      ],
      "schema_files": {
@@ -18414,17 +18367,17 @@
      "name": "sigec-multa-de-fiscalizacao.csv",
      "level": 0,
      "url": "https://dadosabertos.aneel.gov.br/dataset/da3d8da5-bdc0-471a-b57e-09e49f557c9a/resource/eca732ac-4f08-401f-b1cf-f9eff88a9b20/download/sigec-multa-de-fiscalizacao.csv",
-     "size": 2236640,
+     "size": 2293397,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
      "dictionary": null,
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-21T12:00:32+00:00",
      "rows": 7542,
      "schema_kind": null,
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/da3d8da5-bdc0-471a-b57e-09e49f557c9a/resource/eca732ac-4f08-401f-b1cf-f9eff88a9b20/download/sigec-multa-de-fiscalizacao.csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='d […]",
      "encodings": [
       "utf-8"
      ],
@@ -18442,17 +18395,17 @@
      "name": "sigec-taxa-de-fiscalizacao.csv",
      "level": 0,
      "url": "https://dadosabertos.aneel.gov.br/dataset/da3d8da5-bdc0-471a-b57e-09e49f557c9a/resource/0bf361e5-dc58-4380-95f0-b61a55ec3423/download/sigec-taxa-de-fiscalizacao.csv",
-     "size": 126753777,
+     "size": 126311304,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
      "dictionary": null,
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-21T12:01:07+00:00",
      "rows": 464065,
      "schema_kind": null,
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/da3d8da5-bdc0-471a-b57e-09e49f557c9a/resource/0bf361e5-dc58-4380-95f0-b61a55ec3423/download/sigec-taxa-de-fiscalizacao.csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='da […]",
      "encodings": [
       "utf-8"
      ],
@@ -18463,13 +18416,9 @@
      "distributions": [
       {
        "id": "1b96c30f-0a5b-4377-9564-72acad6da23c",
-       "format": "parquet",
        "name": "sigec-taxa-de-fiscalizacao.parquet",
-       "status": "ok",
-       "read_as": "parquet",
-       "same_columns": true,
-       "missing": [],
-       "extra": []
+       "format": "parquet",
+       "url": "https://dadosabertos.aneel.gov.br/dataset/da3d8da5-bdc0-471a-b57e-09e49f557c9a/resource/1b96c30f-0a5b-4377-9564-72acad6da23c/download/sigec-taxa-de-fiscalizacao.parquet"
       }
      ],
      "schema_files": {
@@ -18491,17 +18440,17 @@
      "name": "SIGET - Contrato Empreendimento Obra Módulo.csv",
      "level": 0,
      "url": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/a1366325-1071-4eeb-94bd-27915747b177/download/siget-contrato-empreendimento-obra-modulo.csv",
-     "size": 8110114,
+     "size": 8110111,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
      "dictionary": null,
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-21T12:23:23+00:00",
      "rows": 10517,
      "schema_kind": null,
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/a1366325-1071-4eeb-94bd-27915747b177/download/siget-contrato-empreendimento-obra-modulo.csv (Caused by ConnectTimeoutError(<HTTPSConn […]",
      "encodings": [
       "utf-8"
      ],
@@ -18525,11 +18474,11 @@
      "copy_failed": false,
      "sampled": false,
      "dictionary": null,
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-21T12:04:06+00:00",
      "rows": 2336,
      "schema_kind": "datastore",
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/caec5e88-c904-45e5-bde4-d7e96ef139b6/download/siget-contrato-moduloequipamento-subestacao.csv (Caused by ConnectTimeoutError(<HTTPSCo […]",
      "encodings": [
       "utf-8"
      ],
@@ -18562,17 +18511,17 @@
      "name": "SIGET - Contrato Módulo Geral Subestação Tipo Arranjo.csv",
      "level": 4,
      "url": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/4343dcda-284a-4ede-b3b9-e809ea18385c/download/siget-contrato-modulogeral-subestacao-tipoarranjo.csv",
-     "size": 86819,
+     "size": 86991,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
      "dictionary": null,
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-21T12:04:12+00:00",
      "rows": 539,
      "schema_kind": "datastore",
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/4343dcda-284a-4ede-b3b9-e809ea18385c/download/siget-contrato-modulogeral-subestacao-tipoarranjo.csv (Caused by ConnectTimeoutError(<H […]",
      "encodings": [
       "utf-8"
      ],
@@ -18605,17 +18554,17 @@
      "name": "SIGET - Contrato Módulo Linha Transmissão Subestação Origem Subestação Destino.csv",
      "level": 4,
      "url": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/89caca18-e9a8-484c-8772-c67b456d801a/download/siget-contrato-modulolinhatransmissao-subestacaoorigem-subestacaodestino.csv",
-     "size": 317541,
+     "size": 317546,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
      "dictionary": null,
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-21T12:04:19+00:00",
      "rows": 1177,
      "schema_kind": "datastore",
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/89caca18-e9a8-484c-8772-c67b456d801a/download/siget-contrato-modulolinhatransmissao-subestacaoorigem-subestacaodestino.csv (Caused by […]",
      "encodings": [
       "utf-8"
      ],
@@ -18654,11 +18603,11 @@
      "copy_failed": false,
      "sampled": false,
      "dictionary": null,
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-21T12:04:25+00:00",
      "rows": 6342,
      "schema_kind": "datastore",
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/7c4e7f67-b674-4223-89c5-83c95cea1450/download/siget-contrato-modulomanobra-subestacao-tipoarranjo.csv (Caused by ConnectTimeoutError( […]",
      "encodings": [
       "utf-8"
      ],
@@ -18691,17 +18640,17 @@
      "name": "SIGET - Resolução Contrato Agente.csv",
      "level": 4,
      "url": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/59ab6779-505e-4aa9-8641-3e07aca25699/download/siget-resolucao-contrato-agente.csv",
-     "size": 1832433,
+     "size": 1832459,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
      "dictionary": null,
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-21T12:04:35+00:00",
      "rows": 2219,
      "schema_kind": "datastore",
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/59ab6779-505e-4aa9-8641-3e07aca25699/download/siget-resolucao-contrato-agente.csv (Caused by ConnectTimeoutError(<HTTPSConnection(hos […]",
      "encodings": [
       "utf-8"
      ],
@@ -18758,17 +18707,17 @@
      "name": "SIGET - Contrato Agente.csv",
      "level": 0,
      "url": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/60e111c3-6ee1-412e-abe3-bc15af897537/download/siget-contrato-agente.csv",
-     "size": 90875,
+     "size": 90887,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
      "dictionary": null,
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-21T12:04:45+00:00",
      "rows": 452,
      "schema_kind": null,
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/60e111c3-6ee1-412e-abe3-bc15af897537/download/siget-contrato-agente.csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='dadosab […]",
      "encodings": [
       "cp1252"
      ],
@@ -18786,17 +18735,17 @@
      "name": "SIGET - Resolução Empreendimento Obra Módulo.csv",
      "level": 0,
      "url": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/1c345514-893d-44a1-8e7e-a9362137c356/download/siget-resolucao-empreendimento-obra-modulo.csv",
-     "size": 9124936,
+     "size": 9125379,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
      "dictionary": null,
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-21T12:04:54+00:00",
      "rows": 10950,
      "schema_kind": null,
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/1c345514-893d-44a1-8e7e-a9362137c356/download/siget-resolucao-empreendimento-obra-modulo.csv (Caused by ConnectTimeoutError(<HTTPSCon […]",
      "encodings": [
       "utf-8"
      ],
@@ -18814,17 +18763,17 @@
      "name": "SIGET - Resolução Módulo Equipamento Subestação.csv",
      "level": 0,
      "url": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/1d342bc9-4cbd-4c07-9cd4-02f6927175b9/download/siget-resolucao-moduloequipamento-subestacao.csv",
-     "size": 327385,
+     "size": 327382,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
      "dictionary": null,
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-21T12:05:05+00:00",
      "rows": 2031,
      "schema_kind": null,
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/1d342bc9-4cbd-4c07-9cd4-02f6927175b9/download/siget-resolucao-moduloequipamento-subestacao.csv (Caused by ConnectTimeoutError(<HTTPSC […]",
      "encodings": [
       "utf-8"
      ],
@@ -18848,11 +18797,11 @@
      "copy_failed": false,
      "sampled": false,
      "dictionary": null,
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-21T12:05:11+00:00",
      "rows": 533,
      "schema_kind": null,
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/1effe1be-c6ff-4ffb-93b6-ed74228edea1/download/siget-resolucao-modulogeral-subestacao-tipoarranjo.csv (Caused by ConnectTimeoutError(< […]",
      "encodings": [
       "utf-8"
      ],
@@ -18876,11 +18825,11 @@
      "copy_failed": false,
      "sampled": false,
      "dictionary": null,
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-21T12:05:16+00:00",
      "rows": 617,
      "schema_kind": null,
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/e5c1141e-c08c-46a5-bb55-68d66152033a/download/siget-resolucao-modulolinhatransmissao-subestacaoorigem-subestacaodestino.csv (Caused b […]",
      "encodings": [
       "utf-8"
      ],
@@ -18898,17 +18847,17 @@
      "name": "SIGET - Resolução Módulo Manobra Subestação Tipo Arranjo.csv",
      "level": 0,
      "url": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/4a6c2449-c073-4a4a-b639-4e5359a102bf/download/siget-resolucao-modulomanobra-subestacao-tipoarranjo.csv",
-     "size": 599984,
+     "size": 599988,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
      "dictionary": null,
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-21T12:05:22+00:00",
      "rows": 3770,
      "schema_kind": null,
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/4a6c2449-c073-4a4a-b639-4e5359a102bf/download/siget-resolucao-modulomanobra-subestacao-tipoarranjo.csv (Caused by ConnectTimeoutError […]",
      "encodings": [
       "utf-8"
      ],
@@ -18926,17 +18875,17 @@
      "name": "SIGET - Lista de Módulos Prévia - Reajuste RAP",
      "level": 0,
      "url": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/5e4e4916-fd70-44c7-a0eb-92bfb4efad6b/download/siget-lista-modulos-previa-reajuste-rap.csv",
-     "size": 27975461,
+     "size": 27417175,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
      "dictionary": null,
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-21T12:21:23+00:00",
      "rows": 48538,
      "schema_kind": null,
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/5e4e4916-fd70-44c7-a0eb-92bfb4efad6b/download/siget-lista-modulos-previa-reajuste-rap.csv (Caused by ConnectTimeoutError(<HTTPSConnec […]",
      "encodings": [
       "cp1252"
      ],
@@ -18954,17 +18903,17 @@
      "name": "SIGET - Novas Instalações em Operação Comercial",
      "level": 0,
      "url": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/ce4a2151-9348-42cd-afa7-ff1144387d08/download/siget-novas-instalacoes-operacao-comercial.csv",
-     "size": 160195,
+     "size": 176021,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
      "dictionary": null,
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-21T12:21:26+00:00",
      "rows": 455,
      "schema_kind": null,
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/ce4a2151-9348-42cd-afa7-ff1144387d08/download/siget-novas-instalacoes-operacao-comercial.csv (Caused by ConnectTimeoutError(<HTTPSCon […]",
      "encodings": [
       "cp1252"
      ],
@@ -18982,17 +18931,17 @@
      "name": "SIGET - Obras Concluídas sem Termo de Liberação Identificado",
      "level": 0,
      "url": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/f6e911b4-1db8-434a-88aa-6580681773b8/download/siget-obras-concluidas-sem-termo-liberacao-identificado.csv",
-     "size": 26499,
+     "size": 16558,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
      "dictionary": null,
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-21T12:21:30+00:00",
      "rows": 69,
      "schema_kind": null,
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/f6e911b4-1db8-434a-88aa-6580681773b8/download/siget-obras-concluidas-sem-termo-liberacao-identificado.csv (Caused by ConnectTimeoutEr […]",
      "encodings": [
       "cp1252"
      ],
@@ -19010,17 +18959,17 @@
      "name": "SIGET - Termo de Liberação do Reajuste RAP Em Processamento",
      "level": 0,
      "url": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/d381c304-8483-4974-8055-2dc08c740ddb/download/siget-termo-liberacao-reajuste-rap-em-processamento.csv",
-     "size": 163387,
+     "size": 175457,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
      "dictionary": null,
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-21T12:21:33+00:00",
      "rows": 492,
      "schema_kind": null,
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/d381c304-8483-4974-8055-2dc08c740ddb/download/siget-termo-liberacao-reajuste-rap-em-processamento.csv (Caused by ConnectTimeoutError( […]",
      "encodings": [
       "cp1252"
      ],
@@ -19038,17 +18987,17 @@
      "name": "SIGET - Termos de Liberação do Reajuste RAP Processado",
      "level": 0,
      "url": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/d7ba6cc7-b5dc-4acd-b38a-e9968cc0a649/download/siget-termo-liberacao-reajuste-rap-processado.csv",
-     "size": 4737875,
+     "size": 4733161,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
      "dictionary": null,
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-21T12:21:37+00:00",
      "rows": 14901,
      "schema_kind": null,
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/d7ba6cc7-b5dc-4acd-b38a-e9968cc0a649/download/siget-termo-liberacao-reajuste-rap-processado.csv (Caused by ConnectTimeoutError(<HTTPS […]",
      "encodings": [
       "cp1252"
      ],
@@ -19066,17 +19015,17 @@
      "name": "siget-lista-modulos-previa-reajuste-rap.parquet",
      "level": 0,
      "url": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/4a025d46-5e5e-4bb9-a63a-4f2ac90628d5/download/siget-lista-modulos-previa-reajuste-rap.parquet",
-     "size": 3324884,
+     "size": 3301260,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
      "dictionary": null,
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-21T12:03:09+00:00",
      "rows": 48538,
      "schema_kind": null,
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/4a025d46-5e5e-4bb9-a63a-4f2ac90628d5/download/siget-lista-modulos-previa-reajuste-rap.parquet (Caused by ConnectTimeoutError(<HTTPSCo […]",
      "encodings": [],
      "distinct_headers": 1,
      "conformance": null,
@@ -19321,7 +19270,7 @@
      "validated_at": null,
      "rows": null,
      "schema_kind": null,
-     "error": "TooManyRedirects: Exceeded 30 redirects.",
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/0ffe45bc-b0bc-4c18-99ab-e97e94841418/resource/e6cb4eb6-3ddb-4fc7-8780-29645f9b35cf/download/tarifasocial.csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='dadosabertos.ane […]",
      "encodings": null,
      "distinct_headers": null,
      "conformance": null,
@@ -19383,11 +19332,11 @@
       "url": "https://dadosabertos.aneel.gov.br/dataset/5a583f3e-1646-4f67-bf0f-69db4203e89e/resource/2d3478e0-8aa0-4cd4-81a7-5f8967cd8804/download/dd-tarifas-por-distribuidora.pdf",
       "page": "https://dadosabertos.aneel.gov.br/dataset/tarifas-distribuidoras-energia-eletrica/resource/2d3478e0-8aa0-4cd4-81a7-5f8967cd8804"
      },
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-21T12:21:55+00:00",
      "rows": 336175,
      "schema_kind": null,
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/5a583f3e-1646-4f67-bf0f-69db4203e89e/resource/fcf2906c-7c32-4b9b-a637-054e7a5234f4/download/tarifas-homologadas-distribuidoras-energia-eletrica.csv (Caused by ConnectTimeoutError( […]",
      "encodings": [
       "utf-8"
      ],
@@ -19398,23 +19347,15 @@
      "distributions": [
       {
        "id": "9af99ef4-376a-4493-a075-5e48ab4da51b",
-       "format": "parquet",
        "name": "tarifas-homologadas-distribuidoras-energia-eletrica.parquet",
-       "status": "ok",
-       "read_as": "parquet",
-       "same_columns": true,
-       "missing": [],
-       "extra": []
+       "format": "parquet",
+       "url": "https://dadosabertos.aneel.gov.br/dataset/5a583f3e-1646-4f67-bf0f-69db4203e89e/resource/9af99ef4-376a-4493-a075-5e48ab4da51b/download/tarifas-homologadas-distribuidoras-energia-eletrica.parquet"
       },
       {
        "id": "cfad8fce-5a1c-4f43-a1cd-6aaf415c22dd",
-       "format": "xml",
        "name": "tarifas-homologadas-distribuidoras-energia-eletrica.xml",
-       "status": "ok",
-       "read_as": "xml",
-       "same_columns": true,
-       "missing": [],
-       "extra": []
+       "format": "xml",
+       "url": "https://dadosabertos.aneel.gov.br/dataset/5a583f3e-1646-4f67-bf0f-69db4203e89e/resource/cfad8fce-5a1c-4f43-a1cd-6aaf415c22dd/download/tarifas-homologadas-distribuidoras-energia-eletrica.xml"
       }
      ],
      "schema_files": {
@@ -19447,7 +19388,7 @@
      "name": "termo-intimacao",
      "level": 4,
      "url": "https://dadosabertos.aneel.gov.br/dataset/e8d03b9e-3717-46dc-b0c4-c33d3bf80b10/resource/186f7895-2d71-4c68-93c9-57de0e5c5498/download/termo-intimacao.csv",
-     "size": 159370,
+     "size": 160095,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
@@ -19461,11 +19402,11 @@
       "url": "https://dadosabertos.aneel.gov.br/dataset/e8d03b9e-3717-46dc-b0c4-c33d3bf80b10/resource/fa22f7f1-2a20-4168-9234-9d14d0fb955c/download/dm-termo-de-intimacao-ti.pdf",
       "page": "https://dadosabertos.aneel.gov.br/dataset/termo-de-intimacao-ti/resource/fa22f7f1-2a20-4168-9234-9d14d0fb955c"
      },
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-14T20:55:47+00:00",
      "rows": 436,
      "schema_kind": "datastore",
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/e8d03b9e-3717-46dc-b0c4-c33d3bf80b10/resource/186f7895-2d71-4c68-93c9-57de0e5c5498/download/termo-intimacao.csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='dadosabertos. […]",
      "encodings": [
       "utf-8"
      ],
@@ -19537,7 +19478,7 @@
      "name": "termo-notificacao.csv",
      "level": 4,
      "url": "https://dadosabertos.aneel.gov.br/dataset/f72dd455-ef2b-4922-862f-e9e59f999ded/resource/3aec3f42-5004-44e1-8b9c-4562084196f6/download/termo-notificacao.csv",
-     "size": 850606,
+     "size": 852352,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
@@ -19551,11 +19492,11 @@
       "url": "https://dadosabertos.aneel.gov.br/dataset/f72dd455-ef2b-4922-862f-e9e59f999ded/resource/f54d6c11-47af-4cb3-be14-f59239b0942c/download/dm-termo-de-notificacao.pdf",
       "page": "https://dadosabertos.aneel.gov.br/dataset/termo-de-notificacao/resource/f54d6c11-47af-4cb3-be14-f59239b0942c"
      },
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-14T20:55:47+00:00",
      "rows": 2639,
      "schema_kind": "datastore",
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/f72dd455-ef2b-4922-862f-e9e59f999ded/resource/3aec3f42-5004-44e1-8b9c-4562084196f6/download/termo-notificacao.csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='dadosaberto […]",
      "encodings": [
       "utf-8"
      ],
@@ -19592,17 +19533,9 @@
      "distributions": [
       {
        "id": "89e5fd20-0e22-45ee-9f5e-49f8b12b9119",
-       "format": "xml",
        "name": "termo-notificacao.xml",
-       "status": "ok",
-       "read_as": "xml",
-       "same_columns": false,
-       "missing": [],
-       "extra": [
-        "codfiscalizacao"
-       ],
-       "spelling": {},
-       "spelling_only": false
+       "format": "xml",
+       "url": "https://dadosabertos.aneel.gov.br/dataset/f72dd455-ef2b-4922-862f-e9e59f999ded/resource/89e5fd20-0e22-45ee-9f5e-49f8b12b9119/download/termo-notificacao.xml"
       }
      ],
      "schema_files": {
@@ -19676,7 +19609,7 @@
      "name": "tipe-principal.csv",
      "level": 1,
      "url": "https://dadosabertos.aneel.gov.br/dataset/34ea9837-61d5-4585-9968-0a3862eff8f8/resource/84ba04eb-0a82-423c-9aac-aab4ce8102a3/download/tipe-principal.csv",
-     "size": 61676,
+     "size": 61763,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
@@ -19690,11 +19623,11 @@
       "url": "https://dadosabertos.aneel.gov.br/dataset/34ea9837-61d5-4585-9968-0a3862eff8f8/resource/4b3b970f-25f7-41c4-8355-77faaae9f94b/download/dm-termos-de-intimacao-das-penas-dos-editais-tipe-principal.pdf",
       "page": "https://dadosabertos.aneel.gov.br/dataset/termos-de-intimacao-das-penas-dos-editais-tipe/resource/4b3b970f-25f7-41c4-8355-77faaae9f94b"
      },
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-14T20:55:48+00:00",
      "rows": 201,
      "schema_kind": "extracted",
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/34ea9837-61d5-4585-9968-0a3862eff8f8/resource/84ba04eb-0a82-423c-9aac-aab4ce8102a3/download/tipe-principal.csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='dadosabertos.a […]",
      "encodings": [
       "utf-8"
      ],
@@ -19740,7 +19673,7 @@
      "name": "tipe-advertencia.csv",
      "level": 1,
      "url": "https://dadosabertos.aneel.gov.br/dataset/34ea9837-61d5-4585-9968-0a3862eff8f8/resource/9914bb13-27a9-45c0-8d31-ae2473fbecc4/download/tipe-advertencia.csv",
-     "size": 15247,
+     "size": 15509,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
@@ -19754,11 +19687,11 @@
       "url": "https://dadosabertos.aneel.gov.br/dataset/34ea9837-61d5-4585-9968-0a3862eff8f8/resource/60c90c06-4983-4c79-a5a0-545e2f354560/download/dm-termos-de-intimacao-das-penas-dos-editais-tipe-advertencia.pdf",
       "page": "https://dadosabertos.aneel.gov.br/dataset/termos-de-intimacao-das-penas-dos-editais-tipe/resource/60c90c06-4983-4c79-a5a0-545e2f354560"
      },
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-14T20:55:48+00:00",
      "rows": 100,
      "schema_kind": "extracted",
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/34ea9837-61d5-4585-9968-0a3862eff8f8/resource/9914bb13-27a9-45c0-8d31-ae2473fbecc4/download/tipe-advertencia.csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='dadosabertos […]",
      "encodings": [
       "utf-8"
      ],
@@ -19826,7 +19759,7 @@
      "name": "tipe-multa.csv",
      "level": 1,
      "url": "https://dadosabertos.aneel.gov.br/dataset/34ea9837-61d5-4585-9968-0a3862eff8f8/resource/0e3cb385-65d2-4b9e-ae50-f1e217e4e3bf/download/tipe-multa.csv",
-     "size": 55066,
+     "size": 55913,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
@@ -19840,11 +19773,11 @@
       "url": "https://dadosabertos.aneel.gov.br/dataset/34ea9837-61d5-4585-9968-0a3862eff8f8/resource/a3ad3084-62b6-4ade-8f64-b41bfb356383/download/dm-termos-de-intimacao-das-penas-dos-editais-tipe-multa.pdf",
       "page": "https://dadosabertos.aneel.gov.br/dataset/termos-de-intimacao-das-penas-dos-editais-tipe/resource/a3ad3084-62b6-4ade-8f64-b41bfb356383"
      },
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-14T20:55:49+00:00",
      "rows": 286,
      "schema_kind": "extracted",
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/34ea9837-61d5-4585-9968-0a3862eff8f8/resource/0e3cb385-65d2-4b9e-ae50-f1e217e4e3bf/download/tipe-multa.csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='dadosabertos.aneel […]",
      "encodings": [
       "utf-8"
      ],
@@ -19915,7 +19848,7 @@
      "name": "tipe-suspensao.csv",
      "level": 1,
      "url": "https://dadosabertos.aneel.gov.br/dataset/34ea9837-61d5-4585-9968-0a3862eff8f8/resource/d4549533-b969-43fa-a1d4-7b75d7868a03/download/tipe-suspensao.csv",
-     "size": 11793,
+     "size": 11875,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
@@ -19929,11 +19862,11 @@
       "url": "https://dadosabertos.aneel.gov.br/dataset/34ea9837-61d5-4585-9968-0a3862eff8f8/resource/8d89f775-d70f-4337-851e-5e8f80427a1e/download/dm-termos-de-intimacao-das-penas-dos-editais-tipe-suspensao.pdf",
       "page": "https://dadosabertos.aneel.gov.br/dataset/termos-de-intimacao-das-penas-dos-editais-tipe/resource/8d89f775-d70f-4337-851e-5e8f80427a1e"
      },
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-14T20:55:50+00:00",
      "rows": 84,
      "schema_kind": "extracted",
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/34ea9837-61d5-4585-9968-0a3862eff8f8/resource/d4549533-b969-43fa-a1d4-7b75d7868a03/download/tipe-suspensao.csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='dadosabertos.a […]",
      "encodings": [
       "utf-8"
      ],
@@ -19991,7 +19924,7 @@
      "name": "tipe-inidoneidade.csv",
      "level": 1,
      "url": "https://dadosabertos.aneel.gov.br/dataset/34ea9837-61d5-4585-9968-0a3862eff8f8/resource/18c5fcae-1b7f-40a4-b092-d47344d4d195/download/tipe-inidoneidade.csv",
-     "size": 11227,
+     "size": 11309,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
@@ -20005,11 +19938,11 @@
       "url": "https://dadosabertos.aneel.gov.br/dataset/34ea9837-61d5-4585-9968-0a3862eff8f8/resource/4ac24b5d-38be-4487-84c5-0883fd458ec0/download/dm-termos-de-intimacao-das-penas-dos-editais-tipe-inidoneidade.pdf",
       "page": "https://dadosabertos.aneel.gov.br/dataset/termos-de-intimacao-das-penas-dos-editais-tipe/resource/4ac24b5d-38be-4487-84c5-0883fd458ec0"
      },
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-14T20:55:51+00:00",
      "rows": 79,
      "schema_kind": "extracted",
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/34ea9837-61d5-4585-9968-0a3862eff8f8/resource/18c5fcae-1b7f-40a4-b092-d47344d4d195/download/tipe-inidoneidade.csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='dadosaberto […]",
      "encodings": [
       "utf-8"
      ],
@@ -20088,7 +20021,7 @@
      "name": "taxa-fiscalizacao-servicos-energia-eletrica.csv",
      "level": 1,
      "url": "https://dadosabertos.aneel.gov.br/dataset/738e425b-5554-4fe4-8a8a-2d163308e9ff/resource/3ff1ab0a-0d0c-4fc6-b52e-050ee6ea19bd/download/taxa-fiscalizacao-servicos-energia-eletrica.csv",
-     "size": 6494068,
+     "size": 6410452,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
@@ -20102,11 +20035,11 @@
       "url": "https://dadosabertos.aneel.gov.br/dataset/738e425b-5554-4fe4-8a8a-2d163308e9ff/resource/e05c1c73-381a-4f54-a30a-ab90718a1c20/download/dm-taxafiscalizacaoservicosenergiaeletrica.pdf",
       "page": "https://dadosabertos.aneel.gov.br/dataset/tfsee/resource/e05c1c73-381a-4f54-a30a-ab90718a1c20"
      },
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-12-21T12:22:10+00:00",
      "rows": 32965,
      "schema_kind": null,
-     "error": null,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/738e425b-5554-4fe4-8a8a-2d163308e9ff/resource/3ff1ab0a-0d0c-4fc6-b52e-050ee6ea19bd/download/taxa-fiscalizacao-servicos-energia-eletrica.csv (Caused by ConnectTimeoutError(<HTTPSCo […]",
      "encodings": [
       "cp1252"
      ],
@@ -20163,7 +20096,7 @@
      "validated_at": null,
      "rows": null,
      "schema_kind": null,
-     "error": "TooManyRedirects: Exceeded 30 redirects.",
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/7cd37711-c998-453b-abf6-ebd6144d0565/resource/9058805d-f9bc-4a33-b88a-942475284114/download/fiscaltransmissaodistribuicao.csv (Caused by ConnectTimeoutError(<HTTPSConnection(host= […]",
      "encodings": null,
      "distinct_headers": null,
      "conformance": null,
@@ -20247,6 +20180,17 @@
  ],
  "unreadable": [
   {
+   "dataset": "auto-de-infracao",
+   "title": "Auto de Infração",
+   "file": "auto-infracao.csv",
+   "id": "f221158a-93a3-423f-b794-4312b6985a24",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/4d690c9d-8158-4b04-ae44-7d3de8616271/resource/f221158a-93a3-423f-b794-4312b6985a24/download/auto-infracao.csv",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/4d690c9d-8158-4b04-ae44-7d3de8616271/resource/f221158a-93a3-423f-b794-4312b6985"
+  },
+  {
    "dataset": "autos-de-infracao-cadastrados-pelas-areas-de-fiscalizacao-modelo-vigente-ate-2015",
    "title": "Autos de infração cadastrados pelas áreas de fiscalização (descontinuado)",
    "file": "AutoInfracaoCadastrado.csv",
@@ -20254,8 +20198,30 @@
    "url": "https://dadosabertos.aneel.gov.br/dataset/eb0360f1-0d5d-4961-8311-97edde216fe9/resource/cc651c68-a8e6-485f-b1c0-ac36aab0ca47/download/autoinfracaocadastrado.csv",
    "host": "dadosabertos.aneel.gov.br",
    "status": "error",
-   "reason": "redirect loop",
-   "detail": "TooManyRedirects: Exceeded 30 redirects."
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/eb0360f1-0d5d-4961-8311-97edde216fe9/resource/cc651c68-a8e6-485f-b1c0-ac36aab0c"
+  },
+  {
+   "dataset": "bandeiras-tarifarias",
+   "title": "Bandeiras Tarifárias",
+   "file": "Bandeira Tarifária - Acionamento",
+   "id": "0591b8f6-fe54-437b-b72b-1aa2efd46e42",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/7f43a020-6dc5-44b8-80b4-d97eaa94436c/resource/0591b8f6-fe54-437b-b72b-1aa2efd46e42/download/bandeira-tarifaria-acionamento.csv",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/7f43a020-6dc5-44b8-80b4-d97eaa94436c/resource/0591b8f6-fe54-437b-b72b-1aa2efd46"
+  },
+  {
+   "dataset": "bandeiras-tarifarias",
+   "title": "Bandeiras Tarifárias",
+   "file": "Bandeira Tarifária - Conta Bandeira",
+   "id": "e62b61dd-0a27-41b6-b1d2-19faa6c61501",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/7f43a020-6dc5-44b8-80b4-d97eaa94436c/resource/e62b61dd-0a27-41b6-b1d2-19faa6c61501/download/bandeira-tarifaria-conta-bandeira.csv",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/7f43a020-6dc5-44b8-80b4-d97eaa94436c/resource/e62b61dd-0a27-41b6-b1d2-19faa6c61"
   },
   {
    "dataset": "base-de-dados-geografica-da-distribuidora-bdgd",
@@ -20266,7 +20232,7 @@
    "host": "dadosabertos.aneel.gov.br",
    "status": "error",
    "reason": "Timeout",
-   "detail": "ReadTimeoutError: HTTPSConnectionPool(host=…, port=443): Read timed out."
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/4459e483-451f-4444-8022-bd8b5eac05c5/resource/3ae4d382-7072-4b08-90a4-dcd187a2e"
   },
   {
    "dataset": "compensacao-financeira-royalties",
@@ -20276,8 +20242,30 @@
    "url": "https://dadosabertos.aneel.gov.br/dataset/39fc299f-26ad-456a-a756-2845ca69568e/resource/3f60c1f9-f4a5-411e-b4bd-9559b59f62d3/download/compensacaofinanceira.csv",
    "host": "dadosabertos.aneel.gov.br",
    "status": "error",
-   "reason": "redirect loop",
-   "detail": "TooManyRedirects: Exceeded 30 redirects."
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/39fc299f-26ad-456a-a756-2845ca69568e/resource/3f60c1f9-f4a5-411e-b4bd-9559b59f6"
+  },
+  {
+   "dataset": "componentes-tarifarias",
+   "title": "Componentes Tarifárias",
+   "file": "componentes-tarifarias-2025.csv",
+   "id": "a4060165-3a0c-404f-926c-83901088b67c",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/613e6b74-1a4b-4c48-a231-096815e96bd5/resource/a4060165-3a0c-404f-926c-83901088b67c/download/componentes-tarifarias-2025.csv",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/613e6b74-1a4b-4c48-a231-096815e96bd5/resource/a4060165-3a0c-404f-926c-83901088b"
+  },
+  {
+   "dataset": "componentes-tarifarias",
+   "title": "Componentes Tarifárias",
+   "file": "componentes-tarifarias-2026.csv",
+   "id": "e8717aa8-2521-453f-bf16-fbb9a16eea39",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/613e6b74-1a4b-4c48-a231-096815e96bd5/resource/e8717aa8-2521-453f-bf16-fbb9a16eea39/download/componentes-tarifarias-2026.csv",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/613e6b74-1a4b-4c48-a231-096815e96bd5/resource/e8717aa8-2521-453f-bf16-fbb9a16ee"
   },
   {
    "dataset": "desempenho-das-concessionarias-de-transmissao",
@@ -20287,8 +20275,8 @@
    "url": "https://dadosabertos.aneel.gov.br/dataset/2b26eeff-b2c2-4511-8fd5-1e6920d7d7be/resource/c46cae4c-3434-464a-9a31-b6eedcdb8f77/download/desempenhoconcessionaria.csv",
    "host": "dadosabertos.aneel.gov.br",
    "status": "error",
-   "reason": "redirect loop",
-   "detail": "TooManyRedirects: Exceeded 30 redirects."
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/2b26eeff-b2c2-4511-8fd5-1e6920d7d7be/resource/c46cae4c-3434-464a-9a31-b6eedcdb8"
   },
   {
    "dataset": "fiscalizacao-economica-e-financeira",
@@ -20298,8 +20286,8 @@
    "url": "https://dadosabertos.aneel.gov.br/dataset/d44a7879-fff1-4921-b093-0839a95baade/resource/60a1d50d-78c1-41c7-86ec-d1511e436ce3/download/fiscaleconomicafinanceira.csv",
    "host": "dadosabertos.aneel.gov.br",
    "status": "error",
-   "reason": "redirect loop",
-   "detail": "TooManyRedirects: Exceeded 30 redirects."
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/d44a7879-fff1-4921-b093-0839a95baade/resource/60a1d50d-78c1-41c7-86ec-d1511e436"
   },
   {
    "dataset": "geracao",
@@ -20309,8 +20297,8 @@
    "url": "https://dadosabertos.aneel.gov.br/dataset/26803a1c-f669-4a80-9f4b-4bcba24f8f43/resource/f27d877d-a44b-42ad-ac05-4d78ef21af6b/download/fiscalizacaogeracao.csv",
    "host": "dadosabertos.aneel.gov.br",
    "status": "error",
-   "reason": "redirect loop",
-   "detail": "TooManyRedirects: Exceeded 30 redirects."
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/26803a1c-f669-4a80-9f4b-4bcba24f8f43/resource/f27d877d-a44b-42ad-ac05-4d78ef21a"
   },
   {
    "dataset": "indicadores-quantitativos-modelo-vigente-ate-2015",
@@ -20320,8 +20308,173 @@
    "url": "https://dadosabertos.aneel.gov.br/dataset/5a01baab-2890-4675-ad29-809ab364b0b6/resource/e54ae6ed-0e4d-4fa8-b76f-7aa954c63d4c/download/fiscalindicadorquantitativo.csv",
    "host": "dadosabertos.aneel.gov.br",
    "status": "error",
-   "reason": "redirect loop",
-   "detail": "TooManyRedirects: Exceeded 30 redirects."
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/5a01baab-2890-4675-ad29-809ab364b0b6/resource/e54ae6ed-0e4d-4fa8-b76f-7aa954c63"
+  },
+  {
+   "dataset": "liberacao-para-operacao-comercial-de-empreendimentos-de-geracao",
+   "title": "Liberação para operação comercial de empreendimentos de geração",
+   "file": "detalhado-unidades-geradoras-liberadas-operacao-comercial.csv",
+   "id": "75419902-c692-498b-a6ef-85f6d4beb5b2",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/2b2ace01-5692-4636-8c99-2a84ff094f4f/resource/75419902-c692-498b-a6ef-85f6d4beb5b2/download/unidades-geradoras-liberadas-operacao-comercial-detalhado.csv",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/2b2ace01-5692-4636-8c99-2a84ff094f4f/resource/75419902-c692-498b-a6ef-85f6d4beb"
+  },
+  {
+   "dataset": "liberacao-para-operacao-comercial-de-empreendimentos-de-geracao",
+   "title": "Liberação para operação comercial de empreendimentos de geração",
+   "file": "resumido-unidades-geradoras-liberadas-operacao-comercial.csv",
+   "id": "60b47530-6189-445f-acfa-882cb43bef8d",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/2b2ace01-5692-4636-8c99-2a84ff094f4f/resource/60b47530-6189-445f-acfa-882cb43bef8d/download/unidades-geradoras-liberadas-operacao-comercial-resumido.csv",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/2b2ace01-5692-4636-8c99-2a84ff094f4f/resource/60b47530-6189-445f-acfa-882cb43be"
+  },
+  {
+   "dataset": "manifestacoes-no-1o-e-2o-niveis-da-distribuidora",
+   "title": "Manifestações no 1° e 2° nível da Distribuidora",
+   "file": "manifestacoes-n1e2-distribuidoras-2010-2022.zip",
+   "id": "6c3e074c-d9ab-4840-8c6c-7993faa36ddb",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/6c3e074c-d9ab-4840-8c6c-7993faa36ddb/download/manifestacoes-1-2-niveis-distribuidora-2010-2022.zip",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/6c3e074c-d9ab-4840-8c6c-7993faa36"
+  },
+  {
+   "dataset": "manifestacoes-no-1o-e-2o-niveis-da-distribuidora",
+   "title": "Manifestações no 1° e 2° nível da Distribuidora",
+   "file": "manifestacoes-n1e2-distribuidoras-2023.zip",
+   "id": "426f4fb2-6a89-452a-8236-cc48153ee607",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/426f4fb2-6a89-452a-8236-cc48153ee607/download/manifestacoes-1-2-niveis-distribuidora-2023.zip",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/426f4fb2-6a89-452a-8236-cc48153ee"
+  },
+  {
+   "dataset": "manifestacoes-no-1o-e-2o-niveis-da-distribuidora",
+   "title": "Manifestações no 1° e 2° nível da Distribuidora",
+   "file": "manifestacoes-n1e2-distribuidoras-2024.zip",
+   "id": "4af32411-da8b-492c-ae15-8f615e35d2e2",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/4af32411-da8b-492c-ae15-8f615e35d2e2/download/manifestacoes-1-2-niveis-distribuidora-2024.zip",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/4af32411-da8b-492c-ae15-8f615e35d"
+  },
+  {
+   "dataset": "manifestacoes-no-1o-e-2o-niveis-da-distribuidora",
+   "title": "Manifestações no 1° e 2° nível da Distribuidora",
+   "file": "manifestacoes-n1e2-distribuidoras-2025.zip",
+   "id": "83839c4e-78f9-4f68-bcb7-51dcfcf05c9c",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/83839c4e-78f9-4f68-bcb7-51dcfcf05c9c/download/manifestacoes-1-2-niveis-distribuidora-2025.zip",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/83839c4e-78f9-4f68-bcb7-51dcfcf05"
+  },
+  {
+   "dataset": "manifestacoes-no-1o-e-2o-niveis-da-distribuidora",
+   "title": "Manifestações no 1° e 2° nível da Distribuidora",
+   "file": "manifestacoes-n1e2-distribuidoras-2026.zip",
+   "id": "8c42c510-6549-4285-817c-58738914be19",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/8c42c510-6549-4285-817c-58738914be19/download/manifestacoes-1-2-niveis-distribuidora-2026.zip",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/8c42c510-6549-4285-817c-58738914b"
+  },
+  {
+   "dataset": "manifestacoes-no-1o-e-2o-niveis-da-distribuidora",
+   "title": "Manifestações no 1° e 2° nível da Distribuidora",
+   "file": "manifestacoes-1-2-niveis-distribuidora-2010-2022.parquet",
+   "id": "290433a8-a5f8-4117-a450-44d3e62ead22",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/290433a8-a5f8-4117-a450-44d3e62ead22/download/manifestacoes-1-2-niveis-distribuidora-2010-2022.parquet",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/290433a8-a5f8-4117-a450-44d3e62ea"
+  },
+  {
+   "dataset": "manifestacoes-no-1o-e-2o-niveis-da-distribuidora",
+   "title": "Manifestações no 1° e 2° nível da Distribuidora",
+   "file": "manifestacoes-1-2-niveis-distribuidora-2023.parquet",
+   "id": "908f7282-7a43-41e9-8303-edcab69c2706",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/908f7282-7a43-41e9-8303-edcab69c2706/download/manifestacoes-1-2-niveis-distribuidora-2023.parquet",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/908f7282-7a43-41e9-8303-edcab69c2"
+  },
+  {
+   "dataset": "manifestacoes-no-1o-e-2o-niveis-da-distribuidora",
+   "title": "Manifestações no 1° e 2° nível da Distribuidora",
+   "file": "manifestacoes-1-2-niveis-distribuidora-2024.parquet",
+   "id": "0060645e-c42c-454d-af8c-f0c06b0988ab",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/0060645e-c42c-454d-af8c-f0c06b0988ab/download/manifestacoes-1-2-niveis-distribuidora-2024.parquet",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/0060645e-c42c-454d-af8c-f0c06b098"
+  },
+  {
+   "dataset": "manifestacoes-no-1o-e-2o-niveis-da-distribuidora",
+   "title": "Manifestações no 1° e 2° nível da Distribuidora",
+   "file": "manifestacoes-1-2-niveis-distribuidora-2025.parquet",
+   "id": "a9ea21c7-1b2b-4c91-97b4-3d9732c77cec",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/a9ea21c7-1b2b-4c91-97b4-3d9732c77cec/download/manifestacoes-1-2-niveis-distribuidora-2025.parquet",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/a9ea21c7-1b2b-4c91-97b4-3d9732c77"
+  },
+  {
+   "dataset": "manifestacoes-no-1o-e-2o-niveis-da-distribuidora",
+   "title": "Manifestações no 1° e 2° nível da Distribuidora",
+   "file": "manifestacoes-1-2-niveis-distribuidora-2026.parquet",
+   "id": "d0f619ef-1bbe-40d1-849c-35b47172df8e",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/d0f619ef-1bbe-40d1-849c-35b47172df8e/download/manifestacoes-1-2-niveis-distribuidora-2026.parquet",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/364859a2-7cb8-45ea-9c88-b4392516a6ba/resource/d0f619ef-1bbe-40d1-849c-35b47172d"
+  },
+  {
+   "dataset": "ouvidoria-setorial-aneel",
+   "title": "Ouvidoria Setorial ANEEL",
+   "file": "ouvidoria-aneel-2025",
+   "id": "93d50388-a4dd-4c31-a9e6-065ade8078f3",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/1206d323-ad8c-46c6-bc2d-9b731e42ee26/resource/93d50388-a4dd-4c31-a9e6-065ade8078f3/download/ouvidoria-aneel-2025.csv",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/1206d323-ad8c-46c6-bc2d-9b731e42ee26/resource/93d50388-a4dd-4c31-a9e6-065ade807"
+  },
+  {
+   "dataset": "ouvidoria-setorial-aneel",
+   "title": "Ouvidoria Setorial ANEEL",
+   "file": "ouvidoria-aneel-2026",
+   "id": "1ee51181-9d1f-40f1-ae6e-61719d276b28",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/1206d323-ad8c-46c6-bc2d-9b731e42ee26/resource/1ee51181-9d1f-40f1-ae6e-61719d276b28/download/ouvidoria-aneel-2026.csv",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/1206d323-ad8c-46c6-bc2d-9b731e42ee26/resource/1ee51181-9d1f-40f1-ae6e-61719d276"
+  },
+  {
+   "dataset": "pautas-e-atas-das-reunioes-publicas-da-diretoria",
+   "title": "Pautas e Atas das Reuniões Publicas da Diretoria",
+   "file": "pautas-atas-reunioes-publicas-diretoria.csv",
+   "id": "43386a8b-4781-44ec-a082-fa7fdfe33186",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/a9fb5b4b-59ca-4be8-9690-876d9547271d/resource/43386a8b-4781-44ec-a082-fa7fdfe33186/download/pautas-atas-reunioes-publicas-diretoria.csv",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/a9fb5b4b-59ca-4be8-9690-876d9547271d/resource/43386a8b-4781-44ec-a082-fa7fdfe33"
   },
   {
    "dataset": "projetos-de-p-d-temas-estrategicos",
@@ -20331,8 +20484,8 @@
    "url": "https://dadosabertos.aneel.gov.br/dataset/2df0845e-d782-413a-85fc-4cd79d66c34d/resource/8b4971ab-f750-4739-9059-678ab2ebeb23/download/pesquisadesenvolvimentotema.csv",
    "host": "dadosabertos.aneel.gov.br",
    "status": "error",
-   "reason": "redirect loop",
-   "detail": "TooManyRedirects: Exceeded 30 redirects."
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/2df0845e-d782-413a-85fc-4cd79d66c34d/resource/8b4971ab-f750-4739-9059-678ab2ebe"
   },
   {
    "dataset": "projetos-por-tipologia",
@@ -20342,8 +20495,8 @@
    "url": "https://dadosabertos.aneel.gov.br/dataset/8ea45cdf-0031-44c8-9524-e400aaf86a06/resource/2824cf06-c04c-4d37-b5b3-07a501b89503/download/novoprojeto.csv",
    "host": "dadosabertos.aneel.gov.br",
    "status": "error",
-   "reason": "redirect loop",
-   "detail": "TooManyRedirects: Exceeded 30 redirects."
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/8ea45cdf-0031-44c8-9524-e400aaf86a06/resource/2824cf06-c04c-4d37-b5b3-07a501b89"
   },
   {
    "dataset": "projetos-res-n-316-2008-219-2006-e-anteriores",
@@ -20353,8 +20506,8 @@
    "url": "https://dadosabertos.aneel.gov.br/dataset/77ec79dc-9ef0-4e50-8dfc-7c3bc7c26caf/resource/cf7ad81b-ffcd-4252-9719-86fe4cec593b/download/pesquisadesenvolvimentoprojeto.csv",
    "host": "dadosabertos.aneel.gov.br",
    "status": "error",
-   "reason": "redirect loop",
-   "detail": "TooManyRedirects: Exceeded 30 redirects."
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/77ec79dc-9ef0-4e50-8dfc-7c3bc7c26caf/resource/cf7ad81b-ffcd-4252-9719-86fe4cec5"
   },
   {
    "dataset": "projetos-retornos-e-investimentos",
@@ -20364,8 +20517,360 @@
    "url": "https://dadosabertos.aneel.gov.br/dataset/dbe863ff-f27f-49bf-ad07-84eddb1629ba/resource/862a0727-0dd1-4318-96fd-711b84360bb4/download/projetoretornoinvestimento.csv",
    "host": "dadosabertos.aneel.gov.br",
    "status": "error",
-   "reason": "redirect loop",
-   "detail": "TooManyRedirects: Exceeded 30 redirects."
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/dbe863ff-f27f-49bf-ad07-84eddb1629ba/resource/862a0727-0dd1-4318-96fd-711b84360"
+  },
+  {
+   "dataset": "ralie-relatorio-de-acompanhamento-da-expansao-da-oferta-de-geracao-de-energia-eletrica",
+   "title": "RALIE – Relatório de Acompanhamento da Expansão da Oferta de Geração de Energia Elétrica",
+   "file": "ralie-usina-atual.csv",
+   "id": "4a615df8-4c25-48fa-bbea-873a36a79518",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/57e4b8b5-a5db-40e6-9901-27ca629d0477/resource/4a615df8-4c25-48fa-bbea-873a36a79518/download/ralie-usina-atual.csv",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/57e4b8b5-a5db-40e6-9901-27ca629d0477/resource/4a615df8-4c25-48fa-bbea-873a36a79"
+  },
+  {
+   "dataset": "ralie-relatorio-de-acompanhamento-da-expansao-da-oferta-de-geracao-de-energia-eletrica",
+   "title": "RALIE – Relatório de Acompanhamento da Expansão da Oferta de Geração de Energia Elétrica",
+   "file": "ralie-usina-historico.zip",
+   "id": "6b476bbe-e269-4133-a808-5309860cffb6",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/57e4b8b5-a5db-40e6-9901-27ca629d0477/resource/6b476bbe-e269-4133-a808-5309860cffb6/download/ralie-usina-historico.zip",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/57e4b8b5-a5db-40e6-9901-27ca629d0477/resource/6b476bbe-e269-4133-a808-5309860cf"
+  },
+  {
+   "dataset": "ralie-relatorio-de-acompanhamento-da-expansao-da-oferta-de-geracao-de-energia-eletrica",
+   "title": "RALIE – Relatório de Acompanhamento da Expansão da Oferta de Geração de Energia Elétrica",
+   "file": "ralie-unidade-geradora-atual.csv",
+   "id": "8a794ee4-3d41-4ce7-a80a-ae7702a16b7b",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/57e4b8b5-a5db-40e6-9901-27ca629d0477/resource/8a794ee4-3d41-4ce7-a80a-ae7702a16b7b/download/ralie-unidade-geradora-atual.csv",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/57e4b8b5-a5db-40e6-9901-27ca629d0477/resource/8a794ee4-3d41-4ce7-a80a-ae7702a16"
+  },
+  {
+   "dataset": "ralie-relatorio-de-acompanhamento-da-expansao-da-oferta-de-geracao-de-energia-eletrica",
+   "title": "RALIE – Relatório de Acompanhamento da Expansão da Oferta de Geração de Energia Elétrica",
+   "file": "ralie-unidade-geradora-historico.zip",
+   "id": "f08f3f8f-db6f-4c3b-9f4f-7179d099c255",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/57e4b8b5-a5db-40e6-9901-27ca629d0477/resource/f08f3f8f-db6f-4c3b-9f4f-7179d099c255/download/ralie-unidade-geradora-historico.zip",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/57e4b8b5-a5db-40e6-9901-27ca629d0477/resource/f08f3f8f-db6f-4c3b-9f4f-7179d099c"
+  },
+  {
+   "dataset": "ralie-relatorio-de-acompanhamento-da-expansao-da-oferta-de-geracao-de-energia-eletrica",
+   "title": "RALIE – Relatório de Acompanhamento da Expansão da Oferta de Geração de Energia Elétrica",
+   "file": "ralie-leilao-atual.csv",
+   "id": "2e47d5a5-ec9c-4f9e-b58d-08fcf37461f4",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/57e4b8b5-a5db-40e6-9901-27ca629d0477/resource/2e47d5a5-ec9c-4f9e-b58d-08fcf37461f4/download/ralie-leilao-atual.csv",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/57e4b8b5-a5db-40e6-9901-27ca629d0477/resource/2e47d5a5-ec9c-4f9e-b58d-08fcf3746"
+  },
+  {
+   "dataset": "ralie-relatorio-de-acompanhamento-da-expansao-da-oferta-de-geracao-de-energia-eletrica",
+   "title": "RALIE – Relatório de Acompanhamento da Expansão da Oferta de Geração de Energia Elétrica",
+   "file": "ralie-leilao-historico.zip",
+   "id": "c8adddf9-bed6-4f25-989d-69e463fa0ade",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/57e4b8b5-a5db-40e6-9901-27ca629d0477/resource/c8adddf9-bed6-4f25-989d-69e463fa0ade/download/ralie-leilao-historico.zip",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/57e4b8b5-a5db-40e6-9901-27ca629d0477/resource/c8adddf9-bed6-4f25-989d-69e463fa0"
+  },
+  {
+   "dataset": "relacao-de-empreendimentos-de-geracao-distribuida",
+   "title": "Relação de empreendimentos de Mini e Micro Geração Distribuída",
+   "file": "empreendimento-geracao-distribuida.zip",
+   "id": "b1bd71e7-d0ad-4214-9053-cbd58e9564a7",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/5e0fafd2-21b9-4d5b-b622-40438d40aba2/resource/b1bd71e7-d0ad-4214-9053-cbd58e9564a7/download/empreendimento-geracao-distribuida.zip",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/5e0fafd2-21b9-4d5b-b622-40438d40aba2/resource/b1bd71e7-d0ad-4214-9053-cbd58e956"
+  },
+  {
+   "dataset": "relacao-de-empreendimentos-de-geracao-distribuida",
+   "title": "Relação de empreendimentos de Mini e Micro Geração Distribuída",
+   "file": "empreendimento-gd-informacoes-tecnicas-eolica.csv",
+   "id": "5f903d78-25ae-4a3f-a2bd-9a93351c59fb",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/5e0fafd2-21b9-4d5b-b622-40438d40aba2/resource/5f903d78-25ae-4a3f-a2bd-9a93351c59fb/download/empreendimento-gd-informacoes-tecnicas-eolica.csv",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/5e0fafd2-21b9-4d5b-b622-40438d40aba2/resource/5f903d78-25ae-4a3f-a2bd-9a93351c5"
+  },
+  {
+   "dataset": "relacao-de-empreendimentos-de-geracao-distribuida",
+   "title": "Relação de empreendimentos de Mini e Micro Geração Distribuída",
+   "file": "empreendimento-gd-informacoes-tecnicas-fotovoltaica.zip",
+   "id": "49fa9ca0-f609-4ae3-a6f7-b97bd0945a3a",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/5e0fafd2-21b9-4d5b-b622-40438d40aba2/resource/49fa9ca0-f609-4ae3-a6f7-b97bd0945a3a/download/empreendimento-gd-informacoes-tecnicas-fotovoltaica.zip",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/5e0fafd2-21b9-4d5b-b622-40438d40aba2/resource/49fa9ca0-f609-4ae3-a6f7-b97bd0945"
+  },
+  {
+   "dataset": "relacao-de-empreendimentos-de-geracao-distribuida",
+   "title": "Relação de empreendimentos de Mini e Micro Geração Distribuída",
+   "file": "empreendimento-gd-informacoes-tecnicas-hidreletrica.csv",
+   "id": "c189442a-18f0-44eb-9c89-3b48147a4d65",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/5e0fafd2-21b9-4d5b-b622-40438d40aba2/resource/c189442a-18f0-44eb-9c89-3b48147a4d65/download/empreendimento-gd-informacoes-tecnicas-hidreletrica.csv",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/5e0fafd2-21b9-4d5b-b622-40438d40aba2/resource/c189442a-18f0-44eb-9c89-3b48147a4"
+  },
+  {
+   "dataset": "relacao-de-empreendimentos-de-geracao-distribuida",
+   "title": "Relação de empreendimentos de Mini e Micro Geração Distribuída",
+   "file": "empreendimento-gd-informacoes-tecnicas-termeletrica.csv",
+   "id": "bd1d3783-b389-49d8-a828-a56e193d0671",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/5e0fafd2-21b9-4d5b-b622-40438d40aba2/resource/bd1d3783-b389-49d8-a828-a56e193d0671/download/empreendimento-gd-informacoes-tecnicas-termeletrica.csv",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/5e0fafd2-21b9-4d5b-b622-40438d40aba2/resource/bd1d3783-b389-49d8-a828-a56e193d0"
+  },
+  {
+   "dataset": "siga-sistema-de-informacoes-de-geracao-da-aneel",
+   "title": "SIGA - Sistema de Informações de Geração da ANEEL",
+   "file": "siga-empreendimentos-geracao-diario.csv",
+   "id": "2f65a1b0-19b8-4360-8238-b34ab4693d55",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/6d90b77c-c5f5-4d81-bdec-7bc619494bb9/resource/2f65a1b0-19b8-4360-8238-b34ab4693d55/download/siga-empreendimentos-geracao-diario.csv",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/6d90b77c-c5f5-4d81-bdec-7bc619494bb9/resource/2f65a1b0-19b8-4360-8238-b34ab4693"
+  },
+  {
+   "dataset": "sigec-sistema-de-gestao-de-creditos",
+   "title": "SIGEC - Sistema de Gestão de Créditos",
+   "file": "sigec-multa-de-fiscalizacao.csv",
+   "id": "eca732ac-4f08-401f-b1cf-f9eff88a9b20",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/da3d8da5-bdc0-471a-b57e-09e49f557c9a/resource/eca732ac-4f08-401f-b1cf-f9eff88a9b20/download/sigec-multa-de-fiscalizacao.csv",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/da3d8da5-bdc0-471a-b57e-09e49f557c9a/resource/eca732ac-4f08-401f-b1cf-f9eff88a9"
+  },
+  {
+   "dataset": "sigec-sistema-de-gestao-de-creditos",
+   "title": "SIGEC - Sistema de Gestão de Créditos",
+   "file": "sigec-taxa-de-fiscalizacao.csv",
+   "id": "0bf361e5-dc58-4380-95f0-b61a55ec3423",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/da3d8da5-bdc0-471a-b57e-09e49f557c9a/resource/0bf361e5-dc58-4380-95f0-b61a55ec3423/download/sigec-taxa-de-fiscalizacao.csv",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/da3d8da5-bdc0-471a-b57e-09e49f557c9a/resource/0bf361e5-dc58-4380-95f0-b61a55ec3"
+  },
+  {
+   "dataset": "sistema-de-gestao-da-transmissao-siget",
+   "title": "Sistema de Gestão da Transmissão - SIGET",
+   "file": "SIGET - Contrato Empreendimento Obra Módulo.csv",
+   "id": "a1366325-1071-4eeb-94bd-27915747b177",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/a1366325-1071-4eeb-94bd-27915747b177/download/siget-contrato-empreendimento-obra-modulo.csv",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/a1366325-1071-4eeb-94bd-27915747b"
+  },
+  {
+   "dataset": "sistema-de-gestao-da-transmissao-siget",
+   "title": "Sistema de Gestão da Transmissão - SIGET",
+   "file": "SIGET - Contrato Módulo Equipamento Subestacao.csv",
+   "id": "caec5e88-c904-45e5-bde4-d7e96ef139b6",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/caec5e88-c904-45e5-bde4-d7e96ef139b6/download/siget-contrato-moduloequipamento-subestacao.csv",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/caec5e88-c904-45e5-bde4-d7e96ef13"
+  },
+  {
+   "dataset": "sistema-de-gestao-da-transmissao-siget",
+   "title": "Sistema de Gestão da Transmissão - SIGET",
+   "file": "SIGET - Contrato Módulo Geral Subestação Tipo Arranjo.csv",
+   "id": "4343dcda-284a-4ede-b3b9-e809ea18385c",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/4343dcda-284a-4ede-b3b9-e809ea18385c/download/siget-contrato-modulogeral-subestacao-tipoarranjo.csv",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/4343dcda-284a-4ede-b3b9-e809ea183"
+  },
+  {
+   "dataset": "sistema-de-gestao-da-transmissao-siget",
+   "title": "Sistema de Gestão da Transmissão - SIGET",
+   "file": "SIGET - Contrato Módulo Linha Transmissão Subestação Origem Subestação Destino.csv",
+   "id": "89caca18-e9a8-484c-8772-c67b456d801a",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/89caca18-e9a8-484c-8772-c67b456d801a/download/siget-contrato-modulolinhatransmissao-subestacaoorigem-subestacaodestino.csv",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/89caca18-e9a8-484c-8772-c67b456d8"
+  },
+  {
+   "dataset": "sistema-de-gestao-da-transmissao-siget",
+   "title": "Sistema de Gestão da Transmissão - SIGET",
+   "file": "SIGET - Contrato Módulo Manobra Subestação Tipo Arranjo.csv",
+   "id": "7c4e7f67-b674-4223-89c5-83c95cea1450",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/7c4e7f67-b674-4223-89c5-83c95cea1450/download/siget-contrato-modulomanobra-subestacao-tipoarranjo.csv",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/7c4e7f67-b674-4223-89c5-83c95cea1"
+  },
+  {
+   "dataset": "sistema-de-gestao-da-transmissao-siget",
+   "title": "Sistema de Gestão da Transmissão - SIGET",
+   "file": "SIGET - Resolução Contrato Agente.csv",
+   "id": "59ab6779-505e-4aa9-8641-3e07aca25699",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/59ab6779-505e-4aa9-8641-3e07aca25699/download/siget-resolucao-contrato-agente.csv",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/59ab6779-505e-4aa9-8641-3e07aca25"
+  },
+  {
+   "dataset": "sistema-de-gestao-da-transmissao-siget",
+   "title": "Sistema de Gestão da Transmissão - SIGET",
+   "file": "SIGET - Contrato Agente.csv",
+   "id": "60e111c3-6ee1-412e-abe3-bc15af897537",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/60e111c3-6ee1-412e-abe3-bc15af897537/download/siget-contrato-agente.csv",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/60e111c3-6ee1-412e-abe3-bc15af897"
+  },
+  {
+   "dataset": "sistema-de-gestao-da-transmissao-siget",
+   "title": "Sistema de Gestão da Transmissão - SIGET",
+   "file": "SIGET - Resolução Empreendimento Obra Módulo.csv",
+   "id": "1c345514-893d-44a1-8e7e-a9362137c356",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/1c345514-893d-44a1-8e7e-a9362137c356/download/siget-resolucao-empreendimento-obra-modulo.csv",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/1c345514-893d-44a1-8e7e-a9362137c"
+  },
+  {
+   "dataset": "sistema-de-gestao-da-transmissao-siget",
+   "title": "Sistema de Gestão da Transmissão - SIGET",
+   "file": "SIGET - Resolução Módulo Equipamento Subestação.csv",
+   "id": "1d342bc9-4cbd-4c07-9cd4-02f6927175b9",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/1d342bc9-4cbd-4c07-9cd4-02f6927175b9/download/siget-resolucao-moduloequipamento-subestacao.csv",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/1d342bc9-4cbd-4c07-9cd4-02f692717"
+  },
+  {
+   "dataset": "sistema-de-gestao-da-transmissao-siget",
+   "title": "Sistema de Gestão da Transmissão - SIGET",
+   "file": "SIGET - Resolução Módulo Geral Subestação Tipo Arranjo.csv",
+   "id": "1effe1be-c6ff-4ffb-93b6-ed74228edea1",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/1effe1be-c6ff-4ffb-93b6-ed74228edea1/download/siget-resolucao-modulogeral-subestacao-tipoarranjo.csv",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/1effe1be-c6ff-4ffb-93b6-ed74228ed"
+  },
+  {
+   "dataset": "sistema-de-gestao-da-transmissao-siget",
+   "title": "Sistema de Gestão da Transmissão - SIGET",
+   "file": "SIGET - Resolução Módulo Linha Transmissão Subestação Origem Subestação Destino.csv",
+   "id": "e5c1141e-c08c-46a5-bb55-68d66152033a",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/e5c1141e-c08c-46a5-bb55-68d66152033a/download/siget-resolucao-modulolinhatransmissao-subestacaoorigem-subestacaodestino.csv",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/e5c1141e-c08c-46a5-bb55-68d661520"
+  },
+  {
+   "dataset": "sistema-de-gestao-da-transmissao-siget",
+   "title": "Sistema de Gestão da Transmissão - SIGET",
+   "file": "SIGET - Resolução Módulo Manobra Subestação Tipo Arranjo.csv",
+   "id": "4a6c2449-c073-4a4a-b639-4e5359a102bf",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/4a6c2449-c073-4a4a-b639-4e5359a102bf/download/siget-resolucao-modulomanobra-subestacao-tipoarranjo.csv",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/4a6c2449-c073-4a4a-b639-4e5359a10"
+  },
+  {
+   "dataset": "sistema-de-gestao-da-transmissao-siget",
+   "title": "Sistema de Gestão da Transmissão - SIGET",
+   "file": "SIGET - Lista de Módulos Prévia - Reajuste RAP",
+   "id": "5e4e4916-fd70-44c7-a0eb-92bfb4efad6b",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/5e4e4916-fd70-44c7-a0eb-92bfb4efad6b/download/siget-lista-modulos-previa-reajuste-rap.csv",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/5e4e4916-fd70-44c7-a0eb-92bfb4efa"
+  },
+  {
+   "dataset": "sistema-de-gestao-da-transmissao-siget",
+   "title": "Sistema de Gestão da Transmissão - SIGET",
+   "file": "SIGET - Novas Instalações em Operação Comercial",
+   "id": "ce4a2151-9348-42cd-afa7-ff1144387d08",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/ce4a2151-9348-42cd-afa7-ff1144387d08/download/siget-novas-instalacoes-operacao-comercial.csv",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/ce4a2151-9348-42cd-afa7-ff1144387"
+  },
+  {
+   "dataset": "sistema-de-gestao-da-transmissao-siget",
+   "title": "Sistema de Gestão da Transmissão - SIGET",
+   "file": "SIGET - Obras Concluídas sem Termo de Liberação Identificado",
+   "id": "f6e911b4-1db8-434a-88aa-6580681773b8",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/f6e911b4-1db8-434a-88aa-6580681773b8/download/siget-obras-concluidas-sem-termo-liberacao-identificado.csv",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/f6e911b4-1db8-434a-88aa-658068177"
+  },
+  {
+   "dataset": "sistema-de-gestao-da-transmissao-siget",
+   "title": "Sistema de Gestão da Transmissão - SIGET",
+   "file": "SIGET - Termo de Liberação do Reajuste RAP Em Processamento",
+   "id": "d381c304-8483-4974-8055-2dc08c740ddb",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/d381c304-8483-4974-8055-2dc08c740ddb/download/siget-termo-liberacao-reajuste-rap-em-processamento.csv",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/d381c304-8483-4974-8055-2dc08c740"
+  },
+  {
+   "dataset": "sistema-de-gestao-da-transmissao-siget",
+   "title": "Sistema de Gestão da Transmissão - SIGET",
+   "file": "SIGET - Termos de Liberação do Reajuste RAP Processado",
+   "id": "d7ba6cc7-b5dc-4acd-b38a-e9968cc0a649",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/d7ba6cc7-b5dc-4acd-b38a-e9968cc0a649/download/siget-termo-liberacao-reajuste-rap-processado.csv",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/d7ba6cc7-b5dc-4acd-b38a-e9968cc0a"
+  },
+  {
+   "dataset": "sistema-de-gestao-da-transmissao-siget",
+   "title": "Sistema de Gestão da Transmissão - SIGET",
+   "file": "siget-lista-modulos-previa-reajuste-rap.parquet",
+   "id": "4a025d46-5e5e-4bb9-a63a-4f2ac90628d5",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/4a025d46-5e5e-4bb9-a63a-4f2ac90628d5/download/siget-lista-modulos-previa-reajuste-rap.parquet",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/beefe870-7452-4830-a7b0-6611e3d5eff6/resource/4a025d46-5e5e-4bb9-a63a-4f2ac9062"
   },
   {
    "dataset": "tarifa-social-de-energia-eletrica-beneficiarios",
@@ -20375,8 +20880,107 @@
    "url": "https://dadosabertos.aneel.gov.br/dataset/0ffe45bc-b0bc-4c18-99ab-e97e94841418/resource/e6cb4eb6-3ddb-4fc7-8780-29645f9b35cf/download/tarifasocial.csv",
    "host": "dadosabertos.aneel.gov.br",
    "status": "error",
-   "reason": "redirect loop",
-   "detail": "TooManyRedirects: Exceeded 30 redirects."
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/0ffe45bc-b0bc-4c18-99ab-e97e94841418/resource/e6cb4eb6-3ddb-4fc7-8780-29645f9b3"
+  },
+  {
+   "dataset": "tarifas-distribuidoras-energia-eletrica",
+   "title": "Tarifas de aplicação das distribuidoras de energia elétrica",
+   "file": "tarifas-homologadas-distribuidoras-energia-eletrica.csv",
+   "id": "fcf2906c-7c32-4b9b-a637-054e7a5234f4",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/5a583f3e-1646-4f67-bf0f-69db4203e89e/resource/fcf2906c-7c32-4b9b-a637-054e7a5234f4/download/tarifas-homologadas-distribuidoras-energia-eletrica.csv",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/5a583f3e-1646-4f67-bf0f-69db4203e89e/resource/fcf2906c-7c32-4b9b-a637-054e7a523"
+  },
+  {
+   "dataset": "termo-de-intimacao-ti",
+   "title": "Termo de Intimação (TI)",
+   "file": "termo-intimacao",
+   "id": "186f7895-2d71-4c68-93c9-57de0e5c5498",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/e8d03b9e-3717-46dc-b0c4-c33d3bf80b10/resource/186f7895-2d71-4c68-93c9-57de0e5c5498/download/termo-intimacao.csv",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/e8d03b9e-3717-46dc-b0c4-c33d3bf80b10/resource/186f7895-2d71-4c68-93c9-57de0e5c5"
+  },
+  {
+   "dataset": "termo-de-notificacao",
+   "title": "Termo de Notificação",
+   "file": "termo-notificacao.csv",
+   "id": "3aec3f42-5004-44e1-8b9c-4562084196f6",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/f72dd455-ef2b-4922-862f-e9e59f999ded/resource/3aec3f42-5004-44e1-8b9c-4562084196f6/download/termo-notificacao.csv",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/f72dd455-ef2b-4922-862f-e9e59f999ded/resource/3aec3f42-5004-44e1-8b9c-456208419"
+  },
+  {
+   "dataset": "termos-de-intimacao-das-penas-dos-editais-tipe",
+   "title": "Termos de Intimação das Penas dos Editais (TIPE)",
+   "file": "tipe-principal.csv",
+   "id": "84ba04eb-0a82-423c-9aac-aab4ce8102a3",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/34ea9837-61d5-4585-9968-0a3862eff8f8/resource/84ba04eb-0a82-423c-9aac-aab4ce8102a3/download/tipe-principal.csv",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/34ea9837-61d5-4585-9968-0a3862eff8f8/resource/84ba04eb-0a82-423c-9aac-aab4ce810"
+  },
+  {
+   "dataset": "termos-de-intimacao-das-penas-dos-editais-tipe",
+   "title": "Termos de Intimação das Penas dos Editais (TIPE)",
+   "file": "tipe-advertencia.csv",
+   "id": "9914bb13-27a9-45c0-8d31-ae2473fbecc4",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/34ea9837-61d5-4585-9968-0a3862eff8f8/resource/9914bb13-27a9-45c0-8d31-ae2473fbecc4/download/tipe-advertencia.csv",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/34ea9837-61d5-4585-9968-0a3862eff8f8/resource/9914bb13-27a9-45c0-8d31-ae2473fbe"
+  },
+  {
+   "dataset": "termos-de-intimacao-das-penas-dos-editais-tipe",
+   "title": "Termos de Intimação das Penas dos Editais (TIPE)",
+   "file": "tipe-multa.csv",
+   "id": "0e3cb385-65d2-4b9e-ae50-f1e217e4e3bf",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/34ea9837-61d5-4585-9968-0a3862eff8f8/resource/0e3cb385-65d2-4b9e-ae50-f1e217e4e3bf/download/tipe-multa.csv",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/34ea9837-61d5-4585-9968-0a3862eff8f8/resource/0e3cb385-65d2-4b9e-ae50-f1e217e4e"
+  },
+  {
+   "dataset": "termos-de-intimacao-das-penas-dos-editais-tipe",
+   "title": "Termos de Intimação das Penas dos Editais (TIPE)",
+   "file": "tipe-suspensao.csv",
+   "id": "d4549533-b969-43fa-a1d4-7b75d7868a03",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/34ea9837-61d5-4585-9968-0a3862eff8f8/resource/d4549533-b969-43fa-a1d4-7b75d7868a03/download/tipe-suspensao.csv",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/34ea9837-61d5-4585-9968-0a3862eff8f8/resource/d4549533-b969-43fa-a1d4-7b75d7868"
+  },
+  {
+   "dataset": "termos-de-intimacao-das-penas-dos-editais-tipe",
+   "title": "Termos de Intimação das Penas dos Editais (TIPE)",
+   "file": "tipe-inidoneidade.csv",
+   "id": "18c5fcae-1b7f-40a4-b092-d47344d4d195",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/34ea9837-61d5-4585-9968-0a3862eff8f8/resource/18c5fcae-1b7f-40a4-b092-d47344d4d195/download/tipe-inidoneidade.csv",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/34ea9837-61d5-4585-9968-0a3862eff8f8/resource/18c5fcae-1b7f-40a4-b092-d47344d4d"
+  },
+  {
+   "dataset": "tfsee",
+   "title": "TFSEE - Taxa de Fiscalização de Serviços de Energia Elétrica",
+   "file": "taxa-fiscalizacao-servicos-energia-eletrica.csv",
+   "id": "3ff1ab0a-0d0c-4fc6-b52e-050ee6ea19bd",
+   "url": "https://dadosabertos.aneel.gov.br/dataset/738e425b-5554-4fe4-8a8a-2d163308e9ff/resource/3ff1ab0a-0d0c-4fc6-b52e-050ee6ea19bd/download/taxa-fiscalizacao-servicos-energia-eletrica.csv",
+   "host": "dadosabertos.aneel.gov.br",
+   "status": "error",
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/738e425b-5554-4fe4-8a8a-2d163308e9ff/resource/3ff1ab0a-0d0c-4fc6-b52e-050ee6ea1"
   },
   {
    "dataset": "transmissao-e-distribuicao",
@@ -20386,8 +20990,8 @@
    "url": "https://dadosabertos.aneel.gov.br/dataset/7cd37711-c998-453b-abf6-ebd6144d0565/resource/9058805d-f9bc-4a33-b88a-942475284114/download/fiscaltransmissaodistribuicao.csv",
    "host": "dadosabertos.aneel.gov.br",
    "status": "error",
-   "reason": "redirect loop",
-   "detail": "TooManyRedirects: Exceeded 30 redirects."
+   "reason": "Timeout",
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /dataset/7cd37711-c998-453b-abf6-ebd6144d0565/resource/9058805d-f9bc-4a33-b88a-942475284"
   }
  ],
  "pdf": [
@@ -22082,6 +22686,38 @@
    "conform": 62,
    "l1_rate": 0.3229,
    "not_downloaded": 13,
+   "levels": [
+    94,
+    220,
+    0,
+    4,
+    35
+   ],
+   "dataset_levels": [
+    17,
+    49,
+    0,
+    2,
+    4
+   ],
+   "fixed": 0,
+   "broken": 0,
+   "new_files": 0,
+   "gone_files": 0,
+   "gone_total": 0,
+   "drift_observed": 4,
+   "drift_declared": 1
+  },
+  {
+   "at": "2026-12-28T12:20:16+00:00",
+   "report_at": "2026-12-28T15:06:50+00:00",
+   "commit": "a0c9e40",
+   "files": 353,
+   "read": 279,
+   "checked": 167,
+   "conform": 45,
+   "l1_rate": 0.3229,
+   "not_downloaded": 74,
    "levels": [
     94,
     220,
